@@ -4,7 +4,7 @@
 
   <br/><br/>
 
-  <img src="assets/hero.svg" alt="علي العمري، مطور Full-Stack يعمل باستخدام Flutter وLaravel" width="100%" />
+  <img src="assets/hero.svg" alt="علي العمري | مطور Full-Stack" width="100%" />
 
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
@@ -14,51 +14,63 @@
 
 </div>
 
-## نبذة عني
+## نبذة مهنية
 
-أنا **مطور Full-Stack** أعمل باستخدام **Flutter وLaravel** في تطوير تطبيقات الهواتف والويب. أبني وظائف التطبيق من الواجهة وتجربة الاستخدام، مروراً بتكامل واجهات API، وصولاً إلى منطق الخادم والتعامل مع البيانات.
+أنا **مطور Full-Stack** أعمل على بناء تطبيقات الهواتف والويب باستخدام **Flutter وLaravel وVue.js**.
 
-أهتم بكتابة شيفرات قابلة للصيانة، وتحسين موثوقية التطبيق، وبناء حلول عملية تلبي احتياجات المنتج.
+أعمل عبر مختلف مراحل تطوير التطبيق: بناء الواجهات، وتكامل واجهات API، وتنفيذ منطق الخادم، وتنظيم البيانات العلائقية. أهتم بقابلية الصيانة، وموثوقية التطبيق، والقرارات الهندسية التي تخدم المنتج.
 
-## التقنيات وهندسة البرمجيات
+## مجموعة الأدوات الهندسية
 
 <div align="center">
-  <img src="assets/tech-stack.svg" alt="أدوات التطوير: Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript وMySQL ونمذجة البيانات والترحيلات والقيود والفهارس والاختبارات وGit" width="100%" />
+  <img src="assets/tech-stack.svg" alt="Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript وMySQL والاختبارات والتحليل الساكن وGit" width="100%" />
 </div>
 
-- **تطوير تطبيقات الهواتف:** Flutter وDart وإدارة حالة التطبيق وتكامل الشبكة وواجهات API
-- **تطوير Backend:** Laravel وPHP وبناء REST APIs والمصادقة والتحقق من المدخلات والصلاحيات ومعالجة الأخطاء
-- **تطوير Frontend:** Vue.js وJavaScript وTypeScript وبناء الواجهات المعتمدة على المكونات
-- **هندسة قواعد البيانات:** MySQL ونمذجة البيانات العلائقية وترحيلات بنية قاعدة البيانات والقيود والفهارس
-- **الجودة وسير العمل:** اختبارات Flutter وPHPUnit والتحليل الساكن للشيفرة وGit
+| المجال | التقنيات والممارسات |
+|---|---|
+| تطبيقات الهواتف | Flutter وDart وإدارة الحالة وتكامل API والشبكات |
+| Backend | Laravel وPHP وREST APIs والمصادقة والصلاحيات والتحقق |
+| Frontend | Vue.js وJavaScript وTypeScript والواجهات المعتمدة على المكونات |
+| البيانات | MySQL والنمذجة العلائقية والترحيلات والقيود والفهارس |
+| الجودة | اختبارات Flutter وPHPUnit والتحليل الساكن وGit |
 
 ## مشاريع مختارة
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 
-أطوّر **نهج (NAHJ)**، وهي منصة للمعرفة والاكتشاف تقوم على مسارين مستقلين:
+منصة للمعرفة والاكتشاف تقوم على مسارين مستقلين:
 
 - **الأكاديمية:** محتوى تعليمي ودورات تُدار مركزياً.
-- **الاكتشاف:** الوصول إلى مصادر التعلم والفرص الخارجية، ثم الانتقال إلى مصادرها الأصلية بدلاً من إعادة استضافة محتواها.
+- **الاكتشاف:** الوصول إلى مصادر التعلم والفرص الخارجية، مع توجيه المستخدم إلى مصادرها الأصلية.
 
-ويتضمن التوجه تصميم بحث موحّد يستكشف المسارين مع الحفاظ على استقلال بيانات ومحتوى كل منهما.
+يتضمن التوجه بحثاً موحداً يستكشف المسارين مع الحفاظ على استقلال بيانات ومحتوى كل منهما.
 
 ### BNAYTIC
 
-أعمل على تطوير **BNAYTIC**، وهو تطبيق للهواتف مبني باستخدام Flutter ومتكامل مع Backend باستخدام Laravel. المستودع خاص، لذلك أعرض المشروع دون كشف تفاصيل الشيفرة أو التنفيذ الداخلي.
+تطبيق للهواتف مبني باستخدام Flutter ومتكامل مع Backend باستخدام Laravel. المستودع خاص، لذلك يركز هذا العرض على سياق المنتج والتقنيات دون كشف الشيفرة الداخلية.
 
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
-هذه **نسخة متفرعة (Fork)** من الدليل الأصلي الذي أنشأته [Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide). أحتفظ بها ضمن مراجع التعلم لاستكشاف دورات الذكاء الاصطناعي التوليدي وأبحاثه وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء الفضل والملكية الفكرية للمشروع الأصلي واضحة.
+نسخة **Fork** من [الدليل الأصلي الذي أنشأته Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide)، أحتفظ بها كمرجع للتعلم واستكشاف دورات الذكاء الاصطناعي التوليدي وأبحاثه وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء نسبة العمل إلى المشروع الأصلي واضحة.
+
+## نشاط GitHub
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alomary-Ali&bg_color=0B1210&color=E8EFEA&line=0F766E&point=D6B779&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="رسم بياني لنشاط المساهمات على GitHub" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="رسم متحرك لشبكة مساهمات GitHub" width="100%" />
+</div>
 
 ## التعليم
 
 **بكالوريوس تقنية المعلومات**  
 جامعة الرشيد الذكية · 2022–2026
 
-## تواصل معي
+## التواصل
 
-- **البريد الإلكتروني:** [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
-- **LinkedIn:** [linkedin.com/in/ali-al-omary-29a474414](https://linkedin.com/in/ali-al-omary-29a474414)
-- **معرض الأعمال:** [alomary-ali.site.je](https://alomary-ali.site.je)
-- **GitHub:** [github.com/Alomary-Ali](https://github.com/Alomary-Ali)
+- البريد الإلكتروني: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
+- LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
+- معرض الأعمال: [alomary-ali.site.je](https://alomary-ali.site.je)
+- GitHub: [@Alomary-Ali](https://github.com/Alomary-Ali)
