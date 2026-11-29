@@ -63,21 +63,15 @@ A Flutter mobile application integrated with a Laravel backend. The repository i
 
 A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it as a learning reference for generative AI research, courses, tools, notebooks, and interview preparation. Original authorship remains with the upstream project.
 
-## GitHub Statistics
-
-<div align="center">
-  <img src="profile/stats.svg" alt="GitHub overview: stars, commits, pull requests and issues from public repositories" width="49%" />
-  <img src="profile/top-langs.svg" alt="Most used languages across public repositories" width="49%" />
-</div>
-
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alomary-Ali&bg_color=0B1210&color=E8EFEA&line=0F766E&point=D6B779&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
+  <img src="profile/stats.svg" alt="GitHub overview: stars, commits, pull requests and issues from public repositories" width="49%" height="190" />
+  <img src="profile/top-langs.svg" alt="Most used programming languages across public repositories" width="49%" height="190" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution grid" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D6B779&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A" alt="GitHub contribution totals, current streak and longest streak" width="100%" />
 </div>
 
 ## Education
