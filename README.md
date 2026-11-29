@@ -53,6 +53,13 @@ A Flutter mobile application integrated with a Laravel backend. The repository i
 
 A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide), kept as a learning reference for generative AI courses, research, tools, notebooks, and interview preparation. Original authorship remains credited to the upstream project.
 
+## GitHub Statistics
+
+<div align="center">
+  <img src="profile/stats.svg" alt="GitHub overview: stars, commits, pull requests and issues from public repositories" width="49%" />
+  <img src="profile/top-langs.svg" alt="Most used languages across public repositories" width="49%" />
+</div>
+
 ## GitHub Activity
 
 <div align="center">
