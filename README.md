@@ -34,28 +34,38 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 | Data | MySQL, relational modeling, migrations, constraints, indexes |
 | Quality | Flutter testing, PHPUnit, static analysis, Git |
 
-## Selected Work
+## Selected Engineering Work
+
+<div align="center">
+  <img src="assets/projects.svg" alt="NAHJ, BNAYTIC and Student Success engineering project showcase" width="100%" />
+</div>
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
+**Knowledge platform · In development**
 
-A knowledge hub in development, shaped around two independent tracks:
+A knowledge hub designed around two independent tracks: a centrally managed **Academy** for internal learning, and **Discovery** for indexing external learning resources and opportunities while linking back to their original sources. The product direction includes unified federated search without merging the tracks' underlying data.
 
-- **Academy:** centrally managed learning content and courses.
-- **Discovery:** external learning resources and opportunities, linking people to original sources.
-
-The product direction brings both tracks into a unified discovery experience while keeping their content and data independent. The repository currently uses Laravel 12, Filament, Inertia, Vue 3, and TypeScript.
-
-### [Student Success Platform · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)
-
-A modular Laravel platform concept for academic progress and career readiness. Its documented scope spans academic planning, skills, career profiles, opportunities, student services, analytics, and an AI assistant.
-
-- **Architecture:** modular monolith with domain-driven design boundaries.
-- **Stack:** Laravel 12, PHP 8.2, Sanctum, MySQL, OpenAI integration, and PDF generation.
-- **Structure:** 14 documented domain modules with separate domain, application, infrastructure, and presentation layers.
+- **Product focus:** learning, discovery, scholarships, jobs, internships, and other opportunities.
+- **Engineering stack:** Laravel 12, Filament 5, Inertia 2, Vue 3, TypeScript, and MySQL.
+- **Product principle:** the Academy manages its own courses; Discovery references external content rather than republishing it.
 
 ### BNAYTIC
+**Multi-role mobile application · Private repository**
 
-A Flutter mobile application integrated with a Laravel backend. The repository is private, so this overview focuses on the product and technology context without exposing internal source code.
+A Flutter mobile product connected to a Laravel backend. Engineering work spans role-based experiences, authentication and session behavior, API integration, and offline-recovery workflows. The source repository is private, so this profile intentionally shares only a high-level product and technology summary.
+
+- **Client:** Flutter and Dart.
+- **Backend:** Laravel APIs.
+- **Engineering focus:** reliable mobile sessions, network behavior, conversation flows, and offline UX.
+
+### [Student Success Platform · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)
+**Academic and career platform · Public repository**
+
+A modular Laravel project exploring the student journey from academic progress to career readiness. Its documented scope includes academic planning, productivity, skills, career profiles, opportunities, student services, analytics, and AI-assisted support.
+
+- **Architecture:** modular monolith with DDD-inspired boundaries and layered design.
+- **Stack:** Laravel 12, PHP 8.2, Sanctum, MySQL, OpenAI integration, and PDF generation.
+- **Project status:** work in progress; the repository documentation distinguishes core, in-progress, and planned areas. The listed scope should not be read as a claim that every module is production-complete.
 
 ## Open-source & Learning
 
