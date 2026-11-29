@@ -38,20 +38,30 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 
-A knowledge and discovery platform built around two independent tracks:
+A knowledge hub in development, shaped around two independent tracks:
 
 - **Academy:** centrally managed learning content and courses.
-- **Discovery:** external learning resources and opportunities, linked to their original sources.
+- **Discovery:** external learning resources and opportunities, linking people to original sources.
 
-The product direction includes federated search while keeping both tracks' data and content separate.
+The product direction brings both tracks into a unified discovery experience while keeping their content and data independent. The repository currently uses Laravel 12, Filament, Inertia, Vue 3, and TypeScript.
+
+### [Student Success Platform · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)
+
+A modular Laravel platform concept for academic progress and career readiness. Its documented scope spans academic planning, skills, career profiles, opportunities, student services, analytics, and an AI assistant.
+
+- **Architecture:** modular monolith with domain-driven design boundaries.
+- **Stack:** Laravel 12, PHP 8.2, Sanctum, MySQL, OpenAI integration, and PDF generation.
+- **Structure:** 14 documented domain modules with separate domain, application, infrastructure, and presentation layers.
 
 ### BNAYTIC
 
 A Flutter mobile application integrated with a Laravel backend. The repository is private, so this overview focuses on the product and technology context without exposing internal source code.
 
+## Open-source & Learning
+
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
-A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide), kept as a learning reference for generative AI courses, research, tools, notebooks, and interview preparation. Original authorship remains credited to the upstream project.
+A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it as a learning reference for generative AI research, courses, tools, notebooks, and interview preparation. Original authorship remains with the upstream project.
 
 ## GitHub Statistics
 
