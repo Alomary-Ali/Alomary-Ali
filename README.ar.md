@@ -53,6 +53,13 @@
 
 نسخة **Fork** من [الدليل الأصلي الذي أنشأته Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide)، أحتفظ بها كمرجع للتعلم واستكشاف دورات الذكاء الاصطناعي التوليدي وأبحاثه وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء نسبة العمل إلى المشروع الأصلي واضحة.
 
+## إحصائيات GitHub
+
+<div align="center">
+  <img src="profile/stats.svg" alt="إحصائيات GitHub: النجوم والالتزامات وطلبات الدمج والمشكلات في المستودعات العامة" width="49%" />
+  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" />
+</div>
+
 ## نشاط GitHub
 
 <div align="center">
