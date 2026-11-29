@@ -63,21 +63,15 @@
 
 نسخة **Fork** من [الدليل الأصلي الذي أنشأته Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide). أحتفظ بها كمرجع للتعلم واستكشاف أبحاث الذكاء الاصطناعي التوليدي ودوراته وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء نسبة العمل إلى المشروع الأصلي واضحة.
 
-## إحصائيات GitHub
-
-<div align="center">
-  <img src="profile/stats.svg" alt="إحصائيات GitHub: النجوم والالتزامات وطلبات الدمج والمشكلات في المستودعات العامة" width="49%" />
-  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" />
-</div>
-
 ## نشاط GitHub
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alomary-Ali&bg_color=0B1210&color=E8EFEA&line=0F766E&point=D6B779&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="رسم بياني لنشاط المساهمات على GitHub" width="100%" />
+  <img src="profile/stats.svg" alt="إحصائيات GitHub: النجوم والالتزامات وطلبات الدمج والمشكلات في المستودعات العامة" width="49%" height="190" />
+  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" height="190" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="رسم متحرك لشبكة مساهمات GitHub" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D6B779&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A" alt="إجمالي مساهمات GitHub والسلسلة الحالية وأطول سلسلة نشاط" width="100%" />
 </div>
 
 ## التعليم
