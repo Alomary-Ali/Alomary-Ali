@@ -119,7 +119,7 @@ async function languagesSvg(repositories) {
     }
   }
   const ranked = [...totals.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6);
-  const totalBytes = ranked.reduce((sum, [, bytes]) => sum + bytes, 0);
+  const totalBytes = [...totals.values()].reduce((sum, bytes) => sum + bytes, 0);
   const palette = ["#0F766E", "#D6B779", "#78CDB0", "#D97706", "#8DA99A", "#A78B63"];
   const barX = 24;
   const barY = 65;
