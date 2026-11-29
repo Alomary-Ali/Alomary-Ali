@@ -126,9 +126,7 @@ async function languagesSvg(repositories) {
   const barWidth = 447;
   const bar = ranked.length
     ? ranked.map(([, bytes], index) => {
-        const width = index === ranked.length - 1
-          ? Math.max(0, barX + barWidth - (barX + ranked.slice(0, index).reduce((sum, item) => sum + (item[1] / totalBytes) * barWidth, 0)))
-          : (bytes / totalBytes) * barWidth;
+        const width = (bytes / totalBytes) * barWidth;
         const x = barX + ranked.slice(0, index).reduce((sum, item) => sum + (item[1] / totalBytes) * barWidth, 0);
         return `<rect x="${x.toFixed(2)}" y="${barY}" width="${Math.max(0, width).toFixed(2)}" height="12" fill="${palette[index]}" ${index === 0 ? 'rx="6"' : ""}/>`;
       }).join("")
