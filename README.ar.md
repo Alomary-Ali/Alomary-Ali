@@ -66,9 +66,11 @@
 ## نشاط GitHub
 
 <div align="center">
-  <img src="profile/stats.svg" alt="إحصائيات GitHub: النجوم والالتزامات وطلبات الدمج والمشكلات" width="49%" />
+  <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة والنجوم والمتابعون والحسابات التي أتابعها" width="49%" />
   <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" />
 </div>
+
+<p align="center"><sub>تعتمد الإحصائيات على المستودعات العامة الأصلية فقط. تُحسب نسب اللغات وفق حجم الشيفرة، ولا تشمل المستودعات الخاصة.</sub></p>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
