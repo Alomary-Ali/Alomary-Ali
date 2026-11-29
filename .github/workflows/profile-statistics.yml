@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: "17 1 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "README.ar.md"
+      - ".github/workflows/profile-statistics.yml"
 
 permissions:
   contents: write
@@ -18,7 +25,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Generate GitHub overview card
         uses: stats-organization/github-readme-stats-action@v2
