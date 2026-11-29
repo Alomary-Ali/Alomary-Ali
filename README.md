@@ -66,9 +66,11 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 ## GitHub Activity
 
 <div align="center">
-  <img src="profile/stats.svg" alt="GitHub Stats: stars, commits, pull requests and issues" width="49%" />
-  <img src="profile/top-langs.svg" alt="Most Used Languages across public repositories" width="49%" />
+  <img src="profile/stats.svg" alt="GitHub overview: public repositories, stars earned, followers and following" width="49%" />
+  <img src="profile/top-langs.svg" alt="Most used programming languages across public non-fork repositories" width="49%" />
 </div>
+
+<p align="center"><sub>Profile metrics use public, non-fork repositories. Language shares are weighted by code bytes; private repositories are excluded.</sub></p>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="GitHub contributions: total contributions, current streak and longest streak" width="100%" />
