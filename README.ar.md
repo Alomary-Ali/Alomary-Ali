@@ -71,7 +71,7 @@
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=default&background=FFFFFF&border=DCE3EA&stroke=DCE3EA&ring=0969DA&fire=0969DA&currStreakNum=0969DA&sideNums=0969DA&currStreakLabel=0969DA&sideLabels=47718C&dates=6B879A&hide_border=false&border_radius=12&card_width=1000&card_height=390&locale=en" alt="مساهمات GitHub: إجمالي المساهمات والسلسلة الحالية وأطول سلسلة" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
 </div>
 
 ## التعليم
