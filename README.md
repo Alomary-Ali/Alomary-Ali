@@ -4,61 +4,73 @@
 
   <br/><br/>
 
-  <img src="assets/hero.svg" alt="Ali Al-Omary, Full-Stack Developer working with Flutter and Laravel" width="100%" />
+  <img src="assets/hero.svg" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
 
   <p>
-    <a href="mailto:ali.q.alomary@gmail.com">Email</a> &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/ali-al-omary-29a474414">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://alomary-ali.site.je">Portfolio</a>
+    <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
+    <a href="https://linkedin.com/in/ali-al-omary-29a474414">LINKEDIN</a> &nbsp;·&nbsp;
+    <a href="https://alomary-ali.site.je">PORTFOLIO</a>
   </p>
 
 </div>
 
-## About
+## Profile
 
-I'm a **Full-Stack Developer** working with **Flutter and Laravel** across mobile, frontend, and backend development. I build application features end to end, from user interfaces and API integration to backend logic and data storage.
+I'm a **Full-Stack Developer** building mobile and web applications with **Flutter, Laravel, and Vue.js**.
 
-I care about maintainable code, reliable application behavior, and practical solutions to real product needs.
+I work across the application lifecycle: shaping interfaces, integrating APIs, implementing backend workflows, and structuring relational data. I value maintainability, reliable behavior, and engineering decisions that serve the product.
 
-## Technologies & Engineering
+## Engineering Toolkit
 
 <div align="center">
-  <img src="assets/tech-stack.svg" alt="Development toolkit covering Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript, MySQL, relational data modeling, migrations, constraints, indexes, testing and Git" width="100%" />
+  <img src="assets/tech-stack.svg" alt="Flutter and Dart, Laravel and PHP, Vue.js, JavaScript, TypeScript, MySQL, testing, static analysis and Git" width="100%" />
 </div>
 
-- **Mobile Development:** Flutter, Dart, application state, API and network integration
-- **Backend Development:** Laravel, PHP, REST API development, authentication, validation, authorization, and error handling
-- **Frontend Development:** Vue.js, JavaScript, TypeScript, component-based interfaces
-- **Database Engineering:** MySQL, relational data modeling, schema migrations, constraints, and indexes
-- **Quality & Workflow:** Flutter testing, PHPUnit, static analysis, Git
+| Area | Technologies & practices |
+|---|---|
+| Mobile | Flutter, Dart, state management, API and network integration |
+| Backend | Laravel, PHP, REST APIs, authentication, authorization, validation |
+| Frontend | Vue.js, JavaScript, TypeScript, component-based interfaces |
+| Data | MySQL, relational modeling, migrations, constraints, indexes |
+| Quality | Flutter testing, PHPUnit, static analysis, Git |
 
-## Selected Projects
+## Selected Work
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 
-I'm developing **NAHJ**, a knowledge and discovery platform built around two distinct tracks:
+A knowledge and discovery platform built around two independent tracks:
 
 - **Academy:** centrally managed learning content and courses.
-- **Discovery:** a way to find external learning resources and opportunities, then continue to their original sources rather than re-hosting their content.
+- **Discovery:** external learning resources and opportunities, linked to their original sources.
 
-The product direction also includes a federated search experience across both tracks while keeping their underlying content separate.
+The product direction includes federated search while keeping both tracks' data and content separate.
 
 ### BNAYTIC
 
-I'm working on **BNAYTIC**, a mobile application built with Flutter and connected to a Laravel backend. The codebase is private, so the project is presented here without exposing internal implementation details.
+A Flutter mobile application integrated with a Laravel backend. The repository is private, so this overview focuses on the product and technology context without exposing internal source code.
 
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
-A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it among my learning references for exploring generative AI courses, research, tools, notebooks, and interview preparation. The upstream project and its original authorship remain credited.
+A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide), kept as a learning reference for generative AI courses, research, tools, notebooks, and interview preparation. Original authorship remains credited to the upstream project.
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alomary-Ali&bg_color=0B1210&color=E8EFEA&line=0F766E&point=D6B779&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution grid" width="100%" />
+</div>
 
 ## Education
 
 **Bachelor of Information Technology**  
 Al-Rasheed Smart University · 2022–2026
 
-## Get in Touch
+## Contact
 
-- **Email:** [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
-- **LinkedIn:** [linkedin.com/in/ali-al-omary-29a474414](https://linkedin.com/in/ali-al-omary-29a474414)
-- **Portfolio:** [alomary-ali.site.je](https://alomary-ali.site.je)
-- **GitHub:** [github.com/Alomary-Ali](https://github.com/Alomary-Ali)
+- Email: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
+- LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
+- Portfolio: [alomary-ali.site.je](https://alomary-ali.site.je)
+- GitHub: [@Alomary-Ali](https://github.com/Alomary-Ali)
