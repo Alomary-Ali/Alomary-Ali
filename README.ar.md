@@ -66,12 +66,12 @@
 ## نشاط GitHub
 
 <div align="center">
-  <img src="profile/stats.svg" alt="إحصائيات GitHub: النجوم والالتزامات وطلبات الدمج والمشكلات في المستودعات العامة" width="49%" height="190" />
-  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" height="190" />
+  <img src="profile/stats.svg" alt="إحصائيات GitHub: النجوم والالتزامات وطلبات الدمج والمشكلات" width="49%" />
+  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D6B779&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A" alt="إجمالي مساهمات GitHub والسلسلة الحالية وأطول سلسلة نشاط" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=default&background=FFFFFF&border=DCE3EA&stroke=DCE3EA&ring=0969DA&fire=0969DA&currStreakNum=0969DA&sideNums=0969DA&currStreakLabel=0969DA&sideLabels=47718C&dates=6B879A&hide_border=false&border_radius=12&card_width=1000&card_height=390&locale=en" alt="مساهمات GitHub: إجمالي المساهمات والسلسلة الحالية وأطول سلسلة" width="100%" />
 </div>
 
 ## التعليم
