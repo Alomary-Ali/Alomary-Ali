@@ -47,7 +47,7 @@
  </g>
  <g transform="translate(68 133)">
   <text x="0" y="0" fill="#D6B779" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3" class="reveal">FULL-STACK DEVELOPER</text>
-  <text x="-2" y="75" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2.5" class="reveal d1">Ali Al-Omary</text>
+  <text x="-2" y="75" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.8" class="reveal d1">Ali Al-Omary</text>
   <rect x="0" y="99" width="58" height="3" rx="1.5" fill="url(#gold)"/>
   <text x="0" y="139" fill="#E3ECE5" font-family="Arial,Helvetica,sans-serif" font-size="22" class="reveal d2">I turn product ideas into software.</text>
   <text x="0" y="169" fill="#91A99B" font-family="Arial,Helvetica,sans-serif" font-size="15" class="reveal d3">Mobile experiences · Web interfaces · Backend systems</text>
