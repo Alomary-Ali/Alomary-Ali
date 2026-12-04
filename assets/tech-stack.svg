@@ -1,97 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
-<title id="title">Full-stack engineering toolkit</title>
-<desc id="desc">Five capability areas: Flutter and Dart mobile development, Laravel and PHP backend development, Vue JavaScript and TypeScript frontend development, MySQL relational data, and testing and version control practices.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B17"/><stop offset="1" stop-color="#080F0C"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D6B779" stop-opacity=".8"/><stop offset="1" stop-color="#0F766E" stop-opacity=".7"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#0F766E" stop-opacity=".24"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
-</defs>
-<style>
- .card{animation:enter .8s ease-out both}.b{animation-delay:.1s}.c{animation-delay:.2s}.d{animation-delay:.3s}.e{animation-delay:.4s}
- .glint{stroke-dasharray:26 170;animation:glide 7s linear infinite}
- .pulse{transform-box:fill-box;transform-origin:center;animation:breathe 3.4s ease-in-out infinite}
- .chip{fill:#0B1510;stroke:#426452;stroke-opacity:.8}
- @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
- @keyframes glide{to{stroke-dashoffset:-392}}
- @keyframes breathe{0%,100%{opacity:.5;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
- @media(prefers-reduced-motion:reduce){.card,.glint,.pulse{animation:none!important}}
-</style>
-<rect width="1280" height="430" rx="24" fill="url(#bg)"/>
-<ellipse cx="640" cy="225" rx="620" ry="260" fill="url(#aura)"/>
-<rect x="1" y="1" width="1278" height="428" rx="23" fill="none" stroke="url(#edge)"/>
-<text x="36" y="43" fill="#D6B779" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2.8">ENGINEERING TOOLKIT</text>
-<text x="1244" y="43" text-anchor="end" fill="#91A99B" font-family="monospace" font-size="9" letter-spacing="1.4">MOBILE · BACKEND · FRONTEND · DATA · QUALITY</text>
-<text x="36" y="82" fill="#E8EFEA" font-family="Arial,sans-serif" font-size="25" font-weight="700">A connected stack, from interface to data.</text>
-<path d="M36 101H1244" stroke="#D6B779" stroke-opacity=".22"/>
-<!-- cards -->
-<g transform="translate(28 124)" class="card">
- <rect width="232" height="270" rx="15" fill="#10251D" stroke="#4BB997" stroke-opacity=".72"/>
- <path d="M12 1H220" stroke="#8BE3C1" stroke-width="2" class="glint"/>
- <circle cx="32" cy="35" r="15" fill="#174332" stroke="#4BB997"/>
- <path d="M25 42L32 26L39 42M27 37H37" stroke="#8BE3C1" stroke-width="1.8" fill="none" stroke-linecap="round"/>
- <text x="58" y="31" fill="#E5F1E9" font-family="Arial" font-size="16" font-weight="700">Mobile</text><text x="58" y="47" fill="#7FB49D" font-family="monospace" font-size="8" letter-spacing="1">APP DEVELOPMENT</text>
- <text x="20" y="103" fill="#8BE3C1" font-family="monospace" font-size="24" font-weight="700">Flutter</text>
- <text x="20" y="128" fill="#D5E2D9" font-family="Arial" font-size="13">Dart</text>
- <path d="M20 151H212" stroke="#57CDA7" stroke-opacity=".3"/>
- <rect class="chip" x="20" y="171" width="85" height="26" rx="7"/><text x="62" y="188" text-anchor="middle" fill="#CDE8D9" font-family="monospace" font-size="9">UI SYSTEMS</text>
- <rect class="chip" x="113" y="171" width="99" height="26" rx="7"/><text x="162" y="188" text-anchor="middle" fill="#CDE8D9" font-family="monospace" font-size="9">STATE</text>
- <text x="20" y="230" fill="#A5BDB0" font-family="Arial" font-size="11">Responsive screens</text><text x="20" y="249" fill="#A5BDB0" font-family="Arial" font-size="11">API &amp; network integration</text>
- <circle cx="212" cy="35" r="3" fill="#8BE3C1" class="pulse"/>
-</g>
-<g transform="translate(276 124)" class="card b">
- <rect width="232" height="270" rx="15" fill="#211B14" stroke="#D6B779" stroke-opacity=".72"/>
- <path d="M12 1H220" stroke="#F0DDAF" stroke-width="2" class="glint"/>
- <circle cx="32" cy="35" r="15" fill="#3A301C" stroke="#9D8250"/>
- <path d="M24 29L32 24L40 29V40L32 45L24 40Z" stroke="#E8CB91" stroke-width="1.6" fill="none"/>
- <text x="58" y="31" fill="#F4EBDD" font-family="Arial" font-size="16" font-weight="700">Backend</text><text x="58" y="47" fill="#C6B38C" font-family="monospace" font-size="8" letter-spacing="1">SERVER ENGINEERING</text>
- <text x="20" y="103" fill="#E8CB91" font-family="monospace" font-size="24" font-weight="700">Laravel</text>
- <text x="20" y="128" fill="#E1D7C3" font-family="Arial" font-size="13">PHP · REST APIs</text>
- <path d="M20 151H212" stroke="#D6B779" stroke-opacity=".3"/>
- <rect class="chip" x="20" y="171" width="85" height="26" rx="7"/><text x="62" y="188" text-anchor="middle" fill="#F0E8D6" font-family="monospace" font-size="9">AUTH</text>
- <rect class="chip" x="113" y="171" width="99" height="26" rx="7"/><text x="162" y="188" text-anchor="middle" fill="#F0E8D6" font-family="monospace" font-size="9">VALIDATION</text>
- <text x="20" y="230" fill="#C5B79C" font-family="Arial" font-size="11">Application workflows</text><text x="20" y="249" fill="#C5B79C" font-family="Arial" font-size="11">Authentication &amp; authorization</text>
- <circle cx="212" cy="35" r="3" fill="#D6B779" class="pulse"/>
-</g>
-<g transform="translate(524 124)" class="card c">
- <rect width="232" height="270" rx="15" fill="#14221C" stroke="#719783" stroke-opacity=".7"/>
- <path d="M12 1H220" stroke="#B6D8C4" stroke-width="2" class="glint"/>
- <circle cx="32" cy="35" r="15" fill="#263D31" stroke="#719783"/>
- <path d="M24 29H40M24 35H37M24 41H33" stroke="#B6D8C4" stroke-width="1.7" stroke-linecap="round"/>
- <text x="58" y="31" fill="#E9EEF8" font-family="Arial" font-size="16" font-weight="700">Frontend</text><text x="58" y="47" fill="#91A99B" font-family="monospace" font-size="8" letter-spacing="1">WEB EXPERIENCES</text>
- <text x="20" y="103" fill="#B6D8C4" font-family="monospace" font-size="24" font-weight="700">Vue.js</text>
- <text x="20" y="128" fill="#DCE8DF" font-family="Arial" font-size="13">JavaScript · TypeScript</text>
- <path d="M20 151H212" stroke="#57CDA7" stroke-opacity=".3"/>
- <rect class="chip" x="20" y="171" width="85" height="26" rx="7"/><text x="62" y="188" text-anchor="middle" fill="#DCE8DF" font-family="monospace" font-size="9">COMPONENTS</text>
- <rect class="chip" x="113" y="171" width="99" height="26" rx="7"/><text x="162" y="188" text-anchor="middle" fill="#DCE8DF" font-family="monospace" font-size="9">RESPONSIVE</text>
- <text x="20" y="230" fill="#B8C9BE" font-family="Arial" font-size="11">Component-based UI</text><text x="20" y="249" fill="#B8C9BE" font-family="Arial" font-size="11">Modern web interfaces</text>
- <circle cx="212" cy="35" r="3" fill="#B6D8C4" class="pulse"/>
-</g>
-<g transform="translate(772 124)" class="card d">
- <rect width="232" height="270" rx="15" fill="#201D16" stroke="#C4A66B" stroke-opacity=".7"/>
- <path d="M12 1H220" stroke="#E3C68C" stroke-width="2" class="glint"/>
- <circle cx="32" cy="35" r="15" fill="#3A301C" stroke="#9D8250"/>
- <ellipse cx="32" cy="29" rx="8" ry="3.5" stroke="#E4C98F" stroke-width="1.4" fill="none"/><path d="M24 29V40C24 45 40 45 40 40V29M24 34C24 39 40 39 40 34" stroke="#E4C98F" stroke-width="1.4" fill="none"/>
- <text x="58" y="31" fill="#F2EADB" font-family="Arial" font-size="16" font-weight="700">Data</text><text x="58" y="47" fill="#C6B38C" font-family="monospace" font-size="8" letter-spacing="1">RELATIONAL SYSTEMS</text>
- <text x="20" y="103" fill="#E3C68C" font-family="monospace" font-size="24" font-weight="700">MySQL</text>
- <text x="20" y="128" fill="#E1D7C3" font-family="Arial" font-size="13">Relational modeling</text>
- <path d="M20 151H212" stroke="#D9B978" stroke-opacity=".3"/>
- <rect class="chip" x="20" y="171" width="85" height="26" rx="7"/><text x="62" y="188" text-anchor="middle" fill="#F0E8D6" font-family="monospace" font-size="9">MIGRATIONS</text>
- <rect class="chip" x="113" y="171" width="99" height="26" rx="7"/><text x="162" y="188" text-anchor="middle" fill="#F0E8D6" font-family="monospace" font-size="9">INDEXES</text>
- <text x="20" y="230" fill="#C8B994" font-family="Arial" font-size="11">Schema design</text><text x="20" y="249" fill="#C8B994" font-family="Arial" font-size="11">Constraints &amp; integrity</text>
- <circle cx="212" cy="35" r="3" fill="#E3C68C" class="pulse"/>
-</g>
-<g transform="translate(1020 124)" class="card e">
- <rect width="232" height="270" rx="15" fill="#18211D" stroke="#719783" stroke-opacity=".72"/>
- <path d="M12 1H220" stroke="#B4D8C0" stroke-width="2" class="glint"/>
- <circle cx="32" cy="35" r="15" fill="#263D31" stroke="#719783"/>
- <path d="M24 35L30 41L41 28" stroke="#A8D2B6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
- <text x="58" y="31" fill="#E5F0E8" font-family="Arial" font-size="16" font-weight="700">Quality</text><text x="58" y="47" fill="#A4BDAE" font-family="monospace" font-size="8" letter-spacing="1">ENGINEERING PRACTICE</text>
- <text x="20" y="103" fill="#B4D8C0" font-family="monospace" font-size="23" font-weight="700">Testing</text>
- <text x="20" y="128" fill="#D5E2D9" font-family="Arial" font-size="13">Flutter · PHPUnit</text>
- <path d="M20 151H212" stroke="#8EB49A" stroke-opacity=".3"/>
- <rect class="chip" x="20" y="171" width="85" height="26" rx="7"/><text x="62" y="188" text-anchor="middle" fill="#DCE8DF" font-family="monospace" font-size="9">ANALYSIS</text>
- <rect class="chip" x="113" y="171" width="99" height="26" rx="7"/><text x="162" y="188" text-anchor="middle" fill="#DCE8DF" font-family="monospace" font-size="9">GIT</text>
- <text x="20" y="230" fill="#AFC3B6" font-family="Arial" font-size="11">Regression prevention</text><text x="20" y="249" fill="#AFC3B6" font-family="Arial" font-size="11">Version control workflows</text>
- <circle cx="212" cy="35" r="3" fill="#B4D8C0" class="pulse"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering toolkit</title><desc id="desc">A structured overview of mobile, backend, frontend, data, testing and engineering workflow technologies.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B17"/><stop offset="1" stop-color="#0A100E"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D6B779" stop-opacity=".65"/><stop offset="1" stop-color="#0F766E" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="388" rx="24" fill="url(#bg)" stroke="url(#edge)"/>
+  <text x="34" y="42" fill="#D6B779" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2.5">ENGINEERING TOOLKIT</text>
+  <text x="1165" y="42" text-anchor="end" fill="#91A99B" font-family="monospace" font-size="10" letter-spacing="1.5">CRAFT · SYSTEMS · QUALITY</text>
+  <path d="M32 62H1168" stroke="#D6B779" stroke-opacity=".22"/>
+  <g transform="translate(28 84)">
+    <rect width="216" height="270" rx="16" fill="#10251D" stroke="#4BB997" stroke-opacity=".7"/>
+    <circle cx="28" cy="30" r="13" fill="#174332"/><path d="M22 36L28 23L34 36M24 32H32" stroke="#8BE3C1" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <text x="51" y="27" fill="#E5F1E9" font-family="Arial" font-size="16" font-weight="700">Mobile</text><text x="51" y="44" fill="#7FB49D" font-family="monospace" font-size="9" letter-spacing="1.1">APPLICATIONS</text>
+    <path d="M18 66H198" stroke="#57CDA7" stroke-opacity=".3"/>
+    <text x="18" y="103" fill="#8BE3C1" font-family="monospace" font-size="19" font-weight="700">Flutter</text><text x="18" y="132" fill="#D5E2D9" font-family="Arial" font-size="14">Dart</text>
+    <text x="18" y="181" fill="#A5BDB0" font-family="Arial" font-size="12">UI &amp; state management</text><text x="18" y="203" fill="#A5BDB0" font-family="Arial" font-size="12">API &amp; network integration</text>
+    <text x="18" y="244" fill="#6F9D88" font-family="monospace" font-size="9" letter-spacing="1">MOBILE ENGINEERING</text>
+  </g>
+  <g transform="translate(260 84)">
+    <rect width="216" height="270" rx="16" fill="#211B14" stroke="#D6B779" stroke-opacity=".72"/>
+    <circle cx="28" cy="30" r="13" fill="#3A301C"/><path d="M20 25L28 21L36 25V35L28 40L20 35Z" stroke="#E8CB91" stroke-width="1.6" fill="none"/>
+    <text x="51" y="27" fill="#F4EBDD" font-family="Arial" font-size="16" font-weight="700">Backend</text><text x="51" y="44" fill="#C6B38C" font-family="monospace" font-size="9" letter-spacing="1.1">APPLICATION LOGIC</text>
+    <path d="M18 66H198" stroke="#D6B779" stroke-opacity=".3"/>
+    <text x="18" y="103" fill="#E8CB91" font-family="monospace" font-size="19" font-weight="700">Laravel</text><text x="18" y="132" fill="#E1D7C3" font-family="Arial" font-size="14">PHP · REST APIs</text>
+    <text x="18" y="181" fill="#C5B79C" font-family="Arial" font-size="12">Authentication &amp; authorization</text><text x="18" y="203" fill="#C5B79C" font-family="Arial" font-size="12">Validation &amp; error handling</text>
+    <text x="18" y="244" fill="#BBA77E" font-family="monospace" font-size="9" letter-spacing="1">SERVICE ENGINEERING</text>
+  </g>
+  <g transform="translate(492 84)">
+    <rect width="216" height="270" rx="16" fill="#14221C" stroke="#719783" stroke-opacity=".7"/>
+    <circle cx="28" cy="30" r="13" fill="#263D31"/><path d="M21 25H35M21 30H32M21 35H29" stroke="#B6D8C4" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="51" y="27" fill="#E9EEF8" font-family="Arial" font-size="16" font-weight="700">Frontend</text><text x="51" y="44" fill="#91A99B" font-family="monospace" font-size="9" letter-spacing="1.1">WEB INTERFACES</text>
+    <path d="M18 66H198" stroke="#57CDA7" stroke-opacity=".3"/>
+    <text x="18" y="103" fill="#B6D8C4" font-family="monospace" font-size="19" font-weight="700">Vue.js</text><text x="18" y="132" fill="#DCE8DF" font-family="Arial" font-size="14">JavaScript · TypeScript</text>
+    <text x="18" y="181" fill="#B8C9BE" font-family="Arial" font-size="12">Component-based interfaces</text><text x="18" y="203" fill="#B8C9BE" font-family="Arial" font-size="12">Responsive web experiences</text>
+    <text x="18" y="244" fill="#91A99B" font-family="monospace" font-size="9" letter-spacing="1">INTERFACE ENGINEERING</text>
+  </g>
+  <g transform="translate(724 84)">
+    <rect width="216" height="270" rx="16" fill="#201D16" stroke="#C4A66B" stroke-opacity=".7"/>
+    <circle cx="28" cy="30" r="13" fill="#3A301C"/><ellipse cx="28" cy="25" rx="7" ry="3" stroke="#E4C98F" stroke-width="1.4" fill="none"/><path d="M21 25V35C21 39 35 39 35 35V25M21 30C21 34 35 34 35 30" stroke="#E4C98F" stroke-width="1.4" fill="none"/>
+    <text x="51" y="27" fill="#F2EADB" font-family="Arial" font-size="16" font-weight="700">Data</text><text x="51" y="44" fill="#C6B38C" font-family="monospace" font-size="9" letter-spacing="1.1">RELATIONAL SYSTEMS</text>
+    <path d="M18 66H198" stroke="#D9B978" stroke-opacity=".3"/>
+    <text x="18" y="103" fill="#E3C68C" font-family="monospace" font-size="19" font-weight="700">MySQL</text><text x="18" y="132" fill="#E1D7C3" font-family="Arial" font-size="14">Relational modeling</text>
+    <text x="18" y="181" fill="#C8B994" font-family="Arial" font-size="12">Schema migrations</text><text x="18" y="203" fill="#C8B994" font-family="Arial" font-size="12">Constraints &amp; indexes</text>
+    <text x="18" y="244" fill="#C5B38F" font-family="monospace" font-size="9" letter-spacing="1">DATA ENGINEERING</text>
+  </g>
+  <g transform="translate(956 84)">
+    <rect width="216" height="270" rx="16" fill="#18211D" stroke="#719783" stroke-opacity=".72"/>
+    <circle cx="28" cy="30" r="13" fill="#263D31"/><path d="M21 30L26 35L36 24" stroke="#A8D2B6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="51" y="27" fill="#E5F0E8" font-family="Arial" font-size="16" font-weight="700">Quality</text><text x="51" y="44" fill="#A4BDAE" font-family="monospace" font-size="9" letter-spacing="1.1">ENGINEERING PRACTICE</text>
+    <path d="M18 66H198" stroke="#8EB49A" stroke-opacity=".3"/>
+    <text x="18" y="103" fill="#B4D8C0" font-family="monospace" font-size="18" font-weight="700">Testing</text><text x="18" y="132" fill="#D5E2D9" font-family="Arial" font-size="14">Flutter · PHPUnit</text>
+    <text x="18" y="181" fill="#AFC3B6" font-family="Arial" font-size="12">Static analysis</text><text x="18" y="203" fill="#AFC3B6" font-family="Arial" font-size="12">Git &amp; version control</text>
+    <text x="18" y="244" fill="#8DAA98" font-family="monospace" font-size="9" letter-spacing="1">QUALITY &amp; WORKFLOW</text>
+  </g>
 </svg>

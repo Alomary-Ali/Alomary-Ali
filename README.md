@@ -6,10 +6,6 @@
 
   <img src="assets/hero.svg" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
 
-  <br/>
-
-  <img src="assets/engineering-flow.svg" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
-
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LINKEDIN</a> &nbsp;·&nbsp;
@@ -73,37 +69,29 @@ A modular Laravel project exploring the student journey from academic progress t
 
 ## Open-source & Learning
 
-<div align="center">
-  <img src="assets/open-source-learning.svg" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
-</div>
-
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
 A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it as a learning reference for generative AI research, courses, tools, notebooks, and interview preparation. Original authorship remains with the upstream project.
 
-## Open-source Contributions
-
-<div align="center">
-  <img src="assets/contributions.svg" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
-</div>
-
-- [Laravel Framework · PR #62756](https://github.com/laravel/framework/pull/62756): fixes translation choice resolution for custom locale chains, including fallback and pluralization behavior. **Open, not merged.**
-- [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294): detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage. **Open, not merged.**
-
 ## GitHub Activity
 
 <div align="center">
-  <img src="profile/stats.svg" alt="Verified profile snapshot: 17 public repositories, two open-source pull requests and three core technology pillars" width="100%" />
-  <img src="profile/top-langs.svg" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="49%" />
+  <img src="profile/stats.svg" alt="GitHub overview: public repositories, stars earned, followers and following" width="49%" />
+  <img src="profile/top-langs.svg" alt="Most used programming languages across public non-fork repositories" width="49%" />
 </div>
 
-<p align="center"><sub>The 17-public-repository count is an account snapshot from 4 December 2026 and includes public forks. The technology panel shows the core stack, not a byte-weighted language ranking. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live follower, following and repository counts.</sub></p>
-
-## Education & Contact
+<p align="center"><sub>Profile metrics use public, non-fork repositories. Language shares are weighted by code bytes; private repositories are excluded.</sub></p>
 
 <div align="center">
-  <img src="assets/education-contact.svg" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="GitHub contributions: total contributions, current streak and longest streak" width="100%" />
 </div>
+
+## Education
+
+**Bachelor of Information Technology**  
+Al-Rasheed Smart University · 2022–2026
+
+## Contact
 
 - Email: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
 - LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
