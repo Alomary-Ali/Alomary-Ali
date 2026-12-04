@@ -77,6 +77,11 @@
 
 ## المصادر المفتوحة والتعلم
 
+<div align="center">
+  <img src="assets/open-source-learning.svg" alt="نسخة تعليمية متفرعة من دليل الذكاء الاصطناعي التوليدي مع الحفاظ على نسبة العمل للمصدر الأصلي" width="100%" />
+</div>
+
+
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
 نسخة **Fork** من [الدليل الأصلي الذي أنشأته Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide). أحتفظ بها كمرجع للتعلم واستكشاف أبحاث الذكاء الاصطناعي التوليدي ودوراته وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء نسبة العمل إلى المشروع الأصلي واضحة.
