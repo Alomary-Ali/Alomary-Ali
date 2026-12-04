@@ -100,7 +100,7 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 <p align="center"><sub>Profile metrics use public, non-fork repositories. Language shares are weighted by code bytes; private repositories are excluded.</sub></p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="GitHub contributions: total contributions, current streak and longest streak" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" alt="GitHub contributions: total contributions, current streak and longest streak" width="100%" />
 </div>
 
 ## Education
