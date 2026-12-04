@@ -2,7 +2,15 @@
 
   <a href="README.md">ENGLISH</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a>
 
-  <br/><br/><br/><br/><p>
+  <br/><br/>
+
+  <img src="assets/hero.svg" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
+
+  <br/>
+
+  <img src="assets/engineering-flow.svg" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
+
+  <p>
     <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LINKEDIN</a> &nbsp;·&nbsp;
     <a href="https://alomary-ali.site.je">PORTFOLIO</a>
@@ -16,13 +24,11 @@ I'm a **Full-Stack Developer** building mobile and web applications with **Flutt
 
 I work across the application lifecycle: shaping interfaces, integrating APIs, implementing backend workflows, and structuring relational data. I value maintainability, reliable behavior, and engineering decisions that serve the product.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/main/assets/hero.svg?v=20261204-absolute-07" alt="Ali Al-Omary, Full-Stack Developer" width="100%" />
-</p>
-
-<img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/main/assets/engineering-flow.svg?v=20261204-absolute-07" alt="Four-stage engineering workflow from understanding to refinement" width="100%" />
-
 ## Engineering Toolkit
+
+<div align="center">
+  <img src="assets/tech-stack.svg" alt="Flutter and Dart, Laravel and PHP, Vue.js, JavaScript, TypeScript, MySQL, testing, static analysis and Git" width="100%" />
+</div>
 
 | Area | Technologies & practices |
 |---|---|
@@ -32,16 +38,11 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 | Data | MySQL, relational modeling, migrations, constraints, indexes |
 | Quality | Flutter testing, PHPUnit, static analysis, Git |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/main/assets/tech-stack.svg?v=20261204-absolute-07" alt="Mobile, backend, frontend, data and quality engineering toolkit" width="100%" />
-</p>
-
 ## Selected Engineering Work
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/main/assets/projects.svg?v=20261204-absolute-07" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />
-</p>
-
+<div align="center">
+  <img src="assets/projects.svg" alt="NAHJ, BNAYTIC and Student Success engineering project showcase" width="100%" />
+</div>
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **Knowledge platform · In development**
@@ -72,11 +73,9 @@ A modular Laravel project exploring the student journey from academic progress t
 
 ## Open-source & Learning
 
-<p align="center">
-
-  <img src="assets/open-source-learning.svg?v=20261204-rebuild-01" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
-
-</p>
+<div align="center">
+  <img src="assets/open-source-learning.svg" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
+</div>
 
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
@@ -84,11 +83,9 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 
 ## Open-source Contributions
 
-<p align="center">
-
-  <img src="assets/contributions.svg?v=20261204-rebuild-01" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
-
-</p>
+<div align="center">
+  <img src="assets/contributions.svg" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
+</div>
 
 - [Laravel Framework · PR #62756](https://github.com/laravel/framework/pull/62756): fixes translation choice resolution for custom locale chains, including fallback and pluralization behavior. **Open, not merged.**
 - [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294): detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage. **Open, not merged.**
@@ -96,19 +93,17 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 ## GitHub Activity
 
 <div align="center">
-  <img src="profile/stats.svg?v=20261204-rebuild-01" alt="Profile snapshot: mobile, backend and frontend engineering with open-source contributions" width="100%" />
-  <img src="profile/top-langs.svg?v=20261204-rebuild-01" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="100%" />
+  <img src="profile/stats.svg" alt="Verified profile snapshot: 17 public repositories, two open-source pull requests and three core technology pillars" width="100%" />
+  <img src="profile/top-langs.svg" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="49%" />
 </div>
 
-<p align="center"><sub>The panels summarize the engineering focus and selected profile details. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live account activity.</sub></p>
+<p align="center"><sub>The 17-public-repository count is an account snapshot from 4 December 2026 and includes public forks. The technology panel shows the core stack, not a byte-weighted language ranking. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live follower, following and repository counts.</sub></p>
 
 ## Education & Contact
 
-<p align="center">
-
-  <img src="assets/education-contact.svg?v=20261204-rebuild-01" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
-
-</p>
+<div align="center">
+  <img src="assets/education-contact.svg" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
+</div>
 
 - Email: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
 - LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
