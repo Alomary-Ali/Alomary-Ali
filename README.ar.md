@@ -4,11 +4,11 @@
 
   <br/><br/>
 
-  <img src="assets/hero.svg?v=20261204-hero-layout" alt="علي العمري | مطور Full-Stack" width="100%" />
+  <img src="assets/hero.svg?v=20261204-layout-audit-2" alt="علي العمري | مطور Full-Stack" width="100%" />
 
   <br/><br/>
 
-  <img src="assets/engineering-flow.svg" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
+  <img src="assets/engineering-flow.svg?v=20261204-layout-audit-2" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
 
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
@@ -28,7 +28,7 @@
 
 <p align="center">
 
-  <img src="assets/tech-stack.svg" alt="Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript وMySQL والاختبارات والتحليل الساكن وGit" width="100%" />
+  <img src="assets/tech-stack.svg?v=20261204-layout-audit-2" alt="Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript وMySQL والاختبارات والتحليل الساكن وGit" width="100%" />
 
 </p>
 
@@ -44,7 +44,7 @@
 
 <p align="center">
 
-  <img src="assets/projects.svg" alt="عرض مشاريع نهج وبنايتي ورفيق الطالب" width="100%" />
+  <img src="assets/projects.svg?v=20261204-layout-audit-2" alt="عرض مشاريع نهج وبنايتي ورفيق الطالب" width="100%" />
 
 </p>
 
@@ -79,7 +79,7 @@
 
 <p align="center">
 
-  <img src="assets/open-source-learning.svg" alt="نسخة تعليمية متفرعة من دليل الذكاء الاصطناعي التوليدي مع الحفاظ على نسبة العمل للمصدر الأصلي" width="100%" />
+  <img src="assets/open-source-learning.svg?v=20261204-layout-audit-2" alt="نسخة تعليمية متفرعة من دليل الذكاء الاصطناعي التوليدي مع الحفاظ على نسبة العمل للمصدر الأصلي" width="100%" />
 
 </p>
 
@@ -91,7 +91,7 @@
 
 <p align="center">
 
-  <img src="assets/contributions.svg" alt="مساهمتان مفتوحتان وغير مدمجتين في Laravel Framework وeslint-plugin-vue" width="100%" />
+  <img src="assets/contributions.svg?v=20261204-layout-audit-2" alt="مساهمتان مفتوحتان وغير مدمجتين في Laravel Framework وeslint-plugin-vue" width="100%" />
 
 </p>
 
@@ -101,8 +101,8 @@
 ## نشاط GitHub
 
 <div align="center">
-  <img src="profile/stats.svg" alt="ملخص موثق للحساب: 17 مستودعاً عاماً ومساهمتان مفتوحتان وثلاث ركائز تقنية" width="100%" />
-  <img src="profile/top-langs.svg" alt="التقنيات الأساسية: Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript" width="100%" />
+  <img src="profile/stats.svg?v=20261204-layout-audit-2" alt="ملخص موثق للحساب: 17 مستودعاً عاماً ومساهمتان مفتوحتان وثلاث ركائز تقنية" width="100%" />
+  <img src="profile/top-langs.svg?v=20261204-layout-audit-2" alt="التقنيات الأساسية: Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript" width="100%" />
 </div>
 
 <p align="center"><sub>عدد المستودعات العامة البالغ 17 هو لقطة للحساب بتاريخ 4 ديسمبر 2026 ويشمل المستودعات المتفرعة Forks. يعرض قسم التقنيات المجموعة الأساسية ولا يدّعي ترتيب اللغات بحسب حجم الشيفرة. راجع <a href="https://github.com/Alomary-Ali">حساب GitHub</a> للاطلاع على أعداد المتابعين والمستودعات المباشرة.</sub></p>
@@ -111,7 +111,7 @@
 
 <p align="center">
 
-  <img src="assets/education-contact.svg" alt="بكالوريوس تقنية المعلومات في جامعة الرشيد الذكية من 2022 إلى 2026 مع وسائل التواصل" width="100%" />
+  <img src="assets/education-contact.svg?v=20261204-layout-audit-2" alt="بكالوريوس تقنية المعلومات في جامعة الرشيد الذكية من 2022 إلى 2026 مع وسائل التواصل" width="100%" />
 
 </p>
 
