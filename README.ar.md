@@ -6,6 +6,10 @@
 
   <img src="assets/hero.svg" alt="علي العمري | مطور Full-Stack" width="100%" />
 
+  <br/>
+
+  <img src="assets/engineering-flow.svg" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
+
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LinkedIn</a> &nbsp;·&nbsp;
