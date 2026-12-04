@@ -17,13 +17,16 @@
 أعمل عبر مختلف مراحل تطوير التطبيق: بناء الواجهات، وتكامل واجهات API، وتنفيذ منطق الخادم، وتنظيم البيانات العلائقية. أهتم بقابلية الصيانة، وموثوقية التطبيق، والقرارات الهندسية التي تخدم المنتج.
 
 <p align="center">
-  <img src="assets/hero.svg?v=20261204-rebuild-03" alt="علي العمري، مطور Full-Stack" width="100%" />\n</p>
+  <img src="assets/hero.svg?v=20261204-rebuild-03" alt="علي العمري، مطور Full-Stack" width="100%" />
+</p>
 
 <img src="assets/engineering-flow.svg?v=20261204-rebuild-03" alt="مراحل العمل الهندسي من فهم المشكلة إلى التحسين" width="100%" />
 
 ## مجموعة الأدوات الهندسية
 
-<p align="center">\n  <img src="assets/projects.svg?v=20261204-rebuild-03" alt="مشاريع نهج وBNAYTIC ورفيق الطالب" width="100%" />\n</p>
+<p align="center">
+  <img src="assets/projects.svg?v=20261204-rebuild-03" alt="مشاريع نهج وBNAYTIC ورفيق الطالب" width="100%" />
+</p>
 
 | المجال | التقنيات والممارسات |
 |---|---|
@@ -33,7 +36,9 @@
 | البيانات | MySQL والنمذجة العلائقية والترحيلات والقيود والفهارس |
 | الجودة | اختبارات Flutter وPHPUnit والتحليل الساكن وGit |
 
-<p align="center">\n  ${blocks[path].toolkit}\n</p>
+<p align="center">
+  <img src="assets/tech-stack.svg?v=20261204-rebuild-04" alt="تقنيات تطبيقات الهواتف والخلفية والواجهات والبيانات والجودة" width="100%" />
+</p>
 
 ## مشاريع هندسية مختارة
 
