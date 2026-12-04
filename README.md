@@ -90,7 +90,7 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 
 <div align="center">
   <p>
-    <img src="profile/stats.svg" alt="GitHub overview: public repositories, stars earned, followers and following" width="495" />
+    <img src="profile/stats.svg" alt="GitHub overview: active public repositories, stars earned, followers and following" width="495" />
   </p>
   <p>
     <img src="profile/top-langs.svg" alt="Most used programming languages across public non-fork repositories" width="495" />
