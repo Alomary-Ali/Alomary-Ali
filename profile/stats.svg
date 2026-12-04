@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
 <title id="title">GitHub overview for Alomary-Ali</title>
-<desc id="desc">Live public repository, star, follower and following counts from GitHub.</desc>
+<desc id="desc">Public repository, star, follower and following counts from GitHub, refreshed by the daily profile workflow.</desc>
 <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F766E"/><stop offset="1" stop-color="#D6B779"/></linearGradient></defs>
 <style>
 .label{font:600 11px Arial,sans-serif;letter-spacing:.5px;fill:#E8EFEA}.value{font:700 15px Arial,sans-serif;fill:#D6B779}
@@ -12,7 +12,7 @@
 <rect x="1" y="1" width="493" height="193" rx="14" fill="#0B1210" stroke="#24443A"/>
 <path d="M15 2H480" stroke="url(#edge)" stroke-width="2"/>
 <text x="24" y="35" fill="#D6B779" font-family="Arial,sans-serif" font-size="16" font-weight="700">GitHub Overview</text>
-<text x="470" y="34" text-anchor="end" fill="#91A99B" font-family="monospace" font-size="9">LIVE PUBLIC DATA</text>
+<text x="470" y="34" text-anchor="end" fill="#91A99B" font-family="monospace" font-size="9">PUBLIC DATA SNAPSHOT</text>
 <g class="metric metric-0"><circle cx="30" cy="72" r="3.5" fill="#78CDB0"/><text x="45" y="76" class="label">ACTIVE PUBLIC REPOSITORIES</text><text x="282" y="76" class="value" text-anchor="end">11</text></g><g class="metric metric-1"><circle cx="30" cy="101" r="3.5" fill="#D6B779"/><text x="45" y="105" class="label">STARS EARNED</text><text x="282" y="105" class="value" text-anchor="end">2</text></g><g class="metric metric-2"><circle cx="30" cy="130" r="3.5" fill="#78CDB0"/><text x="45" y="134" class="label">FOLLOWERS</text><text x="282" y="134" class="value" text-anchor="end">6</text></g><g class="metric metric-3"><circle cx="30" cy="159" r="3.5" fill="#D6B779"/><text x="45" y="163" class="label">FOLLOWING</text><text x="282" y="163" class="value" text-anchor="end">24</text></g>
 <circle cx="391" cy="112" r="48" fill="#101B17" stroke="#24443A" stroke-width="1.5"/>
 <circle class="orbit" cx="391" cy="112" r="39" fill="none" stroke="#0F766E" stroke-width="2" stroke-dasharray="3 6"/>
