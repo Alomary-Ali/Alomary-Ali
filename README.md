@@ -17,15 +17,15 @@ I'm a **Full-Stack Developer** building mobile and web applications with **Flutt
 I work across the application lifecycle: shaping interfaces, integrating APIs, implementing backend workflows, and structuring relational data. I value maintainability, reliable behavior, and engineering decisions that serve the product.
 
 <p align="center">
-  <img src="assets/hero.svg?v=20261204-rebuild-03" alt="Ali Al-Omary, Full-Stack Developer" width="100%" />
+  <img src="assets/hero.svg?v=20261204-rebuild-05" alt="Ali Al-Omary, Full-Stack Developer" width="100%" />
 </p>
 
-<img src="assets/engineering-flow.svg?v=20261204-rebuild-03" alt="Four-stage engineering workflow from understanding to refinement" width="100%" />
+<img src="assets/engineering-flow.svg?v=20261204-rebuild-05" alt="Four-stage engineering workflow from understanding to refinement" width="100%" />
 
 ## Engineering Toolkit
 
 <p align="center">
-  <img src="assets/projects.svg?v=20261204-rebuild-03" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />
+  <img src="assets/projects.svg?v=20261204-rebuild-05" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />
 </p>
 
 | Area | Technologies & practices |
@@ -37,7 +37,7 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 | Quality | Flutter testing, PHPUnit, static analysis, Git |
 
 <p align="center">
-  <img src="assets/tech-stack.svg?v=20261204-rebuild-04" alt="Mobile, backend, frontend, data and quality engineering toolkit" width="100%" />
+  <img src="assets/tech-stack.svg?v=20261204-rebuild-05" alt="Mobile, backend, frontend, data and quality engineering toolkit" width="100%" />
 </p>
 
 ## Selected Engineering Work
