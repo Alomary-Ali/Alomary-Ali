@@ -77,6 +77,15 @@
 
 نسخة **Fork** من [الدليل الأصلي الذي أنشأته Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide). أحتفظ بها كمرجع للتعلم واستكشاف أبحاث الذكاء الاصطناعي التوليدي ودوراته وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء نسبة العمل إلى المشروع الأصلي واضحة.
 
+## مساهمات المصادر المفتوحة
+
+<div align="center">
+  <img src="assets/contributions.svg" alt="مساهمتان مفتوحتان وغير مدمجتين في Laravel Framework وeslint-plugin-vue" width="100%" />
+</div>
+
+- [Laravel Framework · PR #62756](https://github.com/laravel/framework/pull/62756): معالجة اختيار الترجمات عبر سلسلة اللغات المخصصة، مع تغطية الرجوع الاحتياطي وقواعد الجمع. **مفتوح ولم يُدمج بعد.**
+- [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294): اكتشاف المفاتيح الصريحة المكررة بين فروع Vue 3 الشرطية، مع توثيق القاعدة واختبارات الانحدار. **مفتوح ولم يُدمج بعد.**
+
 ## نشاط GitHub
 
 <div align="center">
