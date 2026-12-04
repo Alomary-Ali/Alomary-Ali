@@ -16,13 +16,14 @@ I'm a **Full-Stack Developer** building mobile and web applications with **Flutt
 
 I work across the application lifecycle: shaping interfaces, integrating APIs, implementing backend workflows, and structuring relational data. I value maintainability, reliable behavior, and engineering decisions that serve the product.
 
-<p align="center">\n  <img src="assets/hero.svg?v=20261204-rebuild-02" alt="Ali Al-Omary, Full-Stack Developer" width="100%" />\n</p>
+<p align="center">
+  <img src="assets/hero.svg?v=20261204-rebuild-03" alt="Ali Al-Omary, Full-Stack Developer" width="100%" />\n</p>
 
-<img src="assets/engineering-flow.svg?v=20261204-rebuild-02" alt="Four-stage engineering workflow from understanding to refinement" width="100%" />
+<img src="assets/engineering-flow.svg?v=20261204-rebuild-03" alt="Four-stage engineering workflow from understanding to refinement" width="100%" />
 
 ## Engineering Toolkit
 
-<p align="center">\n  <img src="assets/projects.svg?v=20261204-rebuild-02" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />\n</p>
+<p align="center">\n  <img src="assets/projects.svg?v=20261204-rebuild-03" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />\n</p>
 
 | Area | Technologies & practices |
 |---|---|
