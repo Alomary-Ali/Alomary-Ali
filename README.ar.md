@@ -2,10 +2,9 @@
 
   <a href="README.md">ENGLISH</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a>
 
-  <br/><br/>
+  <br/>
 
   <img src="assets/hero.svg" alt="علي العمري | مطور Full-Stack" width="100%" />
-
   <br/>
 
   <img src="assets/engineering-flow.svg" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
@@ -90,21 +89,17 @@
 ## نشاط GitHub
 
 <div align="center">
-  <p>
-    <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة النشطة والنجوم والمتابعون والحسابات التي أتابعها" width="495" />
-  </p>
-  <p>
-    <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="495" />
-  </p>
+  <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة النشطة والنجوم والمتابعون والحسابات التي أتابعها" width="49%" />
+  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" />
 </div>
 
 <p align="center"><sub>تشمل أعداد المستودعات والنجوم المستودعات العامة النشطة غير المتفرعة فقط. وتُحسب نسب اللغات وفق حجم الشيفرة. تُستبعد المستودعات المؤرشفة والخاصة من هذه الإحصائيات.</sub></p>
 
 <div align="center">
   <img src="profile/streak-motion.svg" alt="تصميم متحرك يبرز سلسلة المساهمات اليومية" width="100%" />
-  <br/>
+  <br/><br/>
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
-  <br/>
+  <br/><br/>
   <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="رسم متحرك لشبكة مساهمات GitHub" width="100%" />
 </div>
 
