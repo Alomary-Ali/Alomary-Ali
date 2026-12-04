@@ -33,9 +33,9 @@
  <g font-family="monospace" font-size="10" letter-spacing="2"><circle cx="52" cy="42" r="4" fill="#8BE3C1" class="pulse"/><text x="68" y="46" fill="#B8C9BE">ACADEMIC BACKGROUND</text><text x="1228" y="46" text-anchor="end" fill="#91A99B">EDUCATION / 01</text></g>
  <g transform="translate(150 112)" class="enter">
   <text x="0" y="0" fill="#D6B779" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2.5">BACHELOR'S DEGREE</text>
-  <text x="-2" y="54" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700">Information Technology</text>
-  <text x="0" y="91" fill="#C7D8CD" font-family="Arial,Helvetica,sans-serif" font-size="19">Al-Rasheed Smart University</text>
-  <path d="M0 119H520" stroke="#496B59"/><path d="M0 119H520" stroke="url(#gold)" stroke-width="2" class="draw"/>
+  <text x="22" y="54" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700">Information Technology</text>
+  <text x="22" y="91" fill="#C7D8CD" font-family="Arial,Helvetica,sans-serif" font-size="19">Al-Rasheed Smart University</text>
+  <path d="M22 119H520" stroke="#496B59"/><path d="M0 119H520" stroke="url(#gold)" stroke-width="2" class="draw"/>
   <g transform="translate(0 145)" font-family="monospace"><rect width="172" height="34" rx="9" fill="#14271F" stroke="#3D8068"/><circle cx="17" cy="17" r="4" fill="#8BE3C1" class="pulse"/><text x="31" y="21" fill="#D8F1E5" font-size="11" letter-spacing="1">2022 — 2026</text><text x="194" y="21" fill="#91A99B" font-size="10" letter-spacing="1.2">ACADEMIC JOURNEY</text></g>
  </g>
  <g transform="translate(920 150)">
