@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-labelledby="title desc">
+<title id="title">Animated GitHub streak highlight</title>
+<desc id="desc">An animated emerald and gold visual accent for the live GitHub contribution streak card shown below.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D19"/><stop offset=".55" stop-color="#0B1210"/><stop offset="1" stop-color="#17251E"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0F766E"/><stop offset=".52" stop-color="#D6B779"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#D97706" stop-opacity=".34"/><stop offset="1" stop-color="#D97706" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+  <style>
+    .eyebrow{font:700 11px Arial,sans-serif;letter-spacing:3px;fill:#91A99B}
+    .heading{font:700 25px Arial,sans-serif;letter-spacing:1px;fill:#E8EFEA}
+    .sub{font:13px Arial,sans-serif;letter-spacing:.6px;fill:#A9BDB1}
+    .orbit{transform-origin:83px 84px;animation:orbit 8s linear infinite}
+    .orbit2{transform-origin:83px 84px;animation:orbit 13s linear infinite reverse}
+    .flame{transform-origin:83px 88px;animation:flame 1.8s ease-in-out infinite}
+    .pulse{transform-origin:83px 84px;animation:pulse 2.4s ease-out infinite}
+    .sweep{animation:sweep 4.8s ease-in-out infinite}
+    .spark{animation:spark 2.2s ease-in-out infinite}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @keyframes flame{0%,100%{transform:translateY(1px) scale(.96);filter:drop-shadow(0 0 3px #D97706)}50%{transform:translateY(-3px) scale(1.05);filter:drop-shadow(0 0 11px #D97706)}}
+    @keyframes pulse{0%{transform:scale(.72);opacity:.65}100%{transform:scale(1.55);opacity:0}}
+    @keyframes sweep{0%,12%{transform:translateX(-360px);opacity:0}30%{opacity:.55}65%,100%{transform:translateX(1120px);opacity:0}}
+    @keyframes spark{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.35)}}
+    @media(prefers-reduced-motion:reduce){.orbit,.orbit2,.flame,.pulse,.sweep,.spark{animation:none!important}.pulse{opacity:.25;transform:scale(1)}}
+  </style>
+</defs>
+<rect x="1" y="1" width="998" height="166" rx="18" fill="url(#bg)" stroke="#24443A"/>
+<path d="M18 2H982" stroke="url(#edge)" stroke-width="2"/>
+<ellipse cx="83" cy="84" rx="70" ry="66" fill="url(#glow)" filter="url(#blur)"/>
+<circle class="pulse" cx="83" cy="84" r="39" fill="none" stroke="#D97706" stroke-width="1.5"/>
+<circle cx="83" cy="84" r="35" fill="none" stroke="#24443A" stroke-width="1.5"/>
+<g class="orbit"><ellipse cx="83" cy="84" rx="51" ry="18" fill="none" stroke="#0F766E" stroke-width="1.4" opacity=".9"/><circle cx="133" cy="84" r="3.5" fill="#D6B779"/></g>
+<g class="orbit2"><ellipse cx="83" cy="84" rx="44" ry="25" fill="none" stroke="#D6B779" stroke-width="1" opacity=".65"/><circle cx="83" cy="59" r="2.5" fill="#78CDB0"/></g>
+<g class="flame" transform="translate(62 55)" fill="none" stroke-linejoin="round">
+ <path d="M22 2C25 15 12 17 16 29C8 24 7 18 10 12C2 19 0 27 4 35C8 44 20 47 29 40C39 32 34 19 22 2Z" fill="#D97706" stroke="#F2C879" stroke-width="1.2"/>
+ <path d="M21 22C23 29 17 30 19 37C13 34 13 29 16 26C12 29 11 35 15 39C19 43 26 40 27 35C28 30 25 26 21 22Z" fill="#FFF0C2" stroke="none"/>
+</g>
+<circle class="spark" cx="35" cy="47" r="2" fill="#D6B779"/>
+<circle class="spark" cx="132" cy="120" r="2.3" fill="#78CDB0" style="animation-delay:.7s"/>
+<circle class="spark" cx="145" cy="53" r="1.8" fill="#D6B779" style="animation-delay:1.2s"/>
+<g transform="translate(190 0)">
+ <text x="0" y="54" class="eyebrow">CONSISTENCY IN MOTION</text>
+ <text x="0" y="91" class="heading">CURRENT STREAK</text>
+ <text x="1" y="119" class="sub">Every contribution adds another chapter.</text>
+ <rect x="0" y="137" width="172" height="2" rx="1" fill="#24443A"/>
+ <rect x="0" y="137" width="172" height="2" rx="1" fill="url(#edge)" opacity=".9">
+  <animate attributeName="width" values="22;172;22" dur="4s" repeatCount="indefinite"/>
+ </rect>
+</g>
+<g transform="translate(790 0)" opacity=".8">
+ <text x="0" y="76" font-family="monospace" font-size="10" letter-spacing="2" fill="#91A99B">DAILY</text>
+ <text x="0" y="96" font-family="monospace" font-size="10" letter-spacing="2" fill="#91A99B">MOMENTUM</text>
+ <path d="M0 110H132" stroke="#24443A"/>
+ <path d="M0 110H132" stroke="#0F766E" stroke-width="2" stroke-dasharray="24 108">
+  <animate attributeName="stroke-dashoffset" from="132" to="0" dur="3.5s" repeatCount="indefinite"/>
+ </path>
+</g>
+<rect class="sweep" x="-180" y="0" width="120" height="168" fill="#D6B779" opacity=".12" transform="skewX(-18)"/>
+</svg>
