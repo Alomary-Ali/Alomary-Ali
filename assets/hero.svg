@@ -95,7 +95,7 @@
   <path d="M18 258H430" stroke="#8BE3C1" stroke-opacity=".12" class="flow"/>
  </g>
  <g class="float" font-family="monospace" font-size="9" letter-spacing="1">
-  <rect x="714" y="87" width="102" height="25" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".6"/><circle cx="727" cy="99" r="3" fill="#8BE3C1" class="pulse"/><text x="738" y="102" fill="#CDE9DA">MOBILE</text>
+  <rect x="630" y="390" width="102" height="25" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".6"/><circle cx="643" cy="402" r="3" fill="#8BE3C1" class="pulse"/><text x="654" y="405" fill="#CDE9DA">MOBILE</text>
  </g>
  <g class="float float2" font-family="monospace" font-size="9" letter-spacing="1">
   <rect x="1110" y="390" width="92" height="25" rx="7" fill="#211C13" stroke="#D6B779" stroke-opacity=".6"/><circle cx="1123" cy="402" r="3" fill="#D6B779" class="pulse"/><text x="1134" y="405" fill="#F2E7D0">SYSTEMS</text>
