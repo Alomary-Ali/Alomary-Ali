@@ -6,6 +6,10 @@
 
   <img src="assets/hero.svg" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
 
+  <br/><br/>
+
+  <img src="assets/engineering-flow.svg" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
+
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LINKEDIN</a> &nbsp;·&nbsp;
@@ -22,13 +26,27 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 ## Engineering Toolkit
 
-- **Mobile:** Flutter, Dart, state management, API and network integration.
-- **Backend:** Laravel, PHP, REST APIs, authentication, authorization, and validation.
-- **Frontend:** Vue.js, JavaScript, TypeScript, and component-based interfaces.
-- **Data:** MySQL, relational modeling, migrations, constraints, and indexes.
-- **Quality:** Flutter testing, PHPUnit, static analysis, and Git.
+<p align="center">
+
+  <img src="assets/tech-stack.svg" alt="Flutter and Dart, Laravel and PHP, Vue.js, JavaScript, TypeScript, MySQL, testing, static analysis and Git" width="100%" />
+
+</p>
+
+| Area | Technologies & practices |
+|---|---|
+| Mobile | Flutter, Dart, state management, API and network integration |
+| Backend | Laravel, PHP, REST APIs, authentication, authorization, validation |
+| Frontend | Vue.js, JavaScript, TypeScript, component-based interfaces |
+| Data | MySQL, relational modeling, migrations, constraints, indexes |
+| Quality | Flutter testing, PHPUnit, static analysis, Git |
 
 ## Selected Engineering Work
+
+<p align="center">
+
+  <img src="assets/projects.svg" alt="NAHJ, BNAYTIC and Student Success engineering project showcase" width="100%" />
+
+</p>
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **Knowledge platform · In development**
@@ -59,19 +77,43 @@ A modular Laravel project exploring the student journey from academic progress t
 
 ## Open-source & Learning
 
+<p align="center">
+
+  <img src="assets/open-source-learning.svg" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
+
+</p>
+
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
 A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it as a learning reference for generative AI research, courses, tools, notebooks, and interview preparation. Original authorship remains with the upstream project.
 
 ## Open-source Contributions
 
+<p align="center">
+
+  <img src="assets/contributions.svg" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
+
+</p>
+
 - [Laravel Framework · PR #62756](https://github.com/laravel/framework/pull/62756): fixes translation choice resolution for custom locale chains, including fallback and pluralization behavior. **Open, not merged.**
 - [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294): detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage. **Open, not merged.**
 
+## GitHub Activity
+
+<div align="center">
+  <img src="profile/stats.svg" alt="Verified profile snapshot: 17 public repositories, two open-source pull requests and three core technology pillars" width="100%" />
+  <img src="profile/top-langs.svg" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="100%" />
+</div>
+
+<p align="center"><sub>The 17-public-repository count is an account snapshot from 4 December 2026 and includes public forks. The technology panel shows the core stack, not a byte-weighted language ranking. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live follower, following and repository counts.</sub></p>
+
 ## Education & Contact
 
-**Bachelor of Information Technology**  
-Al-Rasheed Smart University · 2022–2026
+<p align="center">
+
+  <img src="assets/education-contact.svg" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
+
+</p>
 
 - Email: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
 - LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
