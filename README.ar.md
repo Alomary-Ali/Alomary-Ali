@@ -2,15 +2,7 @@
 
   <a href="README.md">ENGLISH</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a>
 
-  <br/><br/>
-
-  <img src="assets/hero.svg?v=20261204-rebuild-01" alt="علي العمري | مطور Full-Stack" width="100%" />
-
-  <br/><br/>
-
-  <img src="assets/engineering-flow.svg?v=20261204-rebuild-01" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
-
-  <p>
+  <br/><br/><br/><br/><p>
     <a href="mailto:ali.q.alomary@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://alomary-ali.site.je">معرض الأعمال</a>
@@ -26,11 +18,7 @@
 
 ## مجموعة الأدوات الهندسية
 
-<p align="center">
-
-  <img src="assets/tech-stack.svg?v=20261204-rebuild-01" alt="Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript وMySQL والاختبارات والتحليل الساكن وGit" width="100%" />
-
-</p>
+<p align="center"></p>
 
 | المجال | التقنيات والممارسات |
 |---|---|
@@ -42,11 +30,7 @@
 
 ## مشاريع هندسية مختارة
 
-<p align="center">
-
-  <img src="assets/projects.svg?v=20261204-rebuild-01" alt="عرض مشاريع نهج وبنايتي ورفيق الطالب" width="100%" />
-
-</p>
+<p align="center"></p>
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **منصة معرفة · قيد التطوير**
