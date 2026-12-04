@@ -97,12 +97,14 @@
   </p>
 </div>
 
-<p align="center"><sub>تعتمد الإحصائيات على المستودعات العامة الأصلية فقط. تُحسب نسب اللغات وفق حجم الشيفرة، ولا تشمل المستودعات الخاصة.</sub></p>
+<p align="center"><sub>تشمل أعداد المستودعات والنجوم المستودعات العامة النشطة غير المتفرعة فقط. وتُحسب نسب اللغات وفق حجم الشيفرة. تُستبعد المستودعات المؤرشفة والخاصة من هذه الإحصائيات.</sub></p>
 
 <div align="center">
-  <img src="profile/streak-motion.svg" alt="Animated current GitHub contribution streak visual" width="100%" />
+  <img src="profile/streak-motion.svg" alt="تصميم متحرك يبرز سلسلة المساهمات اليومية" width="100%" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="رسم متحرك لشبكة مساهمات GitHub" width="100%" />
 </div>
 
 ## التعليم
