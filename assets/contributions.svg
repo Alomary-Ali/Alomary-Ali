@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+<title id="title">Open-source contributions</title>
+<desc id="desc">Two open pull requests: a Laravel framework translation locale-chain fix and a Vue ESLint duplicate conditional key rule fix. Neither pull request is merged.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111C17"/><stop offset="1" stop-color="#0B1210"/></linearGradient>
+ <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#194B38"/><stop offset="1" stop-color="#10251B"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0DDAF"/><stop offset="1" stop-color="#B58C4D"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#D6B779" stroke-opacity=".055"/></pattern>
+</defs>
+<style>
+ .panel{animation:rise .8s ease-out both}.p2{animation-delay:.2s}
+ .orbit{transform-origin:center;animation:rotate 18s linear infinite}
+ .pulse{animation:pulse 3s ease-in-out infinite}
+ .trace{stroke-dasharray:7 10;animation:trace 12s linear infinite}
+ @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+ @keyframes rotate{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+ @keyframes trace{to{stroke-dashoffset:-170}}
+ @media(prefers-reduced-motion:reduce){.panel,.orbit,.pulse,.trace{animation:none!important}}
+</style>
+<rect width="1280" height="390" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="390" rx="24" fill="url(#grid)"/>
+<rect x="1" y="1" width="1278" height="388" rx="23" fill="none" stroke="#24443A"/>
+<text x="48" y="52" fill="#D6B779" font-family="monospace" font-size="11" font-weight="700" letter-spacing="3">OPEN-SOURCE CONTRIBUTIONS</text>
+<text x="48" y="89" fill="#E8EFEA" font-family="Arial,sans-serif" font-size="26" font-weight="700">Small, focused fixes for tools developers rely on.</text>
+<path d="M48 110H1232" stroke="#D6B779" stroke-opacity=".24"/>
+<g class="panel" transform="translate(48 138)">
+ <rect width="568" height="208" rx="16" fill="url(#emerald)" stroke="#3D8068" stroke-opacity=".8"/>
+ <path d="M1 18Q1 1 18 1H550Q567 1 567 18" fill="none" stroke="#78CDB0" stroke-width="2" class="trace"/>
+ <circle cx="52" cy="55" r="22" fill="#0B1711" stroke="#78CDB0" stroke-opacity=".7"/>
+ <g class="orbit"><ellipse cx="52" cy="55" rx="15" ry="7" fill="none" stroke="#D6B779" stroke-width="1.4"/><ellipse cx="52" cy="55" rx="7" ry="15" fill="none" stroke="#78CDB0" stroke-width="1.2"/></g>
+ <circle cx="52" cy="55" r="3" fill="#F0DDAF" class="pulse"/>
+ <text x="91" y="48" fill="#78CDB0" font-family="monospace" font-size="10" letter-spacing="1.8">LARAVEL FRAMEWORK</text>
+ <text x="91" y="73" fill="#E8EFEA" font-family="Arial,sans-serif" font-size="19" font-weight="700">Custom locale-chain translations</text>
+ <text x="28" y="112" fill="#C2D7CB" font-family="Arial,sans-serif" font-size="12">Translator choice resolution now searches the configured locale</text>
+ <text x="28" y="130" fill="#C2D7CB" font-family="Arial,sans-serif" font-size="12">chain and preserves the selected locale's pluralization rules.</text>
+ <rect x="28" y="154" width="142" height="28" rx="8" fill="#0B1711" stroke="#78CDB0" stroke-opacity=".6"/>
+ <text x="99" y="172" text-anchor="middle" fill="#B9E5D2" font-family="monospace" font-size="10" font-weight="700">PR #62756 · OPEN</text>
+ <text x="188" y="172" fill="#91A99B" font-family="monospace" font-size="9" letter-spacing="1">NOT MERGED</text>
+</g>
+<g class="panel p2" transform="translate(664 138)">
+ <rect width="568" height="208" rx="16" fill="#171A18" stroke="#8C7446" stroke-opacity=".85"/>
+ <path d="M1 18Q1 1 18 1H550Q567 1 567 18" fill="none" stroke="#D6B779" stroke-width="2" class="trace"/>
+ <circle cx="52" cy="55" r="22" fill="#211C13" stroke="#D6B779" stroke-opacity=".75"/>
+ <path d="M43 44L52 36L61 44V65H43Z" fill="none" stroke="#F0DDAF" stroke-width="1.6"/>
+ <path d="M47 51H57M47 57H57" stroke="#78CDB0" stroke-width="1.5" stroke-linecap="round"/>
+ <text x="91" y="48" fill="#D6B779" font-family="monospace" font-size="10" letter-spacing="1.8">VUE.JS ESLINT PLUGIN</text>
+ <text x="91" y="73" fill="#F0E8D6" font-family="Arial,sans-serif" font-size="19" font-weight="700">Duplicate conditional keys</text>
+ <text x="28" y="112" fill="#C9BFA9" font-family="Arial,sans-serif" font-size="12">Detects duplicate explicit keys across Vue 3 conditional branches,</text>
+ <text x="28" y="130" fill="#C9BFA9" font-family="Arial,sans-serif" font-size="12">with rule coverage for literals and equivalent bound expressions.</text>
+ <rect x="28" y="154" width="142" height="28" rx="8" fill="#211C13" stroke="#D6B779" stroke-opacity=".65"/>
+ <text x="99" y="172" text-anchor="middle" fill="#F0DDAF" font-family="monospace" font-size="10" font-weight="700">PR #3294 · OPEN</text>
+ <text x="188" y="172" fill="#B9AA8D" font-family="monospace" font-size="9" letter-spacing="1">NOT MERGED</text>
+</g>
+</svg>

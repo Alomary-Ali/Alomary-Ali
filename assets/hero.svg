@@ -1,90 +1,104 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
 <title id="title">Ali Al-Omary | Full-Stack Developer</title>
-<desc id="desc">A distinctive emerald, obsidian and champagne-gold developer identity representing Flutter mobile engineering, Laravel backend systems and Vue web interfaces.</desc>
+<desc id="desc">An animated emerald, obsidian and champagne-gold engineering identity representing Flutter mobile engineering, Laravel backend systems and Vue web interfaces.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B17"/><stop offset=".56" stop-color="#0B1210"/><stop offset="1" stop-color="#111B16"/></linearGradient>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0DDAF"/><stop offset=".52" stop-color="#D6B779"/><stop offset="1" stop-color="#8A7046"/></linearGradient>
   <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8BE3C1"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
   <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14271F"/><stop offset="1" stop-color="#0D1712"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#0F766E" stop-opacity=".36"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow"><stop stop-color="#0F766E" stop-opacity=".42"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="goldGlow"><stop stop-color="#D6B779" stop-opacity=".2"/><stop offset="1" stop-color="#D6B779" stop-opacity="0"/></radialGradient>
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D6B779" stroke-opacity=".045"/><circle cx="1" cy="1" r=".8" fill="#D6B779" fill-opacity=".18"/></pattern>
-  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="smallGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="frame"><rect x="1" y="1" width="1278" height="478" rx="25"/></clipPath>
 </defs>
-
-<rect width="1280" height="480" rx="26" fill="url(#bg)"/>
-<rect width="1280" height="480" rx="26" fill="url(#grid)"/>
-<ellipse cx="1035" cy="230" rx="330" ry="270" fill="url(#glow)"/>
-<rect x="1" y="1" width="1278" height="478" rx="25" fill="none" stroke="url(#gold)" stroke-opacity=".48"/>
-<path d="M48 84H1232M48 420H1232" stroke="#D6B779" stroke-opacity=".22"/>
-
-<g font-family="monospace" font-size="10" letter-spacing="2.3">
-  <circle cx="58" cy="49" r="4" fill="#78CDB0"/>
-  <text x="74" y="53" fill="#B8C9BE">ENGINEERING PROFILE</text>
-  <text x="1220" y="53" text-anchor="end" fill="#91A99B">MOBILE / WEB / BACKEND</text>
-</g>
-
-<!-- Identity -->
-<g transform="translate(72 128)">
-  <text x="0" y="0" fill="#D6B779" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3.2">FULL-STACK DEVELOPER</text>
-  <text x="-2" y="76" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2.2">Ali Al-Omary</text>
-  <rect x="0" y="100" width="58" height="3" rx="1.5" fill="url(#gold)"/>
-  <text x="0" y="143" fill="#DCE7DF" font-family="Arial,Helvetica,sans-serif" font-size="23">Building mobile &amp; web products</text>
-  <text x="0" y="175" fill="#91A99B" font-family="Arial,Helvetica,sans-serif" font-size="16">From thoughtful interfaces to dependable backend systems.</text>
-
-  <g transform="translate(0 216)">
-    <rect width="154" height="48" rx="10" fill="#10271F" stroke="#57CDA7" stroke-opacity=".72"/>
-    <path d="M18 14L25 34L32 14" fill="none" stroke="#8BE3C1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="44" y="29" fill="#D8F1E5" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">FLUTTER</text>
-
-    <rect x="168" width="154" height="48" rx="10" fill="#211C13" stroke="#D6B779" stroke-opacity=".72"/>
-    <path d="M186 14L194 10L202 14V26L194 34L186 26Z" fill="none" stroke="#E8CB91" stroke-width="1.7"/>
-    <text x="213" y="29" fill="#F2E7D0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">LARAVEL</text>
-
-    <rect x="336" width="154" height="48" rx="10" fill="#141E1A" stroke="#769887" stroke-opacity=".72"/>
-    <path d="M354 15H372M354 22H369M354 29H365" stroke="#A9C7B5" stroke-width="2" stroke-linecap="round"/>
-    <text x="383" y="29" fill="#DCE8DF" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">VUE.JS</text>
+<style>
+  .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 48s linear infinite}
+  .orbit-reverse{transform-box:fill-box;transform-origin:center;animation:orbit 68s linear infinite reverse}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.8s ease-in-out infinite}
+  .pulse-delay{animation-delay:1.2s}
+  .signal{stroke-dasharray:8 16;animation:signal 4.5s linear infinite}
+  .signal-slow{stroke-dasharray:3 12;animation:signal 8s linear infinite reverse}
+  .float{animation:float 6s ease-in-out infinite}
+  .float-delay{animation-delay:2s}
+  .scan{animation:scan 12s linear infinite}
+  .reveal{animation:reveal 1.4s ease-out both}
+  .reveal-delay{animation-delay:.25s}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  @keyframes pulse{0%,100%{opacity:.35;transform:scale(.96)}50%{opacity:1;transform:scale(1.08)}}
+  @keyframes signal{to{stroke-dashoffset:-96}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes scan{0%{transform:translateY(-490px);opacity:0}12%{opacity:.5}88%{opacity:.5}100%{transform:translateY(490px);opacity:0}}
+  @keyframes reveal{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+  @media(prefers-reduced-motion:reduce){.orbit,.orbit-reverse,.pulse,.signal,.signal-slow,.float,.float-delay,.scan,.reveal,.reveal-delay{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1280" height="480" rx="26" fill="url(#bg)"/>
+  <rect width="1280" height="480" fill="url(#grid)"/>
+  <ellipse cx="1035" cy="230" rx="360" ry="300" fill="url(#glow)"/>
+  <ellipse cx="1060" cy="220" rx="260" ry="230" fill="url(#goldGlow)"/>
+  <rect x="1" y="1" width="1278" height="478" rx="25" fill="none" stroke="url(#gold)" stroke-opacity=".48"/>
+  <path d="M48 84H1232M48 420H1232" stroke="#D6B779" stroke-opacity=".22"/>
+  <path class="scan" d="M48 0H1232" stroke="#8BE3C1" stroke-opacity=".35" stroke-width="1.2" filter="url(#smallGlow)"/>
+  <g font-family="monospace" font-size="10" letter-spacing="2.3">
+    <circle cx="58" cy="49" r="4" fill="#78CDB0" class="pulse"/>
+    <text x="74" y="53" fill="#B8C9BE">ENGINEERING PROFILE</text>
+    <text x="1220" y="53" text-anchor="end" fill="#91A99B">MOBILE / WEB / BACKEND</text>
   </g>
-  <text x="0" y="322" fill="#91A99B" font-family="monospace" font-size="10" letter-spacing="1.5">PRODUCT THINKING  ·  SYSTEM DESIGN  ·  CLEAN DELIVERY</text>
-</g>
-
-<!-- Engineering constellation -->
-<g transform="translate(760 104)">
-  <circle cx="250" cy="160" r="174" fill="#0B1511" fill-opacity=".35" stroke="#D6B779" stroke-opacity=".18"/>
-  <circle cx="250" cy="160" r="145" fill="none" stroke="#57CDA7" stroke-opacity=".25" stroke-dasharray="2 9"/>
-  <circle cx="250" cy="160" r="112" fill="none" stroke="#D6B779" stroke-opacity=".22" stroke-dasharray="3 7"/>
-  <path d="M250 15V305M105 160H395M147 57L353 263M353 57L147 263" stroke="#91A99B" stroke-opacity=".14"/>
-  <path d="M250 48L352 108V212L250 272L148 212V108Z" fill="url(#panel)" stroke="url(#emerald)" stroke-width="1.8"/>
-  <path d="M250 82L320 122V198L250 238L180 198V122Z" fill="#0B1511" stroke="#D6B779" stroke-opacity=".55"/>
-  <path d="M213 189L250 117L287 189" fill="none" stroke="url(#emerald)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M226 164H274" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="250" cy="160" r="7" fill="#F0DDAF"/>
-  <circle cx="250" cy="15" r="5" fill="#D6B779"/>
-  <circle cx="395" cy="160" r="5" fill="#78CDB0"/>
-  <circle cx="250" cy="305" r="5" fill="#D6B779"/>
-  <circle cx="105" cy="160" r="5" fill="#78CDB0"/>
-
-  <!-- Connected engineering nodes -->
-  <g font-family="monospace" font-size="9" letter-spacing="1">
-    <path d="M148 108L86 68H28" fill="none" stroke="#57CDA7" stroke-opacity=".65"/>
-    <rect x="0" y="49" width="92" height="27" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".55"/>
-    <circle cx="13" cy="62" r="3" fill="#78CDB0"/><text x="23" y="65" fill="#D8F1E5">MOBILE</text>
-
-    <path d="M352 108L414 68H472" fill="none" stroke="#D6B779" stroke-opacity=".65"/>
-    <rect x="408" y="49" width="88" height="27" rx="7" fill="#211C13" stroke="#D6B779" stroke-opacity=".55"/>
-    <circle cx="421" cy="62" r="3" fill="#D6B779"/><text x="431" y="65" fill="#F2E7D0">API</text>
-
-    <path d="M148 212L86 252H28" fill="none" stroke="#D6B779" stroke-opacity=".55"/>
-    <rect x="0" y="239" width="92" height="27" rx="7" fill="#211C13" stroke="#D6B779" stroke-opacity=".5"/>
-    <circle cx="13" cy="252" r="3" fill="#D6B779"/><text x="23" y="255" fill="#F2E7D0">DATA</text>
-
-    <path d="M352 212L414 252H472" fill="none" stroke="#57CDA7" stroke-opacity=".65"/>
-    <rect x="408" y="239" width="88" height="27" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".55"/>
-    <circle cx="421" cy="252" r="3" fill="#78CDB0"/><text x="431" y="255" fill="#D8F1E5">WEB</text>
+  <g transform="translate(72 128)">
+    <text x="0" y="0" fill="#D6B779" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3.2" class="reveal">FULL-STACK DEVELOPER</text>
+    <text x="-2" y="76" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2.2" class="reveal reveal-delay">Ali Al-Omary</text>
+    <rect x="0" y="100" width="58" height="3" rx="1.5" fill="url(#gold)"/>
+    <text x="0" y="143" fill="#DCE7DF" font-family="Arial,Helvetica,sans-serif" font-size="23">Building mobile &amp; web products</text>
+    <text x="0" y="175" fill="#91A99B" font-family="Arial,Helvetica,sans-serif" font-size="16">From thoughtful interfaces to dependable backend systems.</text>
+    <g transform="translate(0 216)">
+      <rect width="154" height="48" rx="10" fill="#10271F" stroke="#57CDA7" stroke-opacity=".72"/>
+      <path d="M18 14L25 34L32 14" fill="none" stroke="#8BE3C1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="29" fill="#D8F1E5" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">FLUTTER</text>
+      <rect x="168" width="154" height="48" rx="10" fill="#211C13" stroke="#D6B779" stroke-opacity=".72"/>
+      <path d="M186 14L194 10L202 14V26L194 34L186 26Z" fill="none" stroke="#E8CB91" stroke-width="1.7"/>
+      <text x="213" y="29" fill="#F2E7D0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">LARAVEL</text>
+      <rect x="336" width="154" height="48" rx="10" fill="#141E1A" stroke="#769887" stroke-opacity=".72"/>
+      <path d="M354 15H372M354 22H369M354 29H365" stroke="#A9C7B5" stroke-width="2" stroke-linecap="round"/>
+      <text x="383" y="29" fill="#DCE8DF" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">VUE.JS</text>
+    </g>
+    <text x="0" y="322" fill="#91A99B" font-family="monospace" font-size="10" letter-spacing="1.5">PRODUCT THINKING  ·  SYSTEM DESIGN  ·  CLEAN DELIVERY</text>
   </g>
-</g>
-
-<g font-family="monospace" font-size="9" letter-spacing="1.7" fill="#91A99B">
-  <text x="50" y="449">FLUTTER · LARAVEL · VUE.JS</text>
-  <text x="1230" y="449" text-anchor="end">DESIGNED TO BUILD · BUILT TO LAST</text>
+  <g transform="translate(760 104)">
+    <circle cx="250" cy="160" r="174" fill="#0B1511" fill-opacity=".35" stroke="#D6B779" stroke-opacity=".18"/>
+    <circle cx="250" cy="160" r="145" fill="none" stroke="#57CDA7" stroke-opacity=".25" stroke-dasharray="2 9" class="orbit"/>
+    <circle cx="250" cy="160" r="112" fill="none" stroke="#D6B779" stroke-opacity=".22" stroke-dasharray="3 7" class="orbit-reverse"/>
+    <path d="M250 15V305M105 160H395M147 57L353 263M353 57L147 263" stroke="#91A99B" stroke-opacity=".14"/>
+    <path d="M250 48L352 108V212L250 272L148 212V108Z" fill="url(#panel)" stroke="url(#emerald)" stroke-width="1.8"/>
+    <path d="M250 82L320 122V198L250 238L180 198V122Z" fill="#0B1511" stroke="#D6B779" stroke-opacity=".55"/>
+    <path d="M213 189L250 117L287 189" fill="none" stroke="url(#emerald)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M226 164H274" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="250" cy="160" r="18" fill="#0F766E" opacity=".25" filter="url(#softGlow)" class="pulse"/>
+    <circle cx="250" cy="160" r="7" fill="#F0DDAF" class="pulse"/>
+    <circle cx="250" cy="15" r="5" fill="#D6B779" class="pulse"/>
+    <circle cx="395" cy="160" r="5" fill="#78CDB0" class="pulse pulse-delay"/>
+    <circle cx="250" cy="305" r="5" fill="#D6B779" class="pulse pulse-delay"/>
+    <circle cx="105" cy="160" r="5" fill="#78CDB0" class="pulse"/>
+    <g class="orbit" fill="#D6B779"><circle cx="250" cy="-14" r="3"/><circle cx="424" cy="160" r="2.5"/></g>
+    <g font-family="monospace" font-size="9" letter-spacing="1">
+      <path d="M148 108L86 68H28" fill="none" stroke="#57CDA7" stroke-opacity=".65" class="signal"/>
+      <rect x="0" y="49" width="92" height="27" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".55"/>
+      <circle cx="13" cy="62" r="3" fill="#78CDB0" class="pulse"/><text x="23" y="65" fill="#D8F1E5">MOBILE</text>
+      <path d="M352 108L414 68H472" fill="none" stroke="#D6B779" stroke-opacity=".65" class="signal signal-slow"/>
+      <rect x="408" y="49" width="88" height="27" rx="7" fill="#211C13" stroke="#D6B779" stroke-opacity=".55"/>
+      <circle cx="421" cy="62" r="3" fill="#D6B779" class="pulse"/><text x="431" y="65" fill="#F2E7D0">API</text>
+      <path d="M148 212L86 252H28" fill="none" stroke="#D6B779" stroke-opacity=".55" class="signal signal-slow"/>
+      <rect x="0" y="239" width="92" height="27" rx="7" fill="#211C13" stroke="#D6B779" stroke-opacity=".5"/>
+      <circle cx="13" cy="252" r="3" fill="#D6B779" class="pulse"/><text x="23" y="255" fill="#F2E7D0">DATA</text>
+      <path d="M352 212L414 252H472" fill="none" stroke="#57CDA7" stroke-opacity=".65" class="signal"/>
+      <rect x="408" y="239" width="88" height="27" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".55"/>
+      <circle cx="421" cy="252" r="3" fill="#78CDB0" class="pulse"/><text x="431" y="255" fill="#D8F1E5">WEB</text>
+    </g>
+  </g>
+  <g font-family="monospace" font-size="9" letter-spacing="1.7" fill="#91A99B">
+    <text x="50" y="449">FLUTTER · LARAVEL · VUE.JS</text>
+    <text x="1230" y="449" text-anchor="end">DESIGNED TO BUILD · BUILT TO LAST</text>
+  </g>
 </g>
 </svg>

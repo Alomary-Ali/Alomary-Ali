@@ -8,6 +8,17 @@
  <linearGradient id="private" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292315"/><stop offset="1" stop-color="#17150F"/></linearGradient>
  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D6B779" fill-opacity=".12"/></pattern>
 </defs>
+<style>
+ .card{animation:card-in .9s ease-out both}
+ .card-two{animation-delay:.18s}
+ .card-three{animation-delay:.36s}
+ .edge-flow{stroke-dasharray:26 420;animation:edge-travel 8s linear infinite}
+ .status-glow{transform-box:fill-box;transform-origin:center;animation:status-pulse 3.4s ease-in-out infinite}
+ @keyframes card-in{from{opacity:0}to{opacity:1}}
+ @keyframes edge-travel{to{stroke-dashoffset:-446}}
+ @keyframes status-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){.card,.edge-flow,.status-glow{animation:none!important}}
+</style>
 <rect width="1280" height="540" rx="24" fill="url(#bg)"/>
 <rect width="1280" height="540" rx="24" fill="url(#dots)"/>
 <rect x="1" y="1" width="1278" height="538" rx="23" fill="none" stroke="#24443A"/>
@@ -16,12 +27,12 @@
 <path d="M48 112H1232" stroke="#D6B779" stroke-opacity=".24"/>
 
 <!-- NAHJ -->
-<g transform="translate(48 142)">
+<g transform="translate(48 142)" class="card">
  <rect width="376" height="350" rx="16" fill="url(#green)" stroke="#3D8068" stroke-opacity=".72"/>
- <path d="M1 17Q1 1 17 1H359Q375 1 375 17" fill="none" stroke="#78CDB0" stroke-width="2"/>
+ <path d="M1 17Q1 1 17 1H359Q375 1 375 17" fill="none" stroke="#78CDB0" stroke-width="2" class="edge-flow"/>
  <rect x="24" y="24" width="42" height="42" rx="12" fill="#0B1711" stroke="#78CDB0" stroke-opacity=".8"/>
- <path d="M35 46L45 31L55 46L45 57Z" fill="none" stroke="#D6B779" stroke-width="2"/>
- <circle cx="45" cy="44" r="3" fill="#78CDB0"/>
+ <path d="M35 46L45 31L55 46L45 57Z" fill="none" stroke="#D6B779" stroke-width="2" class="edge-flow"/>
+ <circle cx="45" cy="44" r="3" fill="#78CDB0" class="status-glow"/>
  <text x="80" y="39" fill="#78CDB0" font-family="monospace" font-size="9" letter-spacing="1.6">KNOWLEDGE PLATFORM</text>
  <text x="80" y="59" fill="#E8EFEA" font-family="Arial,sans-serif" font-size="22" font-weight="700">NAHJ · نهج</text>
  <rect x="24" y="88" width="132" height="23" rx="11" fill="#0B1711" stroke="#78CDB0" stroke-opacity=".45"/>
@@ -40,7 +51,7 @@
 </g>
 
 <!-- BNAYTIC -->
-<g transform="translate(452 142)">
+<g transform="translate(452 142)" class="card card-two">
  <rect width="376" height="350" rx="16" fill="url(#private)" stroke="#9A7A43" stroke-opacity=".78"/>
  <path d="M1 17Q1 1 17 1H359Q375 1 375 17" fill="none" stroke="#D6B779" stroke-width="2"/>
  <rect x="24" y="24" width="42" height="42" rx="12" fill="#17150F" stroke="#D6B779" stroke-opacity=".8"/>
@@ -63,9 +74,9 @@
 </g>
 
 <!-- STUDENT SUCCESS -->
-<g transform="translate(856 142)">
+<g transform="translate(856 142)" class="card card-three">
  <rect width="376" height="350" rx="16" fill="#111A17" stroke="#496B59" stroke-opacity=".85"/>
- <path d="M1 17Q1 1 17 1H359Q375 1 375 17" fill="none" stroke="#91A99B" stroke-width="2"/>
+ <path d="M1 17Q1 1 17 1H359Q375 1 375 17" fill="none" stroke="#91A99B" stroke-width="2" class="edge-flow"/>
  <rect x="24" y="24" width="42" height="42" rx="12" fill="#0B1210" stroke="#91A99B" stroke-opacity=".8"/>
  <path d="M34 55V37L45 30L56 37V55M40 55V44H50V55" fill="none" stroke="#B8C9BE" stroke-width="2" stroke-linejoin="round"/>
  <text x="80" y="39" fill="#91A99B" font-family="monospace" font-size="9" letter-spacing="1.4">EDTECH / LARAVEL</text>
