@@ -94,7 +94,7 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 
 <div align="center">
   <img src="profile/stats.svg" alt="Verified profile snapshot: 17 public repositories, two open-source pull requests and three core technology pillars" width="100%" />
-  <img src="profile/top-langs.svg" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="49%" />
+  <img src="profile/top-langs.svg" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="100%" />
 </div>
 
 <p align="center"><sub>The 17-public-repository count is an account snapshot from 4 December 2026 and includes public forks. The technology panel shows the core stack, not a byte-weighted language ranking. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live follower, following and repository counts.</sub></p>
