@@ -10,6 +10,10 @@
 
   <img src="assets/engineering-flow.svg" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
 
+  <br/>
+
+  <img src="assets/engineering-loop.svg" alt="مسار هندسي متحرك يوضح الانتقال من فهم المنتج إلى الواجهات والخلفية والبيانات وضمان الجودة" width="100%" />
+
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LinkedIn</a> &nbsp;·&nbsp;
