@@ -42,8 +42,6 @@
 
 ## مشاريع هندسية مختارة
 
-<p align="center"></p>
-
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **منصة معرفة · قيد التطوير**
 
