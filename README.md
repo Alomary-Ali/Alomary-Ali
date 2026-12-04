@@ -2,15 +2,7 @@
 
   <a href="README.md">ENGLISH</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a>
 
-  <br/><br/>
-
-  <img src="assets/hero.svg?v=20261204-rebuild-01" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
-
-  <br/><br/>
-
-  <img src="assets/engineering-flow.svg?v=20261204-rebuild-01" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
-
-  <p>
+  <br/><br/><br/><br/><p>
     <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LINKEDIN</a> &nbsp;·&nbsp;
     <a href="https://alomary-ali.site.je">PORTFOLIO</a>
@@ -26,11 +18,7 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 ## Engineering Toolkit
 
-<p align="center">
-
-  <img src="assets/tech-stack.svg?v=20261204-rebuild-01" alt="Flutter and Dart, Laravel and PHP, Vue.js, JavaScript, TypeScript, MySQL, testing, static analysis and Git" width="100%" />
-
-</p>
+<p align="center"></p>
 
 | Area | Technologies & practices |
 |---|---|
@@ -42,11 +30,7 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 ## Selected Engineering Work
 
-<p align="center">
-
-  <img src="assets/projects.svg?v=20261204-rebuild-01" alt="NAHJ, BNAYTIC and Student Success engineering project showcase" width="100%" />
-
-</p>
+<p align="center"></p>
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **Knowledge platform · In development**
