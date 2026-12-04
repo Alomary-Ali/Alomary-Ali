@@ -93,7 +93,7 @@ function statsSvg(profile, repositories) {
   }).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
 <title id="title">GitHub overview for ${escapeXml(USER)}</title>
-<desc id="desc">Live public repository, star, follower and following counts from GitHub.</desc>
+<desc id="desc">Public repository, star, follower and following counts from GitHub, refreshed by the daily profile workflow.</desc>
 <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${C.emerald}"/><stop offset="1" stop-color="${C.gold}"/></linearGradient></defs>
 <style>
 .label{font:600 11px Arial,sans-serif;letter-spacing:.5px;fill:${C.ivory}}.value{font:700 15px Arial,sans-serif;fill:${C.gold}}
@@ -105,7 +105,7 @@ function statsSvg(profile, repositories) {
 <rect x="1" y="1" width="493" height="193" rx="14" fill="${C.bg}" stroke="${C.border}"/>
 <path d="M15 2H480" stroke="url(#edge)" stroke-width="2"/>
 <text x="24" y="35" fill="${C.gold}" font-family="Arial,sans-serif" font-size="16" font-weight="700">GitHub Overview</text>
-<text x="470" y="34" text-anchor="end" fill="${C.muted}" font-family="monospace" font-size="9">LIVE PUBLIC DATA</text>
+<text x="470" y="34" text-anchor="end" fill="${C.muted}" font-family="monospace" font-size="9">PUBLIC DATA SNAPSHOT</text>
 ${rows}
 <circle cx="391" cy="112" r="48" fill="${C.panel}" stroke="${C.border}" stroke-width="1.5"/>
 <circle class="orbit" cx="391" cy="112" r="39" fill="none" stroke="${C.emerald}" stroke-width="2" stroke-dasharray="3 6"/>
