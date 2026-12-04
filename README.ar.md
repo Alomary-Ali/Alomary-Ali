@@ -4,7 +4,7 @@
 
   <br/><br/>
 
-  <img src="assets/hero.svg" alt="علي العمري | مطور Full-Stack" width="100%" />
+  <img src="assets/hero.svg?v=20261204-hero-layout" alt="علي العمري | مطور Full-Stack" width="100%" />
 
   <br/><br/>
 
