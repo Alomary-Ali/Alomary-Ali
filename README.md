@@ -89,8 +89,9 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 ## GitHub Activity
 
 <div align="center">
-  <img src="profile/stats.svg" alt="GitHub overview: active public repositories, stars earned, followers and following" width="49%" />
-  <img src="profile/top-langs.svg" alt="Most used programming languages across public non-fork repositories" width="49%" />
+  <img src="profile/stats.svg" alt="GitHub overview: active public repositories, stars earned, followers and following" width="495" />
+  <br/>
+  <img src="profile/top-langs.svg" alt="Most used programming languages across public non-fork repositories" width="495" />
 </div>
 
 <p align="center"><sub>Repository and star counts include active public non-fork repositories. Language shares are weighted by code bytes across active public non-fork repositories. Archived and private repositories are excluded.</sub></p>
