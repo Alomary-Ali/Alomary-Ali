@@ -82,29 +82,35 @@ function statsSvg(profile, repositories) {
   const owned = repositories.filter((repo) => !repo.fork && !repo.archived);
   const stars = owned.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
   const metrics = [
-    ["PUBLIC REPOSITORIES", compact(owned.length), C.emeraldLight],
+    ["ACTIVE PUBLIC REPOSITORIES", compact(owned.length), C.emeraldLight],
     ["STARS EARNED", compact(stars), C.gold],
     ["FOLLOWERS", compact(profile.followers || 0), C.emeraldLight],
     ["FOLLOWING", compact(profile.following || 0), C.gold],
   ];
   const rows = metrics.map(([label, value, accent], index) => {
     const y = 76 + index * 29;
-    return `<g><circle cx="30" cy="${y - 4}" r="3.5" fill="${accent}"/><text x="45" y="${y}" class="label">${label}</text><text x="282" y="${y}" class="value" text-anchor="end">${value}</text></g>`;
+    return `<g class="metric metric-${index}"><circle cx="30" cy="${y - 4}" r="3.5" fill="${accent}"/><text x="45" y="${y}" class="label">${label}</text><text x="282" y="${y}" class="value" text-anchor="end">${value}</text></g>`;
   }).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
 <title id="title">GitHub overview for ${escapeXml(USER)}</title>
 <desc id="desc">Live public repository, star, follower and following counts from GitHub.</desc>
 <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${C.emerald}"/><stop offset="1" stop-color="${C.gold}"/></linearGradient></defs>
-<style>.label{font:600 11px Arial,sans-serif;letter-spacing:.5px;fill:${C.ivory}}.value{font:700 15px Arial,sans-serif;fill:${C.gold}}</style>
+<style>
+.label{font:600 11px Arial,sans-serif;letter-spacing:.5px;fill:${C.ivory}}.value{font:700 15px Arial,sans-serif;fill:${C.gold}}
+.metric{opacity:0;transform:translateY(5px);animation:reveal .65s ease-out forwards}.metric-0{animation-delay:.08s}.metric-1{animation-delay:.18s}.metric-2{animation-delay:.28s}.metric-3{animation-delay:.38s}
+.orbit{transform-origin:391px 112px;animation:spin 18s linear infinite}.pulse{transform-origin:391px 112px;animation:pulse 2.2s ease-in-out infinite}
+@keyframes reveal{to{opacity:1;transform:translateY(0)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.metric{opacity:1;transform:none;animation:none}.orbit,.pulse{animation:none}}
+</style>
 <rect x="1" y="1" width="493" height="193" rx="14" fill="${C.bg}" stroke="${C.border}"/>
 <path d="M15 2H480" stroke="url(#edge)" stroke-width="2"/>
 <text x="24" y="35" fill="${C.gold}" font-family="Arial,sans-serif" font-size="16" font-weight="700">GitHub Overview</text>
 <text x="470" y="34" text-anchor="end" fill="${C.muted}" font-family="monospace" font-size="9">LIVE PUBLIC DATA</text>
 ${rows}
 <circle cx="391" cy="112" r="48" fill="${C.panel}" stroke="${C.border}" stroke-width="1.5"/>
-<circle cx="391" cy="112" r="39" fill="none" stroke="${C.emerald}" stroke-width="2" stroke-dasharray="3 6"/>
+<circle class="orbit" cx="391" cy="112" r="39" fill="none" stroke="${C.emerald}" stroke-width="2" stroke-dasharray="3 6"/>
 <path d="M370 128L391 88L412 128M378 113H404" fill="none" stroke="${C.gold}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="391" cy="112" r="4" fill="${C.emeraldLight}"/>
+<circle class="pulse" cx="391" cy="112" r="4" fill="${C.emeraldLight}"/>
 <text x="391" y="174" text-anchor="middle" fill="${C.muted}" font-family="monospace" font-size="8" letter-spacing="1.2">ALOMARY-ALI</text>
 </svg>`;
 }
@@ -128,7 +134,7 @@ async function languagesSvg(repositories) {
     ? ranked.map(([, bytes], index) => {
         const width = (bytes / totalBytes) * barWidth;
         const x = barX + ranked.slice(0, index).reduce((sum, item) => sum + (item[1] / totalBytes) * barWidth, 0);
-        return `<rect x="${x.toFixed(2)}" y="${barY}" width="${Math.max(0, width).toFixed(2)}" height="12" fill="${palette[index]}" ${index === 0 ? 'rx="6"' : ""}/>`;
+        return `<rect class="bar-segment segment-${index}" x="${x.toFixed(2)}" y="${barY}" width="${Math.max(0, width).toFixed(2)}" height="12" fill="${palette[index]}" ${index === 0 ? 'rx="6"' : ""}/>`;
       }).join("")
     : "";
   const legend = ranked.length
@@ -138,12 +144,19 @@ async function languagesSvg(repositories) {
         const x = 27 + column * 225;
         const y = 105 + row * 27;
         const percent = ((bytes / totalBytes) * 100).toFixed(1);
-        return `<g><circle cx="${x}" cy="${y - 4}" r="5" fill="${palette[index]}"/><text x="${x + 13}" y="${y}" fill="${C.ivory}" font-family="Arial,sans-serif" font-size="11" font-weight="600">${escapeXml(name)}</text><text x="${x + 198}" y="${y}" fill="${C.muted}" font-family="monospace" font-size="10" text-anchor="end">${percent}%</text></g>`;
+        return `<g class="language-item language-${index}"><circle cx="${x}" cy="${y - 4}" r="5" fill="${palette[index]}"/><text x="${x + 13}" y="${y}" fill="${C.ivory}" font-family="Arial,sans-serif" font-size="11" font-weight="600">${escapeXml(name)}</text><text x="${x + 198}" y="${y}" fill="${C.muted}" font-family="monospace" font-size="10" text-anchor="end">${percent}%</text></g>`;
       }).join("")
     : `<text x="25" y="112" fill="${C.muted}" font-family="Arial,sans-serif" font-size="12">No language data available yet</text>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
 <title id="title">Most used programming languages</title>
-<desc id="desc">Language distribution weighted by bytes across public, non-fork repositories.</desc>
+<desc id="desc">Language distribution weighted by bytes across active public, non-fork repositories; archived and private repositories are excluded.</desc>
+<style>
+.bar-segment{opacity:0;transform-box:fill-box;transform-origin:left center;animation:grow .8s cubic-bezier(.2,.7,.2,1) forwards}
+.segment-0{animation-delay:.08s}.segment-1{animation-delay:.16s}.segment-2{animation-delay:.24s}.segment-3{animation-delay:.32s}.segment-4{animation-delay:.4s}.segment-5{animation-delay:.48s}
+.language-item{opacity:0;animation:reveal .55s ease-out forwards}.language-0{animation-delay:.2s}.language-1{animation-delay:.28s}.language-2{animation-delay:.36s}.language-3{animation-delay:.44s}.language-4{animation-delay:.52s}.language-5{animation-delay:.6s}
+@keyframes grow{from{opacity:0;transform:scaleX(.02)}to{opacity:1;transform:scaleX(1)}}@keyframes reveal{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.bar-segment,.language-item{opacity:1;transform:none;animation:none}}
+</style>
 <rect x="1" y="1" width="493" height="193" rx="14" fill="${C.bg}" stroke="${C.border}"/>
 <path d="M14 2H480" stroke="${C.emerald}" stroke-width="2"/>
 <text x="24" y="35" fill="${C.gold}" font-family="Arial,sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
