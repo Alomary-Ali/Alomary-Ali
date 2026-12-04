@@ -78,8 +78,12 @@ async function fetchRepositories() {
   return repositories;
 }
 
+function isActivePublicOwnedRepository(repo) {
+  return !repo.fork && !repo.private && !repo.archived && !repo.disabled;
+}
+
 function statsSvg(profile, repositories) {
-  const owned = repositories.filter((repo) => !repo.fork && !repo.archived);
+  const owned = repositories.filter(isActivePublicOwnedRepository);
   const stars = owned.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
   const metrics = [
     ["ACTIVE PUBLIC REPOSITORIES", compact(owned.length), C.emeraldLight],
@@ -116,7 +120,7 @@ ${rows}
 }
 
 async function languagesSvg(repositories) {
-  const owned = repositories.filter((repo) => !repo.fork && !repo.archived && !repo.private);
+  const owned = repositories.filter(isActivePublicOwnedRepository);
   const languageMaps = await mapLimit(owned, 6, async (repo) => getJson(repo.languages_url));
   const totals = new Map();
   for (const languageMap of languageMaps) {
