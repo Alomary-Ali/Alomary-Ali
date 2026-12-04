@@ -77,6 +77,15 @@ A modular Laravel project exploring the student journey from academic progress t
 
 A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it as a learning reference for generative AI research, courses, tools, notebooks, and interview preparation. Original authorship remains with the upstream project.
 
+## Open-source Contributions
+
+<div align="center">
+  <img src="assets/contributions.svg" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
+</div>
+
+- [Laravel Framework · PR #62756](https://github.com/laravel/framework/pull/62756): fixes translation choice resolution for custom locale chains, including fallback and pluralization behavior. **Open, not merged.**
+- [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294): detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage. **Open, not merged.**
+
 ## GitHub Activity
 
 <div align="center">
