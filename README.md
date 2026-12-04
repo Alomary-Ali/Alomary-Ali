@@ -16,9 +16,13 @@ I'm a **Full-Stack Developer** building mobile and web applications with **Flutt
 
 I work across the application lifecycle: shaping interfaces, integrating APIs, implementing backend workflows, and structuring relational data. I value maintainability, reliable behavior, and engineering decisions that serve the product.
 
+<p align="center">\n  <img src="assets/hero.svg?v=20261204-rebuild-02" alt="Ali Al-Omary, Full-Stack Developer" width="100%" />\n</p>
+
+<img src="assets/engineering-flow.svg?v=20261204-rebuild-02" alt="Four-stage engineering workflow from understanding to refinement" width="100%" />
+
 ## Engineering Toolkit
 
-<p align="center"></p>
+<p align="center">\n  <img src="assets/projects.svg?v=20261204-rebuild-02" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />\n</p>
 
 | Area | Technologies & practices |
 |---|---|
@@ -27,6 +31,8 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 | Frontend | Vue.js, JavaScript, TypeScript, component-based interfaces |
 | Data | MySQL, relational modeling, migrations, constraints, indexes |
 | Quality | Flutter testing, PHPUnit, static analysis, Git |
+
+<p align="center">\n  ${blocks[path].toolkit}\n</p>
 
 ## Selected Engineering Work
 
