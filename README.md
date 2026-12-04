@@ -110,8 +110,9 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 
 ## Education
 
-**Bachelor of Information Technology**  
-Al-Rasheed Smart University · 2022–2026
+<div align="center">
+  <img src="assets/education.svg" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026" width="100%" />
+</div>
 
 ## Contact
 
