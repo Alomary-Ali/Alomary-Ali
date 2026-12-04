@@ -103,12 +103,12 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="GitHub contributions: total contributions, current streak and longest streak" width="100%" />
 </div>
 
-## Education
+## Education & Contact
 
-**Bachelor of Information Technology**  
-Al-Rasheed Smart University · 2022–2026
+<div align="center">
+  <img src="assets/education-contact.svg" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
+</div>
 
-## Contact
 
 - Email: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
 - LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
