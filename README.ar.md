@@ -103,12 +103,12 @@
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
 </div>
 
-## التعليم
+## التعليم والتواصل
 
-**بكالوريوس تقنية المعلومات**  
-جامعة الرشيد الذكية · 2022–2026
+<div align="center">
+  <img src="assets/education-contact.svg" alt="بكالوريوس تقنية المعلومات في جامعة الرشيد الذكية من 2022 إلى 2026 مع وسائل التواصل" width="100%" />
+</div>
 
-## التواصل
 
 - البريد الإلكتروني: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
 - LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
