@@ -16,9 +16,13 @@
 
 أعمل عبر مختلف مراحل تطوير التطبيق: بناء الواجهات، وتكامل واجهات API، وتنفيذ منطق الخادم، وتنظيم البيانات العلائقية. أهتم بقابلية الصيانة، وموثوقية التطبيق، والقرارات الهندسية التي تخدم المنتج.
 
+<p align="center">\n  <img src="assets/hero.svg?v=20261204-rebuild-02" alt="علي العمري، مطور Full-Stack" width="100%" />\n</p>
+
+<img src="assets/engineering-flow.svg?v=20261204-rebuild-02" alt="مراحل العمل الهندسي من فهم المشكلة إلى التحسين" width="100%" />
+
 ## مجموعة الأدوات الهندسية
 
-<p align="center"></p>
+<p align="center">\n  <img src="assets/projects.svg?v=20261204-rebuild-02" alt="مشاريع نهج وBNAYTIC ورفيق الطالب" width="100%" />\n</p>
 
 | المجال | التقنيات والممارسات |
 |---|---|
@@ -27,6 +31,8 @@
 | Frontend | Vue.js وJavaScript وTypeScript والواجهات المعتمدة على المكونات |
 | البيانات | MySQL والنمذجة العلائقية والترحيلات والقيود والفهارس |
 | الجودة | اختبارات Flutter وPHPUnit والتحليل الساكن وGit |
+
+<p align="center">\n  ${blocks[path].toolkit}\n</p>
 
 ## مشاريع هندسية مختارة
 
