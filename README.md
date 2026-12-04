@@ -97,12 +97,14 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
   </p>
 </div>
 
-<p align="center"><sub>Profile metrics use public, non-fork repositories. Language shares are weighted by code bytes; private repositories are excluded.</sub></p>
+<p align="center"><sub>Repository and star counts include active public non-fork repositories. Language shares are weighted by code bytes across active public non-fork repositories. Archived and private repositories are excluded.</sub></p>
 
 <div align="center">
   <img src="profile/streak-motion.svg" alt="Animated current GitHub contribution streak visual" width="100%" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" alt="GitHub contributions: total contributions, current streak and longest streak" width="100%" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="Animated contribution graph showing the GitHub activity grid" width="100%" />
 </div>
 
 ## Education
