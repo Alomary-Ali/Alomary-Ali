@@ -24,10 +24,6 @@
 
 ## مجموعة الأدوات الهندسية
 
-<p align="center">
-  <img src="assets/projects.svg?v=20261204-rebuild-05" alt="مشاريع نهج وBNAYTIC ورفيق الطالب" width="100%" />
-</p>
-
 | المجال | التقنيات والممارسات |
 |---|---|
 | تطبيقات الهواتف | Flutter وDart وإدارة الحالة وتكامل API والشبكات |
@@ -41,6 +37,11 @@
 </p>
 
 ## مشاريع هندسية مختارة
+
+<p align="center">
+  <img src="assets/projects.svg?v=20261204-rebuild-05" alt="مشاريع نهج وBNAYTIC ورفيق الطالب" width="100%" />
+</p>
+
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **منصة معرفة · قيد التطوير**
