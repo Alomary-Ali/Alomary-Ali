@@ -52,6 +52,7 @@ A knowledge hub designed around two independent tracks: a centrally managed **Ac
 - **Product focus:** learning, discovery, scholarships, jobs, internships, and other opportunities.
 - **Engineering stack:** Laravel 12, Filament 5, Inertia 2, Vue 3, TypeScript, and MySQL.
 - **Product principle:** the Academy manages its own courses; Discovery references external content rather than republishing it.
+- **Implementation status:** the current repository primarily implements Academy. Discovery, federated search, and AI-assisted discovery remain part of the product roadmap, not shipped functionality.
 
 ### BNAYTIC
 **Multi-role mobile application · Private repository**
