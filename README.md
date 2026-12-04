@@ -10,6 +10,10 @@
 
   <img src="assets/engineering-flow.svg" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
 
+  <br/>
+
+  <img src="assets/engineering-loop.svg" alt="Animated engineering workflow from product thinking through interface, backend, data and quality" width="100%" />
+
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LINKEDIN</a> &nbsp;·&nbsp;
