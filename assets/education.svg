@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+<title id="title">Education | Bachelor of Information Technology</title>
+<desc id="desc">An animated academic timeline highlighting a Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111D17"/><stop offset=".55" stop-color="#0B1210"/><stop offset="1" stop-color="#17170F"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F0DDAF"/><stop offset=".5" stop-color="#D6B779"/><stop offset="1" stop-color="#8A7046"/></linearGradient>
+ <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8BE3C1"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#0F766E" stop-opacity=".32"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#D6B779" stroke-opacity=".045"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="1278" height="298" rx="22"/></clipPath>
+</defs>
+<style>
+ .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 24s linear infinite}
+ .orbit-back{transform-box:fill-box;transform-origin:center;animation:orbit 34s linear infinite reverse}
+ .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.4s ease-in-out infinite}
+ .float{animation:float 5s ease-in-out infinite}
+ .draw{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.2s .35s ease-out forwards}
+ .shine{animation:shine 6s ease-in-out infinite}
+ .enter{animation:enter 1s ease-out both}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+ @keyframes draw{to{stroke-dashoffset:0}}
+ @keyframes shine{0%,18%{transform:translateX(-520px);opacity:0}35%{opacity:.45}65%,100%{transform:translateX(520px);opacity:0}}
+ @keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+ @media(prefers-reduced-motion:reduce){.orbit,.orbit-back,.pulse,.float,.draw,.shine,.enter{animation:none!important;stroke-dashoffset:0}}
+</style>
+<g clip-path="url(#clip)">
+ <rect width="1280" height="300" rx="22" fill="url(#bg)"/><rect width="1280" height="300" fill="url(#grid)"/>
+ <ellipse cx="1050" cy="150" rx="330" ry="230" fill="url(#aura)"/>
+ <rect x="1" y="1" width="1278" height="298" rx="21" fill="none" stroke="#496B59" stroke-opacity=".8"/>
+ <path d="M34 76H1246" stroke="#D6B779" stroke-opacity=".18"/>
+ <g font-family="monospace" font-size="10" letter-spacing="2"><circle cx="52" cy="42" r="4" fill="#8BE3C1" class="pulse"/><text x="68" y="46" fill="#B8C9BE">ACADEMIC BACKGROUND</text><text x="1228" y="46" text-anchor="end" fill="#91A99B">EDUCATION / 01</text></g>
+ <g transform="translate(70 112)" class="enter">
+  <text x="0" y="0" fill="#D6B779" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2.5">BACHELOR'S DEGREE</text>
+  <text x="-2" y="54" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700">Information Technology</text>
+  <text x="0" y="91" fill="#C7D8CD" font-family="Arial,Helvetica,sans-serif" font-size="19">Al-Rasheed Smart University</text>
+  <path d="M0 119H600" stroke="#496B59"/><path d="M0 119H600" stroke="url(#gold)" stroke-width="2" class="draw"/>
+  <g transform="translate(0 145)" font-family="monospace"><rect width="172" height="34" rx="9" fill="#14271F" stroke="#3D8068"/><circle cx="17" cy="17" r="4" fill="#8BE3C1" class="pulse"/><text x="31" y="21" fill="#D8F1E5" font-size="11" letter-spacing="1">2022 — 2026</text><text x="194" y="21" fill="#91A99B" font-size="10" letter-spacing="1.2">ACADEMIC JOURNEY</text></g>
+ </g>
+ <g transform="translate(920 150)">
+  <circle r="112" fill="#0B1511" fill-opacity=".42" stroke="#D6B779" stroke-opacity=".16"/>
+  <circle r="92" fill="none" stroke="#8BE3C1" stroke-opacity=".3" stroke-dasharray="2 8" class="orbit"/>
+  <circle r="72" fill="none" stroke="#D6B779" stroke-opacity=".38" stroke-dasharray="3 9" class="orbit-back"/>
+  <circle r="57" fill="#10231A" stroke="url(#emerald)" stroke-width="1.6"/><circle r="47" fill="none" stroke="#D6B779" stroke-opacity=".28"/>
+  <g class="float" stroke-linecap="round" stroke-linejoin="round"><path d="M-42 -17L0 -34L42 -17L0 1Z" fill="#173B2E" stroke="#8BE3C1" stroke-width="2"/><path d="M-28 -9V15Q0 34 28 15V-9" fill="#10271F" stroke="#D6B779" stroke-width="1.6"/><path d="M42 -17V12" stroke="#D6B779" stroke-width="2"/><circle cx="42" cy="16" r="3" fill="#F0DDAF" stroke="none" class="pulse"/><path d="M-13 7L0 14L13 7" fill="none" stroke="#8BE3C1" stroke-width="1.5"/></g>
+  <circle cx="0" cy="-92" r="4" fill="#D6B779" class="pulse"/><circle cx="92" cy="0" r="4" fill="#8BE3C1" class="pulse"/><circle cx="0" cy="92" r="4" fill="#D6B779" class="pulse"/><circle cx="-92" cy="0" r="4" fill="#8BE3C1" class="pulse"/>
+  <g class="shine"><path d="M-180 -145L-95 -145L180 145L95 145Z" fill="#D6B779" opacity=".05"/></g>
+ </g>
+ <text x="1228" y="274" text-anchor="end" fill="#789384" font-family="monospace" font-size="9" letter-spacing="1.6">KNOWLEDGE · DISCIPLINE · CONTINUOUS LEARNING</text>
+</g></svg>
