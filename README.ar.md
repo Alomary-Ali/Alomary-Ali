@@ -10,10 +10,6 @@
 
   <img src="assets/engineering-flow.svg" alt="مسار هندسي متحرك يربط Flutter وLaravel وVue.js" width="100%" />
 
-  <br/>
-
-  <img src="assets/engineering-loop.svg" alt="مسار هندسي متحرك يوضح الانتقال من فهم المنتج إلى الواجهات والخلفية والبيانات وضمان الجودة" width="100%" />
-
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/ali-al-omary-29a474414">LinkedIn</a> &nbsp;·&nbsp;
@@ -77,6 +73,10 @@
 
 ## المصادر المفتوحة والتعلم
 
+<div align="center">
+  <img src="assets/open-source-learning.svg" alt="نسخة تعليمية متفرعة من دليل الذكاء الاصطناعي التوليدي مع الحفاظ على نسبة العمل للمصدر الأصلي" width="100%" />
+</div>
+
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
 نسخة **Fork** من [الدليل الأصلي الذي أنشأته Aishwarya Naresh Reganti](https://github.com/aishwaryanr/awesome-generative-ai-guide). أحتفظ بها كمرجع للتعلم واستكشاف أبحاث الذكاء الاصطناعي التوليدي ودوراته وأدواته ودفاتر التجارب ومواد الاستعداد للمقابلات، مع إبقاء نسبة العمل إلى المشروع الأصلي واضحة.
@@ -93,22 +93,17 @@
 ## نشاط GitHub
 
 <div align="center">
-  <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة والنجوم والمتابعون والحسابات التي أتابعها" width="49%" />
-  <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="49%" />
+  <img src="profile/stats.svg" alt="ملخص موثق للحساب: 17 مستودعاً عاماً ومساهمتان مفتوحتان وثلاث ركائز تقنية" width="100%" />
+  <img src="profile/top-langs.svg" alt="التقنيات الأساسية: Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript" width="49%" />
 </div>
 
-<p align="center"><sub>تعتمد الإحصائيات على المستودعات العامة الأصلية فقط. تُحسب نسب اللغات وفق حجم الشيفرة، ولا تشمل المستودعات الخاصة.</sub></p>
+<p align="center"><sub>عدد المستودعات العامة البالغ 17 هو لقطة للحساب بتاريخ 4 ديسمبر 2026 ويشمل المستودعات المتفرعة Forks. يعرض قسم التقنيات المجموعة الأساسية ولا يدّعي ترتيب اللغات بحسب حجم الشيفرة. راجع <a href="https://github.com/Alomary-Ali">حساب GitHub</a> للاطلاع على أعداد المتابعين والمستودعات المباشرة.</sub></p>
+
+## التعليم والتواصل
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
+  <img src="assets/education-contact.svg" alt="بكالوريوس تقنية المعلومات في جامعة الرشيد الذكية من 2022 إلى 2026 مع وسائل التواصل" width="100%" />
 </div>
-
-## التعليم
-
-**بكالوريوس تقنية المعلومات**  
-جامعة الرشيد الذكية · 2022–2026
-
-## التواصل
 
 - البريد الإلكتروني: [ali.q.alomary@gmail.com](mailto:ali.q.alomary@gmail.com)
 - LinkedIn: [ali-al-omary](https://linkedin.com/in/ali-al-omary-29a474414)
