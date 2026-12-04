@@ -77,6 +77,11 @@ A modular Laravel project exploring the student journey from academic progress t
 
 ## Open-source & Learning
 
+<div align="center">
+  <img src="assets/open-source-learning.svg" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
+</div>
+
+
 ### [Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide)
 
 A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/aishwaryanr/awesome-generative-ai-guide). I keep it as a learning reference for generative AI research, courses, tools, notebooks, and interview preparation. Original authorship remains with the upstream project.
