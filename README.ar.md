@@ -100,7 +100,7 @@
 <p align="center"><sub>تعتمد الإحصائيات على المستودعات العامة الأصلية فقط. تُحسب نسب اللغات وفق حجم الشيفرة، ولا تشمل المستودعات الخاصة.</sub></p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" alt="إجمالي المساهمات والسلسلة الحالية وأطول سلسلة نشاط على GitHub" width="100%" />
 </div>
 
 ## التعليم
