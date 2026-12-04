@@ -1,108 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="title desc">
-<title id="title">Ali Al-Omary | Full-Stack Developer</title>
-<desc id="desc">A premium animated engineering identity with an emerald orbital core, a glass code console, and Flutter, Laravel and Vue.js capability markers.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B17"/><stop offset=".55" stop-color="#090F0C"/><stop offset="1" stop-color="#111B16"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4E5BF"/><stop offset=".5" stop-color="#D6B779"/><stop offset="1" stop-color="#8A7046"/></linearGradient>
- <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A8F0D0"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1B3026" stop-opacity=".94"/><stop offset="1" stop-color="#0C1711" stop-opacity=".94"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#0F766E" stop-opacity=".4"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
- <radialGradient id="warm"><stop stop-color="#D6B779" stop-opacity=".19"/><stop offset="1" stop-color="#D6B779" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#D6B779" stroke-opacity=".045"/><circle cx="1" cy="1" r=".7" fill="#D6B779" fill-opacity=".16"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
- <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <clipPath id="clip"><rect x="1" y="1" width="1278" height="498" rx="26"/></clipPath>
-</defs>
-<style>
- .orbit{transform-box:fill-box;transform-origin:center;animation:spin 42s linear infinite}
- .orbitBack{transform-box:fill-box;transform-origin:center;animation:spin 58s linear infinite reverse}
- .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.4s ease-in-out infinite}
- .pulse2{animation-delay:1.1s}
- .flow{stroke-dasharray:5 12;animation:flow 5s linear infinite}
- .float{animation:float 5.5s ease-in-out infinite}
- .float2{animation-delay:1.6s}
- .reveal{animation:reveal 1s ease-out both}
- .d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
- .cursor{animation:blink 1s steps(2,start) infinite}
- .codeLine{animation:codeIn .8s ease-out both}.l2{animation-delay:.18s}.l3{animation-delay:.34s}.l4{animation-delay:.5s}.l5{animation-delay:.66s}
- .scan{animation:scan 9s linear infinite}
- @keyframes spin{to{transform:rotate(360deg)}}
- @keyframes pulse{0%,100%{opacity:.4;transform:scale(.92)}50%{opacity:1;transform:scale(1.12)}}
- @keyframes flow{to{stroke-dashoffset:-102}}
- @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
- @keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
- @keyframes blink{50%{opacity:0}}
- @keyframes codeIn{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
- @keyframes scan{0%{transform:translateY(-260px);opacity:0}15%{opacity:.32}85%{opacity:.32}100%{transform:translateY(260px);opacity:0}}
- @media(prefers-reduced-motion:reduce){.orbit,.orbitBack,.pulse,.pulse2,.flow,.float,.float2,.reveal,.d1,.d2,.d3,.cursor,.codeLine,.l2,.l3,.l4,.l5,.scan{animation:none!important}}
-</style>
-<g clip-path="url(#clip)">
- <rect width="1280" height="500" rx="26" fill="url(#bg)"/><rect width="1280" height="500" fill="url(#grid)"/>
- <ellipse cx="1020" cy="240" rx="420" ry="330" fill="url(#aura)"/><ellipse cx="1090" cy="220" rx="270" ry="250" fill="url(#warm)"/>
- <rect x="1" y="1" width="1278" height="498" rx="25" fill="none" stroke="url(#gold)" stroke-opacity=".52"/>
- <path d="M44 84H1236M44 438H1236" stroke="#D6B779" stroke-opacity=".2"/>
- <g font-family="monospace" font-size="10" letter-spacing="2.2">
-  <circle cx="56" cy="48" r="4" fill="#8BE3C1" class="pulse"/><text x="72" y="52" fill="#B8C9BE">INDEPENDENT DEVELOPER PROFILE</text>
-  <text x="1224" y="52" text-anchor="end" fill="#91A99B">MOBILE  /  WEB  /  BACKEND</text>
- </g>
- <g transform="translate(68 133)">
-  <text x="0" y="0" fill="#D6B779" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3" class="reveal">FULL-STACK DEVELOPER</text>
-  <text x="-2" y="75" fill="#F0F1E9" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.8" class="reveal d1">Ali Al-Omary</text>
-  <rect x="0" y="99" width="58" height="3" rx="1.5" fill="url(#gold)"/>
-  <text x="0" y="139" fill="#E3ECE5" font-family="Arial,Helvetica,sans-serif" font-size="22" class="reveal d2">I turn product ideas into software.</text>
-  <text x="0" y="169" fill="#91A99B" font-family="Arial,Helvetica,sans-serif" font-size="15" class="reveal d3">Mobile experiences · Web interfaces · Backend systems</text>
-  <g transform="translate(0 204)" class="reveal d3">
-   <rect width="142" height="43" rx="9" fill="#10271F" stroke="#57CDA7" stroke-opacity=".7"/><path d="M17 12L24 31L31 12" fill="none" stroke="#8BE3C1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="43" y="27" fill="#D8F1E5" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">FLUTTER</text>
-   <rect x="154" width="142" height="43" rx="9" fill="#211C13" stroke="#D6B779" stroke-opacity=".72"/><path d="M171 13L179 9L187 13V25L179 33L171 25Z" fill="none" stroke="#E8CB91" stroke-width="1.6"/><text x="197" y="27" fill="#F2E7D0" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">LARAVEL</text>
-   <rect x="308" width="142" height="43" rx="9" fill="#141E1A" stroke="#769887" stroke-opacity=".72"/><path d="M325 14H343M325 21H340M325 28H336" stroke="#B6D8C4" stroke-width="1.8" stroke-linecap="round"/><text x="351" y="27" fill="#DCE8DF" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">VUE.JS</text>
-  </g>
-  <g transform="translate(0 296)" class="reveal d3">
-   <circle cx="4" cy="0" r="3" fill="#8BE3C1"/><text x="16" y="4" fill="#91A99B" font-family="monospace" font-size="9.5" letter-spacing="1.1">PRODUCT THINKING</text>
-   <circle cx="178" cy="0" r="3" fill="#D6B779"/><text x="190" y="4" fill="#91A99B" font-family="monospace" font-size="9.5" letter-spacing="1.1">SYSTEM DESIGN</text>
-   <circle cx="335" cy="0" r="3" fill="#8BE3C1"/><text x="347" y="4" fill="#91A99B" font-family="monospace" font-size="9.5" letter-spacing="1.1">CLEAN DELIVERY</text>
-  </g>
- </g>
- <!-- Orbital signature behind the code console -->
- <g transform="translate(1010 245)">
-  <circle r="205" fill="none" stroke="#D6B779" stroke-opacity=".13"/>
-  <ellipse rx="190" ry="83" fill="none" stroke="#8BE3C1" stroke-opacity=".24" stroke-dasharray="3 9" class="orbit"/>
-  <ellipse rx="158" ry="115" fill="none" stroke="#D6B779" stroke-opacity=".22" stroke-dasharray="2 8" class="orbitBack"/>
-  <circle cx="0" cy="0" r="114" fill="url(#aura)"/>
-  <path d="M0 -83L72 -42V42L0 83L-72 42V-42Z" fill="#0D1A13" fill-opacity=".65" stroke="url(#mint)" stroke-width="1.6"/>
-  <path d="M0 -58L51 -29V29L0 58L-51 29V-29Z" fill="none" stroke="#D6B779" stroke-opacity=".7"/>
-  <path d="M-27 23L0 -31L27 23M-18 7H18" fill="none" stroke="url(#mint)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle r="7" fill="#F4E5BF" class="pulse"/>
-  <circle cx="0" cy="-190" r="4" fill="#D6B779" class="pulse"/><circle cx="190" cy="0" r="4" fill="#8BE3C1" class="pulse pulse2"/>
-  <circle cx="0" cy="190" r="4" fill="#D6B779" class="pulse pulse2"/><circle cx="-190" cy="0" r="4" fill="#8BE3C1" class="pulse"/>
- </g>
- <!-- Glass code console -->
- <g transform="translate(755 111)" filter="url(#shadow)">
-  <rect width="448" height="272" rx="17" fill="url(#glass)" stroke="#D6B779" stroke-opacity=".48"/>
-  <rect x="1" y="1" width="446" height="42" rx="16" fill="#1B2A21" fill-opacity=".9"/>
-  <path d="M1 43H447" stroke="#D6B779" stroke-opacity=".24"/>
-  <circle cx="21" cy="22" r="4" fill="#D97770"/><circle cx="37" cy="22" r="4" fill="#D6B779"/><circle cx="53" cy="22" r="4" fill="#78CDA0"/>
-  <text x="75" y="26" fill="#B8C9BE" font-family="monospace" font-size="10" letter-spacing="1.2">engineering.ts</text>
-  <text x="425" y="26" text-anchor="end" fill="#718D7D" font-family="monospace" font-size="9">LIVE WORKFLOW</text>
-  <g font-family="monospace" font-size="12">
-   <g fill="#557363" text-anchor="end"><text x="32" y="78">01</text><text x="32" y="111">02</text><text x="32" y="144">03</text><text x="32" y="177">04</text><text x="32" y="210">05</text><text x="32" y="243">06</text></g>
-   <g class="codeLine"><text x="49" y="78" fill="#B6D8C4">const</text><text x="91" y="78" fill="#F0DDAF"> buildProduct</text><text x="194" y="78" fill="#B6D8C4"> = {</text></g>
-   <g class="codeLine l2"><text x="66" y="111" fill="#8BE3C1">mobile</text><text x="119" y="111" fill="#91A99B">:</text><text x="130" y="111" fill="#E8CB91"> 'Flutter'</text><text x="210" y="111" fill="#91A99B">,</text></g>
-   <g class="codeLine l3"><text x="66" y="144" fill="#8BE3C1">backend</text><text x="128" y="144" fill="#91A99B">:</text><text x="139" y="144" fill="#E8CB91"> 'Laravel'</text><text x="221" y="144" fill="#91A99B">,</text></g>
-   <g class="codeLine l4"><text x="66" y="177" fill="#8BE3C1">frontend</text><text x="137" y="177" fill="#91A99B">:</text><text x="148" y="177" fill="#E8CB91"> 'Vue.js'</text><text x="215" y="177" fill="#91A99B">,</text></g>
-   <g class="codeLine l5"><text x="66" y="210" fill="#8BE3C1">quality</text><text x="122" y="210" fill="#91A99B">:</text><text x="133" y="210" fill="#E8CB91"> 'Built to last'</text></g>
-   <text x="49" y="243" fill="#B6D8C4">}</text><rect x="61" y="232" width="7" height="15" rx="1" fill="#8BE3C1" class="cursor"/>
-  </g>
-  <path d="M18 258H430" stroke="#8BE3C1" stroke-opacity=".12" class="flow"/>
- </g>
- <g class="float" font-family="monospace" font-size="9" letter-spacing="1">
-  <rect x="630" y="390" width="102" height="25" rx="7" fill="#10271F" stroke="#57CDA7" stroke-opacity=".6"/><circle cx="643" cy="402" r="3" fill="#8BE3C1" class="pulse"/><text x="654" y="405" fill="#CDE9DA">MOBILE</text>
- </g>
- <g class="float float2" font-family="monospace" font-size="9" letter-spacing="1">
-  <rect x="1110" y="390" width="92" height="25" rx="7" fill="#211C13" stroke="#D6B779" stroke-opacity=".6"/><circle cx="1123" cy="402" r="3" fill="#D6B779" class="pulse"/><text x="1134" y="405" fill="#F2E7D0">SYSTEMS</text>
- </g>
- <path class="scan" d="M730 0H1230" stroke="#8BE3C1" stroke-opacity=".32" stroke-width="1" filter="url(#blur)"/>
- <g font-family="monospace" font-size="9" letter-spacing="1.6" fill="#91A99B">
-  <text x="48" y="472">FLUTTER · LARAVEL · VUE.JS</text><text x="1232" y="472" text-anchor="end">DESIGNED WITH INTENT · BUILT WITH CARE</text>
- </g>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc"><title id="title">Ali Al-Omary, full-stack developer. Clear separation between name, description, technology badges, and code panel.</title><desc id="desc">Ali Al-Omary | Full-Stack Developer</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#122019"/><stop offset="1" stop-color="#0B1210"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8BE3C1"/><stop offset="1" stop-color="#D6B779"/></linearGradient></defs><rect width="1200" height="420" rx="22" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="418" rx="21" fill="none" stroke="#355543"/><path d="M24 2H1176" stroke="url(#accent)" stroke-width="2"/><text x="48" y="42" fill="#D6B779" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.4">INDEPENDENT DEVELOPER PROFILE</text><text x="1152" y="42" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="10" font-weight="600" text-anchor="end" letter-spacing="1.8">MOBILE  /  WEB  /  BACKEND</text><path d="M48 62H1152" stroke="#355543"/>
+<text x="64" y="116" fill="#8BE3C1" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">FULL-STACK DEVELOPER</text>
+<text x="60" y="190" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">Ali Al-Omary</text>
+<rect x="64" y="214" width="74" height="4" rx="2" fill="#D6B779"/>
+<text x="64" y="260" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="21" font-weight="600" >I turn product ideas into software.</text>
+<text x="64" y="291" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="14" font-weight="400" >Mobile experiences · Web interfaces · Backend systems</text>
+<rect x="64" y="324" width="142" height="38" rx="9" fill="#0D1712" stroke="#8BE3C1" stroke-opacity=".7"/><circle cx="79" cy="343" r="4" fill="#8BE3C1"/><text x="92" y="348" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="13" font-weight="700" >FLUTTER</text><rect x="220" y="324" width="142" height="38" rx="9" fill="#0D1712" stroke="#D6B779" stroke-opacity=".7"/><circle cx="235" cy="343" r="4" fill="#D6B779"/><text x="248" y="348" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="13" font-weight="700" >LARAVEL</text><rect x="376" y="324" width="142" height="38" rx="9" fill="#0D1712" stroke="#8BE3C1" stroke-opacity=".7"/><circle cx="391" cy="343" r="4" fill="#8BE3C1"/><text x="404" y="348" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="13" font-weight="700" >VUE.JS</text>
+<rect x="700" y="92" width="440" height="250" rx="16" fill="#0A1410" stroke="#355543" stroke-width="1.5"/>
+<path d="M700 136H1140" stroke="#355543"/><circle cx="724" cy="114" r="5" fill="#D98989"/><circle cx="744" cy="114" r="5" fill="#D6B779"/><circle cx="764" cy="114" r="5" fill="#8BE3C1"/>
+<text x="790" y="119" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="12" font-weight="600" font-family="monospace">engineering.ts</text><text x="1114" y="119" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="9" font-weight="400" text-anchor="end">LIVE WORKFLOW</text>
+<text x="728" y="174" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="12" font-weight="400" font-family="monospace">01</text><text x="770" y="174" fill="#8BE3C1" font-family="Arial,sans-serif" font-size="14" font-weight="600" font-family="monospace">const buildProduct = {</text>
+<text x="728" y="211" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="12" font-weight="400" font-family="monospace">02</text><text x="770" y="211" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="14" font-weight="400" font-family="monospace">mobile: 'Flutter',</text>
+<text x="728" y="248" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="12" font-weight="400" font-family="monospace">03</text><text x="770" y="248" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="14" font-weight="400" font-family="monospace">backend: 'Laravel',</text>
+<text x="728" y="285" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="12" font-weight="400" font-family="monospace">04</text><text x="770" y="285" fill="#EEF3EE" font-family="Arial,sans-serif" font-size="14" font-weight="400" font-family="monospace">frontend: 'Vue.js',</text>
+<text x="728" y="322" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="12" font-weight="400" font-family="monospace">05</text><text x="770" y="322" fill="#D6B779" font-family="Arial,sans-serif" font-size="14" font-weight="400" font-family="monospace">quality: 'Built to last' }</text>
+<path d="M48 374H1152" stroke="#355543"/><text x="48" y="399" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.5">FLUTTER  ·  LARAVEL  ·  VUE.JS</text><text x="1152" y="399" fill="#A8B9AE" font-family="Arial,sans-serif" font-size="10" font-weight="600" text-anchor="end" letter-spacing="1.2">DESIGNED WITH INTENT  ·  BUILT WITH CARE</text></svg>
