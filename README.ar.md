@@ -94,7 +94,7 @@
 
 <div align="center">
   <img src="profile/stats.svg" alt="ملخص موثق للحساب: 17 مستودعاً عاماً ومساهمتان مفتوحتان وثلاث ركائز تقنية" width="100%" />
-  <img src="profile/top-langs.svg" alt="التقنيات الأساسية: Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript" width="49%" />
+  <img src="profile/top-langs.svg" alt="التقنيات الأساسية: Flutter وDart وLaravel وPHP وVue.js وJavaScript وTypeScript" width="100%" />
 </div>
 
 <p align="center"><sub>عدد المستودعات العامة البالغ 17 هو لقطة للحساب بتاريخ 4 ديسمبر 2026 ويشمل المستودعات المتفرعة Forks. يعرض قسم التقنيات المجموعة الأساسية ولا يدّعي ترتيب اللغات بحسب حجم الشيفرة. راجع <a href="https://github.com/Alomary-Ali">حساب GitHub</a> للاطلاع على أعداد المتابعين والمستودعات المباشرة.</sub></p>
