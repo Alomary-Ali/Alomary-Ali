@@ -90,10 +90,10 @@
 
 <div align="center">
   <p>
-    <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة والنجوم والمتابعون والحسابات التي أتابعها" width="100%" />
+    <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة والنجوم والمتابعون والحسابات التي أتابعها" width="495" />
   </p>
   <p>
-    <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="100%" />
+    <img src="profile/top-langs.svg" alt="أكثر لغات البرمجة استخداماً في المستودعات العامة" width="495" />
   </p>
 </div>
 
