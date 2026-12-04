@@ -4,11 +4,11 @@
 
   <br/><br/>
 
-  <img src="assets/hero.svg?v=20261204-layout-audit-2" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
+  <img src="assets/hero.svg?v=20261204-rebuild-01" alt="Ali Al-Omary | Full-Stack Developer" width="100%" />
 
   <br/><br/>
 
-  <img src="assets/engineering-flow.svg?v=20261204-layout-audit-2" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
+  <img src="assets/engineering-flow.svg?v=20261204-rebuild-01" alt="Animated engineering flow connecting Flutter, Laravel and Vue.js" width="100%" />
 
   <p>
     <a href="mailto:ali.q.alomary@gmail.com">EMAIL</a> &nbsp;·&nbsp;
@@ -28,7 +28,7 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 <p align="center">
 
-  <img src="assets/tech-stack.svg?v=20261204-layout-audit-2" alt="Flutter and Dart, Laravel and PHP, Vue.js, JavaScript, TypeScript, MySQL, testing, static analysis and Git" width="100%" />
+  <img src="assets/tech-stack.svg?v=20261204-rebuild-01" alt="Flutter and Dart, Laravel and PHP, Vue.js, JavaScript, TypeScript, MySQL, testing, static analysis and Git" width="100%" />
 
 </p>
 
@@ -44,7 +44,7 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 <p align="center">
 
-  <img src="assets/projects.svg?v=20261204-layout-audit-2" alt="NAHJ, BNAYTIC and Student Success engineering project showcase" width="100%" />
+  <img src="assets/projects.svg?v=20261204-rebuild-01" alt="NAHJ, BNAYTIC and Student Success engineering project showcase" width="100%" />
 
 </p>
 
@@ -79,7 +79,7 @@ A modular Laravel project exploring the student journey from academic progress t
 
 <p align="center">
 
-  <img src="assets/open-source-learning.svg?v=20261204-layout-audit-2" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
+  <img src="assets/open-source-learning.svg?v=20261204-rebuild-01" alt="Learning fork of the Awesome Generative AI Guide with upstream authorship preserved" width="100%" />
 
 </p>
 
@@ -91,7 +91,7 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 
 <p align="center">
 
-  <img src="assets/contributions.svg?v=20261204-layout-audit-2" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
+  <img src="assets/contributions.svg?v=20261204-rebuild-01" alt="Two open, not-yet-merged contributions to Laravel Framework and eslint-plugin-vue" width="100%" />
 
 </p>
 
@@ -101,17 +101,17 @@ A **fork** of [Aishwarya Naresh Reganti's original guide](https://github.com/ais
 ## GitHub Activity
 
 <div align="center">
-  <img src="profile/stats.svg?v=20261204-layout-audit-2" alt="Verified profile snapshot: 17 public repositories, two open-source pull requests and three core technology pillars" width="100%" />
-  <img src="profile/top-langs.svg?v=20261204-layout-audit-2" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="100%" />
+  <img src="profile/stats.svg?v=20261204-rebuild-01" alt="Profile snapshot: mobile, backend and frontend engineering with open-source contributions" width="100%" />
+  <img src="profile/top-langs.svg?v=20261204-rebuild-01" alt="Core technology focus: Flutter and Dart, Laravel and PHP, Vue.js, JavaScript and TypeScript" width="100%" />
 </div>
 
-<p align="center"><sub>The 17-public-repository count is an account snapshot from 4 December 2026 and includes public forks. The technology panel shows the core stack, not a byte-weighted language ranking. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live follower, following and repository counts.</sub></p>
+<p align="center"><sub>The panels summarize the engineering focus and selected profile details. Visit the <a href="https://github.com/Alomary-Ali">GitHub profile</a> for live account activity.</sub></p>
 
 ## Education & Contact
 
 <p align="center">
 
-  <img src="assets/education-contact.svg?v=20261204-layout-audit-2" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
+  <img src="assets/education-contact.svg?v=20261204-rebuild-01" alt="Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and contact links" width="100%" />
 
 </p>
 
