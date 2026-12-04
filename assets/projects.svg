@@ -12,7 +12,6 @@
  .card{animation:card-in .9s ease-out both}
  .card-two{animation-delay:.18s}
  .card-three{animation-delay:.36s}
- .card-three{animation-delay:.36s}
  .edge-flow{stroke-dasharray:26 420;animation:edge-travel 8s linear infinite}
  .status-glow{transform-box:fill-box;transform-origin:center;animation:status-pulse 3.4s ease-in-out infinite}
  @keyframes card-in{from{opacity:0}to{opacity:1}}
