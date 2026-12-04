@@ -42,8 +42,6 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 ## Selected Engineering Work
 
-<p align="center"></p>
-
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **Knowledge platform · In development**
 
