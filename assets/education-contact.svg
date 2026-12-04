@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="230" viewBox="0 0 1280 230" role="img" aria-labelledby="title desc">
+<title id="title">Education and contact</title>
+<desc id="desc">Bachelor of Information Technology at Al-Rasheed Smart University, 2022 to 2026, and an invitation to connect by email, LinkedIn or portfolio.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14251C"/><stop offset=".55" stop-color="#0B1210"/><stop offset="1" stop-color="#211B14"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8BE3C1"/><stop offset="1" stop-color="#D6B779"/></linearGradient><radialGradient id="halo"><stop stop-color="#0F766E" stop-opacity=".25"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient></defs>
+<style>
+ .orbit{transform-box:fill-box;transform-origin:center;animation:rotate 28s linear infinite}
+ .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.4s ease-in-out infinite}
+ .trace{stroke-dasharray:5 10;animation:trace 8s linear infinite}
+ @keyframes rotate{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.45;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}@keyframes trace{to{stroke-dashoffset:-120}}
+ @media(prefers-reduced-motion:reduce){.orbit,.pulse,.trace{animation:none!important}}
+</style>
+<rect width="1280" height="230" rx="22" fill="url(#bg)"/><ellipse cx="330" cy="115" rx="380" ry="170" fill="url(#halo)"/><rect x="1" y="1" width="1278" height="228" rx="21" fill="none" stroke="#42624F"/>
+<g transform="translate(52 48)">
+ <circle cx="64" cy="64" r="49" fill="#0C1711" stroke="#4D8067"/>
+ <circle cx="64" cy="64" r="40" fill="none" stroke="#D6B779" stroke-opacity=".6" stroke-dasharray="3 6" class="orbit"/>
+ <path d="M37 58L64 43L91 58L64 73Z M45 63V82C56 91 72 91 83 82V63M91 58V81" fill="none" stroke="#8BE3C1" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M64 73V89" stroke="#D6B779" stroke-width="2"/>
+ <circle cx="64" cy="64" r="4" fill="#D6B779" class="pulse"/>
+</g>
+<text x="190" y="61" fill="#D6B779" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2.2">EDUCATION</text>
+<text x="190" y="96" fill="#EEF2EC" font-family="Arial,sans-serif" font-size="23" font-weight="700">Bachelor of Information Technology</text>
+<text x="190" y="123" fill="#B8C9BE" font-family="Arial,sans-serif" font-size="14">Al-Rasheed Smart University</text>
+<text x="190" y="151" fill="#8BE3C1" font-family="monospace" font-size="11" letter-spacing="1.2">2022 — 2026</text>
+<path d="M640 34V196" stroke="#D6B779" stroke-opacity=".25"/>
+<text x="696" y="61" fill="#8BE3C1" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2.2">LET'S CONNECT</text>
+<text x="696" y="97" fill="#EEF2EC" font-family="Arial,sans-serif" font-size="24" font-weight="700">Have a product to build?</text>
+<text x="696" y="124" fill="#B8C9BE" font-family="Arial,sans-serif" font-size="13">I'm always glad to connect around thoughtful software</text>
+<text x="696" y="144" fill="#B8C9BE" font-family="Arial,sans-serif" font-size="13">engineering, useful products and open-source work.</text>
+<path d="M696 170H1228" stroke="url(#gold)" stroke-width="1.5" class="trace"/>
+<g fill="#D6B779"><circle cx="696" cy="170" r="3" class="pulse"/><circle cx="1228" cy="170" r="3"/></g>
+<text x="696" y="194" fill="#91A99B" font-family="monospace" font-size="9" letter-spacing="1.3">EMAIL  /  LINKEDIN  /  PORTFOLIO</text>
+</svg>
