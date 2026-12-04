@@ -24,10 +24,6 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 
 ## Engineering Toolkit
 
-<p align="center">
-  <img src="assets/projects.svg?v=20261204-rebuild-05" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />
-</p>
-
 | Area | Technologies & practices |
 |---|---|
 | Mobile | Flutter, Dart, state management, API and network integration |
@@ -41,6 +37,11 @@ I work across the application lifecycle: shaping interfaces, integrating APIs, i
 </p>
 
 ## Selected Engineering Work
+
+<p align="center">
+  <img src="assets/projects.svg?v=20261204-rebuild-05" alt="Selected work: NAHJ, BNAYTIC and Student Success Platform" width="100%" />
+</p>
+
 
 ### [NAHJ · نهج](https://github.com/Alomary-Ali/nahj)
 **Knowledge platform · In development**
