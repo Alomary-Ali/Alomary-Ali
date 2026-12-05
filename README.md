@@ -58,7 +58,7 @@ I contribute focused improvements to the frameworks and developer tools I use. S
   <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="Animated contribution graph based on the GitHub activity grid" width="100%" />
 </div>
 
-<sub>Statistics are generated from public GitHub data. Language shares are weighted by code bytes across active public, non-fork repositories. Private and archived repositories are excluded.</sub>
+<sub>Activity statistics are generated from publicly available GitHub data.</sub>
 
 ## Education
 
