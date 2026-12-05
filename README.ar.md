@@ -88,7 +88,7 @@
 
 <sub>الأدوات التي أستخدمها لتحويل الأفكار إلى منتجات وأنظمة عملية</sub>
 
-<img src="assets/toolkit-orbit.svg" width="100%" alt="Engineering toolkit constellation"/>
+<img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/main/assets/toolkit-orbit.svg?v=57dc337" width="100%" alt="Engineering toolkit constellation"/>
 
 <div dir="rtl" align="right">
 
