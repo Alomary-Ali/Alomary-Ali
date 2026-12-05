@@ -69,7 +69,7 @@ Experience across mobile and backend engineering, emphasizing reliable workflows
 
 <sub>THE TOOLS I USE TO TURN PRODUCT IDEAS INTO WORKING SYSTEMS</sub>
 
-<img src="assets/toolkit-orbit.svg" width="100%" alt="Engineering toolkit constellation: Flutter, Dart, Laravel, PHP, Vue, TypeScript, MySQL and PHPUnit"/>
+<img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/main/assets/toolkit-orbit.svg?v=57dc337" width="100%" alt="Engineering toolkit constellation: Flutter, Dart, Laravel, PHP, Vue, TypeScript, MySQL and PHPUnit"/>
 
 **MOBILE** · State management · API integration · Network workflows  
 **BACKEND** · REST APIs · Authentication · Authorization · Validation  
