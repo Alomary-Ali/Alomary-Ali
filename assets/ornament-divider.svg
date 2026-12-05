@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="34" viewBox="0 0 1000 34" role="img" aria-label="Emerald and gold ornamental divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#0F766E" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#D6B779"/>
+      <stop offset=".72" stop-color="#0F766E" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#0F766E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 17H438M562 17H1000" fill="none" stroke="url(#line)" stroke-width="1.4"/>
+  <path d="M458 17L500 3L542 17L500 31Z" fill="#10251D" stroke="#D6B779" stroke-width="1.2"/>
+  <path d="M478 17H522M500 7V27" stroke="#78CDB0" stroke-opacity=".8" stroke-width="1"/>
+  <circle cx="438" cy="17" r="3" fill="#D6B779"/>
+  <circle cx="562" cy="17" r="3" fill="#D6B779"/>
+  <circle cx="400" cy="17" r="1.8" fill="#78CDB0"/>
+  <circle cx="600" cy="17" r="1.8" fill="#78CDB0"/>
+</svg>
