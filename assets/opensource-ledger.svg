@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="t d">
+<title id="t">Open source contribution ledger</title><desc id="d">Two contribution records for Laravel Framework and eslint-plugin-vue, linked to their upstream pull requests.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111A17"/><stop offset="1" stop-color="#18251F"/></linearGradient><linearGradient id="gold"><stop stop-color="#F1DCA9"/><stop offset="1" stop-color="#A9854B"/></linearGradient></defs>
+<rect width="1200" height="230" rx="22" fill="url(#bg)"/>
+<path d="M600 32V198" stroke="#D6B779" opacity=".3" stroke-dasharray="3 7"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <g transform="translate(55 42)"><text x="0" y="16" fill="#8BE3C1" font-size="12" font-weight="700" letter-spacing="2">01 / FRAMEWORK</text><text x="0" y="58" fill="#F2F4EF" font-size="31" font-weight="700">Laravel</text><text x="0" y="88" fill="#B7C9BE" font-size="16">Locale-chain translation resolution</text><rect x="0" y="112" width="174" height="38" rx="9" fill="#10271F" stroke="#57CDA7"/><text x="87" y="136" fill="#D8F1E5" font-size="14" font-weight="700" text-anchor="middle">PULL REQUEST #62756</text></g>
+ <g transform="translate(655 42)"><text x="0" y="16" fill="#D6B779" font-size="12" font-weight="700" letter-spacing="2">02 / DEVELOPER TOOLING</text><text x="0" y="58" fill="#F2F4EF" font-size="31" font-weight="700">eslint-plugin-vue</text><text x="0" y="88" fill="#B7C9BE" font-size="16">Duplicate keys across conditional branches</text><rect x="0" y="112" width="174" height="38" rx="9" fill="#211C13" stroke="#D6B779"/><text x="87" y="136" fill="#F2E7D0" font-size="14" font-weight="700" text-anchor="middle">PULL REQUEST #3294</text></g>
+</g>
+<path d="M55 190H1145" stroke="url(#gold)" opacity=".55"/><circle cx="600" cy="190" r="4" fill="#D6B779"/>
+<rect x="1" y="1" width="1198" height="228" rx="21" fill="none" stroke="#527A62" opacity=".65"/>
+</svg>
