@@ -88,45 +88,16 @@
 
 <sub>الأدوات التي أستخدمها لتحويل الأفكار إلى منتجات وأنظمة عملية</sub>
 
-<div dir="rtl" align="right">
-
-**01 / هندسة تطبيقات الهواتف**
-
-</div>
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-
-<div dir="rtl" align="right"><sub>إدارة الحالة · تكامل API · تدفقات الشبكة</sub></div>
+<img src="assets/toolkit-orbit.svg" width="100%" alt="Engineering toolkit constellation"/>
 
 <div dir="rtl" align="right">
 
-**02 / هندسة Backend**
+**هندسة تطبيقات الهواتف:** إدارة الحالة، تكامل API، وتدفقات الشبكة.  
+**هندسة Backend:** REST APIs، المصادقة، الصلاحيات، والتحقق.  
+**هندسة Frontend:** واجهات قائمة على المكونات وتصميم متجاوب.  
+**البيانات والجودة:** النمذجة العلائقية، الترحيلات، الاختبارات، والتحليل الساكن.
 
 </div>
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-
-<div dir="rtl" align="right"><sub>REST APIs · المصادقة · الصلاحيات · التحقق</sub></div>
-
-<div dir="rtl" align="right">
-
-**03 / هندسة Frontend**
-
-</div>
-
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript"/>
-
-<div dir="rtl" align="right"><sub>واجهات قائمة على المكونات · تصميم متجاوب</sub></div>
-
-<div dir="rtl" align="right">
-
-**04 / البيانات والجودة**
-
-</div>
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit"/>
-
-<div dir="rtl" align="right"><sub>النمذجة العلائقية · الترحيلات · الاختبارات · التحليل الساكن</sub></div>
 
 <img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
@@ -134,21 +105,13 @@
 
 <sub>تحسينات محددة ومركزة للأدوات والأطر التي أعمل بها</sub>
 
+<img src="assets/opensource-ledger.svg" width="100%" alt="Open source contributions to Laravel Framework and eslint-plugin-vue"/>
+
 <div dir="rtl" align="right">
 
-**Laravel Framework**
+مساهمات مركزة في تحسين معالجة سلاسل اللغات واكتشاف المفاتيح المكررة بين الفروع الشرطية في Vue.
 
-<a href="https://github.com/laravel/framework/pull/62756"><img src="https://img.shields.io/badge/PULL_REQUEST-62756-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Laravel pull request 62756"/></a>
-
-تحسين اختيار الترجمات عبر سلاسل اللغات المخصصة، بما يشمل الرجوع الاحتياطي وقواعد الجمع.
-
-<br/>
-
-**eslint-plugin-vue**
-
-<a href="https://github.com/vuejs/eslint-plugin-vue/pull/3294"><img src="https://img.shields.io/badge/PULL_REQUEST-3294-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="eslint-plugin-vue pull request 3294"/></a>
-
-اكتشاف المفاتيح الصريحة المكررة بين فروع Vue 3 الشرطية، مع توثيق القاعدة واختبارات الانحدار.
+[طلب Laravel رقم 62756](https://github.com/laravel/framework/pull/62756) · [طلب eslint-plugin-vue رقم 3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294)
 
 </div>
 
@@ -178,12 +141,7 @@
 
 ## ما وراء الشيفرة
 
-<div dir="rtl" align="right">
-
-**بكالوريوس تقنية المعلومات**  
-جامعة الرشيد الذكية · 2022–2026
-
-</div>
+<img src="assets/education-seal.svg" width="100%" alt="Bachelor of Information Technology, Al-Rasheed Smart University, 2022 to 2026"/>
 
 <img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
