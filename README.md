@@ -1,180 +1,162 @@
-<!-- Profile README | English -->
+<!-- Profile README | English | Editorial visual system -->
 <div align="center">
 
-  <a href="README.md"><img src="https://img.shields.io/badge/ENGLISH-0F766E?style=for-the-badge&labelColor=10251D" alt="English version" /></a>
-  <a href="README.ar.md"><img src="https://img.shields.io/badge/العربية-D6B779?style=for-the-badge&labelColor=211C13" alt="النسخة العربية" /></a>
+<a href="README.md"><img src="https://img.shields.io/badge/EN-ENGLISH-0F766E?style=for-the-badge&labelColor=10251D" alt="English version"/></a>
+<a href="README.ar.md"><img src="https://img.shields.io/badge/AR-العربية-D6B779?style=for-the-badge&labelColor=211C13" alt="Arabic version"/></a>
 
-  <br/><br/>
+<br/><br/>
 
-  <img src="assets/hero.svg" alt="Ali Al-Omary | Full-Stack Developer across mobile, web and backend engineering" width="100%" />
+<img src="assets/hero.svg" width="100%" alt="Ali Al-Omary, Full-Stack Developer"/>
 
-  <br/>
+<br/><br/>
 
-  <a href="mailto:ali.q.alomary@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/ali-al-omary-29a474414"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://alomary-ali.site.je"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-D6B779?style=for-the-badge&logo=googlechrome&logoColor=10251D" alt="Portfolio" /></a>
+<a href="https://alomary-ali.site.je"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-D6B779?style=for-the-badge&labelColor=211C13&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/ali-al-omary-29a474414"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ali.q.alomary@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-0F766E?style=for-the-badge&labelColor=10251D&logo=gmail&logoColor=white" alt="Email"/></a>
 
-  <br/><br/>
+<br/><br/>
 
-  <a href="#profile"><img src="https://img.shields.io/badge/01-PROFILE-10251D?style=flat-square&labelColor=0F766E" alt="Profile section" /></a>
-  <a href="#selected-work"><img src="https://img.shields.io/badge/02-WORK-10251D?style=flat-square&labelColor=0F766E" alt="Selected work section" /></a>
-  <a href="#engineering-toolkit"><img src="https://img.shields.io/badge/03-TOOLKIT-10251D?style=flat-square&labelColor=0F766E" alt="Toolkit section" /></a>
-  <a href="#open-source"><img src="https://img.shields.io/badge/04-OPEN_SOURCE-10251D?style=flat-square&labelColor=0F766E" alt="Open source section" /></a>
-  <a href="#activity"><img src="https://img.shields.io/badge/05-ACTIVITY-10251D?style=flat-square&labelColor=0F766E" alt="Activity section" /></a>
+<sub>01 / PROFILE　　02 / SELECTED WORK　　03 / TOOLKIT　　04 / OPEN SOURCE　　05 / ACTIVITY</sub>
 
 </div>
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
-## Profile
+## 01 &nbsp; The Engineer
 
-<table>
-  <tr>
-    <td width="100%">
-      <strong>FULL-STACK ENGINEERING · PRODUCT-FOCUSED DEVELOPMENT</strong>
-      <br/><br/>
-      I'm a <strong>Full-Stack Developer</strong> building end-to-end product experiences across <strong>backend systems, web interfaces, and mobile applications</strong> with Laravel, Vue.js, and Flutter.
-      <br/><br/>
-      I work across the full delivery cycle, connecting thoughtful interfaces, reliable APIs, backend workflows, and well-structured data. I value practical architecture, maintainable code, and polished user experiences.
-    </td>
-  </tr>
-</table>
+**FULL-STACK ENGINEERING · PRODUCT-FOCUSED DEVELOPMENT**
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
+I build digital products across **backend systems, web interfaces, and mobile applications**, connecting the architecture behind a product with the experience people actually use.
 
-## Selected Work
+My work spans Laravel, Vue.js, and Flutter, with a focus on practical system design, maintainable code, reliable workflows, and considered interface details.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ NAHJ · نهج</h3>
-      <p>A global knowledge platform built around a centrally managed Academy and a complementary Discovery experience for external learning resources and opportunities.</p>
-      <p><a href="https://github.com/Alomary-Ali/nahj"><img src="https://img.shields.io/badge/EXPLORE-Repository-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore NAHJ repository" /></a></p>
-      <sub>Knowledge · Learning · Discovery</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ Student Success · رفيق الطالب</h3>
-      <p>A Laravel 12 modular monolith organized into 14 domain modules for academic progress, productivity, career development, and student services.</p>
-      <p><a href="https://github.com/Alomary-Ali/student-frind"><img src="https://img.shields.io/badge/EXPLORE-Repository-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore Student Friend repository" /></a></p>
-      <sub>Education · Productivity · Career</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>◈ Private Product Development</strong>
-      <p>Experience spanning mobile and backend engineering, with an emphasis on reliable workflows, system integration, and thoughtful user experiences.</p>
-      <sub>Mobile Engineering · Backend Systems · Product Integration</sub>
-    </td>
-  </tr>
-</table>
+<sub>BACKEND ARCHITECTURE　/　WEB EXPERIENCES　/　MOBILE PRODUCTS</sub>
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
-## Engineering Toolkit
+## 02 &nbsp; Selected Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>▣ MOBILE ENGINEERING</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      <br/><sub>State management · API integration · Network workflows</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>▣ BACKEND ENGINEERING</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <br/><sub>REST APIs · Authentication · Authorization · Validation</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>▣ FRONTEND ENGINEERING</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-      <br/><sub>Component-driven interfaces · Responsive UI</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>▣ DATA & QUALITY</strong><br/><br/>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/PHPUnit-366488?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
-      <br/><sub>Relational modeling · Migrations · Flutter testing · Static analysis</sub>
-    </td>
-  </tr>
-</table>
+<img src="assets/work-nahj.svg" width="100%" alt="NAHJ, a connected knowledge and discovery platform"/>
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
+**NAHJ · نهج**  
+A global knowledge platform built around a centrally managed Academy and a complementary Discovery experience for external learning resources and opportunities.
 
-## Open Source
+[<img src="https://img.shields.io/badge/OPEN_PROJECT-View_repository-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore NAHJ repository"/>](https://github.com/Alomary-Ali/nahj)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-Selected_Contributions-D6B779?style=for-the-badge&labelColor=211C13" alt="Selected open source contributions" />
-</p>
+<sub>KNOWLEDGE SYSTEMS　·　LEARNING　·　DISCOVERY</sub>
 
-I contribute focused improvements to the frameworks and developer tools I use.
+<br/>
 
-<table>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>Laravel Framework</strong><br/>
-      <a href="https://github.com/laravel/framework/pull/62756"><img src="https://img.shields.io/badge/PR-62756-0F766E?style=flat-square&logo=github&logoColor=white" alt="Laravel pull request 62756" /></a>
-    </td>
-    <td valign="top">Improves translation choice resolution across custom locale chains, including fallback and pluralization behavior.</td>
-  </tr>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>eslint-plugin-vue</strong><br/>
-      <a href="https://github.com/vuejs/eslint-plugin-vue/pull/3294"><img src="https://img.shields.io/badge/PR-3294-0F766E?style=flat-square&logo=github&logoColor=white" alt="eslint-plugin-vue pull request 3294" /></a>
-    </td>
-    <td valign="top">Detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage.</td>
-  </tr>
-</table>
+<img src="assets/work-student.svg" width="100%" alt="Student Success, a modular student companion platform"/>
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
+**Student Success · رفيق الطالب**  
+A Laravel 12 modular monolith organized into 14 domain modules for academic progress, productivity, career development, and student services.
 
-## Activity
+[<img src="https://img.shields.io/badge/OPEN_PROJECT-View_repository-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore Student Friend repository"/>](https://github.com/Alomary-Ali/student-frind)
+
+<sub>EDUCATION　·　PRODUCTIVITY　·　CAREER DEVELOPMENT</sub>
+
+<br/>
+
+**PRIVATE PRODUCT DEVELOPMENT**  
+Experience across mobile and backend engineering, emphasizing reliable workflows, system integration, and thoughtful user experiences.
+
+<sub>MOBILE ENGINEERING　·　BACKEND SYSTEMS　·　PRODUCT INTEGRATION</sub>
+
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
+
+## 03 &nbsp; Engineering Toolkit
+
+<sub>THE TOOLS I USE TO TURN PRODUCT IDEAS INTO WORKING SYSTEMS</sub>
+
+**01 / MOBILE ENGINEERING**
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+
+<sub>State management · API integration · Network workflows</sub>
+
+**02 / BACKEND ENGINEERING**
+
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+
+<sub>REST APIs · Authentication · Authorization · Validation</sub>
+
+**03 / FRONTEND ENGINEERING**
+
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript"/>
+
+<sub>Component-driven interfaces · Responsive UI</sub>
+
+**04 / DATA & QUALITY**
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit"/>
+
+<sub>Relational modeling · Migrations · Testing · Static analysis</sub>
+
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
+
+## 04 &nbsp; Open Source
+
+<sub>SMALL, FOCUSED IMPROVEMENTS TO THE TOOLS I BUILD WITH</sub>
+
+**LARAVEL FRAMEWORK**  
+<a href="https://github.com/laravel/framework/pull/62756"><img src="https://img.shields.io/badge/PULL_REQUEST-62756-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Laravel pull request 62756"/></a>
+
+Improves translation choice resolution across custom locale chains, including fallback and pluralization behavior.
+
+<br/>
+
+**ESLINT-PLUGIN-VUE**  
+<a href="https://github.com/vuejs/eslint-plugin-vue/pull/3294"><img src="https://img.shields.io/badge/PULL_REQUEST-3294-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="eslint-plugin-vue pull request 3294"/></a>
+
+Detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage.
+
+<sub>Pull requests are linked directly to their upstream discussions. Their current review status is shown on GitHub.</sub>
+
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
+
+## 05 &nbsp; Activity
 
 <div align="center">
-  <img src="profile/streak-motion.svg" alt="Animated engineering activity visual" width="100%" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" alt="GitHub contribution totals and streak" width="100%" />
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%" />
-  <br/>
-  <sub>Activity statistics are generated from publicly available GitHub data.</sub>
+
+<img src="profile/streak-motion.svg" width="100%" alt="Animated engineering activity visual"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Alomary-Ali&theme=transparent&hide_border=true&background=0B1210&ring=0F766E&fire=D97706&currStreakLabel=D6B779&sideLabels=E8EFEA&dates=91A99B&currStreakNum=E8EFEA&sideNums=E8EFEA&border=24443A&border_radius=12&card_width=1000&card_height=300&disable_animations=false&locale=en" width="100%" alt="GitHub contribution totals and streak"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph"/>
+
+<sub>Activity visuals are generated from publicly available GitHub data.</sub>
+
 </div>
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
-## Education
+## Beyond the Code
 
-<table>
-  <tr>
-    <td width="64" align="center"><strong>✦</strong></td>
-    <td>
-      <strong>Bachelor of Information Technology</strong><br/>
-      Al-Rasheed Smart University<br/>
-      <sub>2022–2026</sub>
-    </td>
-  </tr>
-</table>
+**BACHELOR OF INFORMATION TECHNOLOGY**  
+Al-Rasheed Smart University · 2022–2026
 
-<img src="assets/ornament-divider.svg" width="100%" alt="" />
-
-## Let's Connect
+<img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
-  <strong>OPEN TO MEANINGFUL ENGINEERING COLLABORATION</strong>
-  <br/><br/>
-  <a href="mailto:ali.q.alomary@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ali.q.alomary%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" /></a>
-  <br/><br/>
-  <a href="https://linkedin.com/in/ali-al-omary-29a474414"><img src="https://img.shields.io/badge/LINKEDIN-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-  <a href="https://alomary-ali.site.je"><img src="https://img.shields.io/badge/PORTFOLIO-Visit_Website-D6B779?style=for-the-badge&logo=googlechrome&logoColor=10251D" alt="Portfolio website" /></a>
-  <a href="https://github.com/Alomary-Ali"><img src="https://img.shields.io/badge/GITHUB-Follow-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+## Build Something Meaningful
 
-  <br/><br/>
-  <sub>Ali Al-Omary · Full-Stack Developer · Sana'a, Yemen</sub>
+I’m open to thoughtful collaboration, useful products, and engineering challenges worth solving.
+
+<br/>
+
+<a href="mailto:ali.q.alomary@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ali.q.alomary%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email"/></a>
+<a href="https://linkedin.com/in/ali-al-omary-29a474414"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
+<a href="https://alomary-ali.site.je"><img src="https://img.shields.io/badge/PORTFOLIO-WEBSITE-D6B779?style=for-the-badge&labelColor=211C13&logo=googlechrome&logoColor=white" alt="Portfolio website"/></a>
+<a href="https://github.com/Alomary-Ali"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+
+<br/><br/>
+
+<sub>ALI AL-OMARY　·　FULL-STACK DEVELOPER　·　SANA'A, YEMEN</sub>
 
 </div>
