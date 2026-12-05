@@ -67,9 +67,9 @@ I contribute focused fixes to tools and frameworks I use. The pull requests belo
 ## Activity
 
 <div align="center">
-  <img src="profile/stats.svg" alt="GitHub overview: active public repositories, stars earned, followers, and following" width="495" />
+  <img src="profile/stats.svg" alt="GitHub overview: active public repositories, stars earned, followers, and following" width="100%" />
   <br/><br/>
-  <img src="profile/top-langs.svg" alt="Programming language distribution across active public non-fork repositories" width="495" />
+  <img src="profile/top-langs.svg" alt="Programming language distribution across active public non-fork repositories" width="100%" />
 </div>
 
 <div align="center">
