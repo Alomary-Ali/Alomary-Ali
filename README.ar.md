@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<img src="assets/hero.svg" width="100%" alt="علي العمري، مطور Full-Stack"/>
+<img src="assets/hero-cinematic.gif" width="100%" alt="علي العمري، مطور Full-Stack"/>
 
 <br/><br/>
 
