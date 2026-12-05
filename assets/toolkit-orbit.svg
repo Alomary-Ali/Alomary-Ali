@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Engineering toolkit constellation</title><desc id="d">A custom constellation connecting mobile, backend, frontend, and data engineering tools.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1712"/><stop offset=".52" stop-color="#11271E"/><stop offset="1" stop-color="#17231D"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#F1DCA9"/><stop offset="1" stop-color="#A9854B"/></linearGradient>
+ <radialGradient id="a"><stop stop-color="#2CB994" stop-opacity=".22"/><stop offset="1" stop-color="#2CB994" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><ellipse cx="600" cy="150" rx="490" ry="220" fill="url(#a)"/>
+<g fill="none" stroke="#78CDB0" stroke-opacity=".32" stroke-width="1.5"><path d="M150 105L390 105L600 150L810 105L1050 105M150 205L390 205L600 150L810 205L1050 205"/><path d="M390 105L390 205M810 105L810 205"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <g><rect x="55" y="62" width="190" height="86" rx="14" fill="#10271F" stroke="#57CDA7"/><text x="150" y="96" fill="#8BE3C1" font-size="12" font-weight="700" letter-spacing="2">01 / MOBILE</text><text x="150" y="124" fill="#F2F4EF" font-size="22" font-weight="700">Flutter · Dart</text></g>
+ <g><rect x="295" y="62" width="190" height="86" rx="14" fill="#211C13" stroke="#D6B779"/><text x="390" y="96" fill="#D6B779" font-size="12" font-weight="700" letter-spacing="2">02 / BACKEND</text><text x="390" y="124" fill="#F2F4EF" font-size="22" font-weight="700">Laravel · PHP</text></g>
+ <g><rect x="715" y="62" width="190" height="86" rx="14" fill="#14221C" stroke="#719783"/><text x="810" y="96" fill="#A5D7BD" font-size="12" font-weight="700" letter-spacing="2">03 / FRONTEND</text><text x="810" y="124" fill="#F2F4EF" font-size="22" font-weight="700">Vue · TypeScript</text></g>
+ <g><rect x="955" y="62" width="190" height="86" rx="14" fill="#17232B" stroke="#7195A6"/><text x="1050" y="96" fill="#9FC9DA" font-size="12" font-weight="700" letter-spacing="2">04 / DATA & QUALITY</text><text x="1050" y="124" fill="#F2F4EF" font-size="22" font-weight="700">MySQL · PHPUnit</text></g>
+ <g><circle cx="600" cy="150" r="51" fill="#0B1712" stroke="url(#gold)" stroke-width="2"/><circle cx="600" cy="150" r="39" fill="none" stroke="#78CDB0" stroke-dasharray="2 6"/><path d="M600 119L610 145L600 181L590 145Z" fill="#D6B779"/><path d="M569 150L595 140L631 150L595 160Z" fill="#0F766E" stroke="#8BE3C1"/><circle cx="600" cy="150" r="5" fill="#F2E7D0"/></g>
+ <text x="600" y="255" fill="#B7C9BE" font-size="13" letter-spacing="3">TOOLS CONNECTED BY PRODUCT THINKING</text>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#527A62" opacity=".7"/>
+</svg>
