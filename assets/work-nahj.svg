@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
+<title id="t">NAHJ knowledge universe</title><desc id="d">Abstract emerald knowledge network with a luminous central compass and connected learning nodes.</desc>
+<defs>
+ <linearGradient id="b" x2="1" y2="1"><stop stop-color="#0B1712"/><stop offset="1" stop-color="#142C22"/></linearGradient>
+ <radialGradient id="g"><stop stop-color="#38B99A" stop-opacity=".36"/><stop offset="1" stop-color="#38B99A" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold"><stop stop-color="#F1DCA9"/><stop offset="1" stop-color="#A9854B"/></linearGradient>
+ <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#D6B779" opacity=".2"/></pattern>
+</defs>
+<rect width="1200" height="250" rx="22" fill="url(#b)"/><rect width="1200" height="250" rx="22" fill="url(#p)"/>
+<ellipse cx="900" cy="125" rx="270" ry="190" fill="url(#g)"/>
+<path d="M0 206H1200" stroke="#D6B779" opacity=".18"/>
+<g transform="translate(910 124)" fill="none" stroke-linecap="round">
+ <circle r="94" stroke="#78CDB0" opacity=".32" stroke-dasharray="2 10"/>
+ <circle r="72" stroke="#D6B779" opacity=".5" stroke-dasharray="40 8 4 8"/>
+ <circle r="47" stroke="#78CDB0" opacity=".6"/>
+ <path d="M0 -112V-48M112 0H48M0 112V48M-112 0H-48" stroke="#D6B779" opacity=".65"/>
+ <path d="M0 -37L12 -4L0 37L-12 -4Z" fill="#D6B779" stroke="#F1DCA9"/>
+ <path d="M-37 0L-4 -12L37 0L-4 12Z" fill="#0F766E" stroke="#78CDB0"/>
+ <g fill="#D6B779" stroke="none"><circle cx="0" cy="-94" r="4"/><circle cx="94" cy="0" r="4"/><circle cx="0" cy="94" r="4"/><circle cx="-94" cy="0" r="4"/></g>
+ <g stroke="#78CDB0" opacity=".55"><path d="M-160 -68L-98 -42M160 68L98 42M-150 85L-92 48M150 -85L92 -48"/></g>
+</g>
+<g fill="#D6B779"><circle cx="745" cy="58" r="3"/><circle cx="1074" cy="70" r="2"/><circle cx="1090" cy="190" r="3"/><circle cx="756" cy="190" r="2"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="72" y="76" fill="#D6B779" font-size="13" font-weight="700" letter-spacing="4">KNOWLEDGE · LEARNING · DISCOVERY</text><text x="68" y="148" fill="#F2F4EF" font-size="58" font-weight="700" letter-spacing="-1">NAHJ <tspan fill="#78CDB0">/</tspan> نهج</text><text x="72" y="184" fill="#B7C9BE" font-size="19">A connected universe for learning and opportunity.</text><path d="M72 211H390" stroke="url(#gold)" stroke-width="2"/></g>
+<rect x="1" y="1" width="1198" height="248" rx="21" fill="none" stroke="#527A62" opacity=".65"/>
+</svg>
