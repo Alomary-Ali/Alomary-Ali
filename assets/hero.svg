@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
 <title id="title">Ali Al-Omary | Full-Stack Developer</title>
 <desc id="desc">An animated emerald, obsidian and champagne-gold engineering identity for mobile, web and backend development.</desc>
 <defs>
@@ -7,7 +7,7 @@
  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A5F0D0"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
  <radialGradient id="aura"><stop stop-color="#0F766E" stop-opacity=".34"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D6B779" stroke-opacity=".045"/></pattern>
- <clipPath id="frame"><rect x="1" y="1" width="1278" height="388" rx="26"/></clipPath>
+ <clipPath id="frame"><rect x="1" y="1" width="1278" height="428" rx="26"/></clipPath>
 </defs>
 <style>
  .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 34s linear infinite}
@@ -27,18 +27,18 @@
  @media(prefers-reduced-motion:reduce){.orbit,.orbit-reverse,.float,.pulse,.enter,.cursor,.packet{animation:none!important}.enter{opacity:1;transform:none}}
 </style>
 <g clip-path="url(#frame)">
- <rect width="1280" height="390" rx="26" fill="url(#bg)"/><rect width="1280" height="390" fill="url(#grid)"/>
+ <rect width="1280" height="390" rx="26" fill="url(#bg)"/><rect width="1280" height="430" fill="url(#grid)"/>
  <ellipse cx="1000" cy="190" rx="370" ry="270" fill="url(#aura)"/>
- <rect x="1" y="1" width="1278" height="388" rx="25" fill="none" stroke="#456B58" stroke-opacity=".8"/>
+ <rect x="1" y="1" width="1278" height="428" rx="25" fill="none" stroke="#456B58" stroke-opacity=".8"/>
  <path d="M48 72H1232" stroke="#D6B779" stroke-opacity=".18"/>
  <g font-family="monospace" font-size="10" letter-spacing="2.2"><circle cx="57" cy="42" r="4" fill="#8BE3C1" class="pulse"/><text x="73" y="46" fill="#B8C9BE">ENGINEERING PROFILE</text><text x="1222" y="46" text-anchor="end" fill="#91A99B">MOBILE / WEB / BACKEND</text></g>
- <g transform="translate(74 124)">
+ <g transform="translate(96 132)">
   <text class="enter" x="0" y="0" fill="#D6B779" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">FULL-STACK DEVELOPER</text>
   <text class="enter delay" x="0" y="78" fill="#F0F3ED" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="700" letter-spacing="-2.6">Ali Al-Omary</text>
   <rect class="cursor" x="4" y="96" width="54" height="3" rx="1.5" fill="url(#gold)"/>
   <text x="0" y="139" fill="#DCE7DF" font-family="Arial,Helvetica,sans-serif" font-size="23">Building thoughtful digital products.</text>
   <text x="0" y="169" fill="#91A99B" font-family="Arial,Helvetica,sans-serif" font-size="16">From polished interfaces to dependable backend systems.</text>
-  <g transform="translate(0 202)" font-family="monospace" font-size="12" font-weight="700" letter-spacing=".7">
+  <g transform="translate(0 222)" font-family="monospace" font-size="12" font-weight="700" letter-spacing=".7">
    <rect width="144" height="42" rx="9" fill="#10271F" stroke="#57CDA7" stroke-opacity=".8"/><text x="72" y="26" text-anchor="middle" fill="#D8F1E5">FLUTTER</text>
    <rect x="156" width="144" height="42" rx="9" fill="#211C13" stroke="#D6B779" stroke-opacity=".8"/><text x="228" y="26" text-anchor="middle" fill="#F2E7D0">LARAVEL</text>
    <rect x="312" width="144" height="42" rx="9" fill="#14221C" stroke="#719783" stroke-opacity=".8"/><text x="384" y="26" text-anchor="middle" fill="#DCE8DF">VUE.JS</text>
@@ -56,6 +56,6 @@
   <path d="M-100 -70L-160 -108H-205M100 -70L160 -108H205M-100 70L-160 108H-205M100 70L160 108H205" fill="none" stroke="#78CDB0" stroke-opacity=".55" stroke-dasharray="5 9"/>
   <circle class="packet" cx="-155" cy="-105" r="3" fill="#F0DDAF"/><circle class="packet" cx="155" cy="105" r="3" fill="#8BE3C1" style="animation-delay:2.5s"/>
  </g>
- <g font-family="monospace" font-size="9" letter-spacing="1.6" fill="#91A99B"><text x="50" y="380">PRODUCT THINKING · SYSTEM DESIGN · CLEAN DELIVERY</text><text x="1230" y="380" text-anchor="end">DESIGNED TO BUILD · BUILT TO LAST</text></g>
+ <g font-family="monospace" font-size="9" letter-spacing="1.6" fill="#91A99B"><text x="72" y="410">PRODUCT THINKING · SYSTEM DESIGN · CLEAN DELIVERY</text><text x="1208" y="410" text-anchor="end">DESIGNED TO BUILD · BUILT TO LAST</text></g>
 </g>
 </svg>
