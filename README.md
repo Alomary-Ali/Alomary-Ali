@@ -32,7 +32,7 @@ I work across the full delivery cycle, connecting thoughtful interfaces, reliabl
 
 - **[NAHJ · نهج](https://github.com/Alomary-Ali/nahj)** · A knowledge platform built around a centrally managed Academy and a complementary Discovery experience for external learning resources and opportunities. Its product architecture brings both tracks together while preserving their distinct roles.
 - **Private product development** · Experience spanning mobile and backend engineering, with an emphasis on reliable workflows, system integration, and thoughtful user experiences.
-- **[Student Success · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)** · A modular Laravel platform designed to support academic progress, productivity, and career development through clearly separated domain areas.
+- **[Student Success · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)** · A Laravel 12 modular monolith organized into 14 domain modules for academic progress, productivity, career development, and student services.
 
 ## Engineering Toolkit
 
@@ -49,12 +49,6 @@ I contribute focused improvements to the frameworks and developer tools I use. S
 - [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294) · Detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage.
 
 ## Activity
-
-<div align="center">
-  <img src="profile/stats.svg" alt="GitHub overview: active public repositories, stars earned, followers, and following" width="100%" />
-  <br/><br/>
-  <img src="profile/top-langs.svg" alt="Programming language distribution across active public non-fork repositories" width="100%" />
-</div>
 
 <div align="center">
   <img src="profile/streak-motion.svg" alt="Animated contribution momentum visual" width="100%" />
