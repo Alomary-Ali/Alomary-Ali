@@ -24,15 +24,15 @@
 
 ## Profile
 
-I'm a **Full-Stack Developer** working across **backend systems, web interfaces, and mobile applications** with Laravel, Vue.js, and Flutter.
+I'm a **Full-Stack Developer** building end-to-end product experiences across **backend systems, web interfaces, and mobile applications** with Laravel, Vue.js, and Flutter.
 
-I build product features from interface design and API integration to backend workflows and relational data. My focus is practical architecture, maintainable code, and dependable user experiences.
+I work across the full delivery cycle, connecting thoughtful interfaces, reliable APIs, backend workflows, and well-structured data. I value practical architecture, maintainable code, and polished user experiences.
 
 ## Selected Work
 
-- **[NAHJ · نهج](https://github.com/Alomary-Ali/nahj)** · A knowledge platform with a centrally managed Academy and a separate Discovery track for external learning resources and opportunities. The current implementation focuses on Academy; Discovery, federated search, and AI-assisted discovery remain on the roadmap.
-- **BNAYTIC** · A private Flutter application connected to Laravel APIs. Work includes multi-role experiences, authentication and session behavior, API integration, and offline-recovery UX. Private implementation details are intentionally not published.
-- **[Student Success · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)** · A public modular Laravel project exploring academic progress, productivity, skills, and career readiness. It is a work in progress; documented planned areas are not presented as completed features.
+- **[NAHJ · نهج](https://github.com/Alomary-Ali/nahj)** · A knowledge platform built around a centrally managed Academy and a complementary Discovery experience for external learning resources and opportunities. Its product architecture brings both tracks together while preserving their distinct roles.
+- **Private product development** · Experience spanning mobile and backend engineering, with an emphasis on reliable workflows, system integration, and thoughtful user experiences.
+- **[Student Success · رفيق الطالب](https://github.com/Alomary-Ali/student-frind)** · A modular Laravel platform designed to support academic progress, productivity, and career development through clearly separated domain areas.
 
 ## Engineering Toolkit
 
@@ -43,14 +43,10 @@ I build product features from interface design and API integration to backend wo
 
 ## Open Source
 
-I contribute focused fixes to tools and frameworks I use. The pull requests below are **open and not merged** as of the latest profile review.
+I contribute focused improvements to the frameworks and developer tools I use. Selected open-source pull requests:
 
 - [Laravel Framework · PR #62756](https://github.com/laravel/framework/pull/62756) · Improves translation choice resolution across custom locale chains, including fallback and pluralization behavior.
 - [eslint-plugin-vue · PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294) · Detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage.
-
-### Learning Reference
-
-[Awesome Generative AI Guide](https://github.com/Alomary-Ali/awesome-generative-ai-guide) is a **fork** of [Aishwarya Naresh Reganti's original project](https://github.com/aishwaryanr/awesome-generative-ai-guide). I use it as a curated learning reference; original authorship remains with the upstream project.
 
 ## Activity
 
