@@ -7,15 +7,15 @@
 </defs>
 <rect width="1200" height="250" rx="22" fill="url(#b)"/><ellipse cx="900" cy="130" rx="300" ry="190" fill="url(#a)"/>
 <g transform="translate(820 38)">
- <rect x="78" y="16" width="210" height="156" rx="14" fill="#0B1218" stroke="#7CA4A1" opacity=".72" transform="rotate(8 183 94)"/>
- <rect x="42" y="26" width="210" height="156" rx="14" fill="#12251F" stroke="#78CDB0" opacity=".9" transform="rotate(-5 147 104)"/>
+ <rect x="78" y="16" width="210" height="156" rx="14" fill="#0B1218" stroke="#7CA4A1" opacity=".72" transform="rotate(8 183 94)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6s" repeatCount="indefinite" additive="sum"/></rect>
+ <rect x="42" y="26" width="210" height="156" rx="14" fill="#12251F" stroke="#78CDB0" opacity=".9" transform="rotate(-5 147 104)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.2s" repeatCount="indefinite" additive="sum"/></rect>
  <rect x="0" y="40" width="210" height="156" rx="14" fill="#172A22" stroke="#D6B779" stroke-width="1.4"/>
  <path d="M24 73H184M24 89H146" stroke="#91A99B" stroke-width="4" stroke-linecap="round" opacity=".6"/>
- <rect x="24" y="108" width="162" height="12" rx="6" fill="#263E33"/><rect x="24" y="108" width="118" height="12" rx="6" fill="url(#gold)"/>
- <rect x="24" y="135" width="162" height="12" rx="6" fill="#263E33"/><rect x="24" y="135" width="92" height="12" rx="6" fill="#48B99A"/>
- <circle cx="174" cy="169" r="18" fill="#D6B779"/><path d="M166 169L172 175L183 161" fill="none" stroke="#17251D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="24" y="108" width="162" height="12" rx="6" fill="#263E33"/><rect x="24" y="108" width="118" height="12" rx="6" fill="url(#gold)"><animate attributeName="width" values="108;150;108" dur="7s" repeatCount="indefinite"/></rect>
+ <rect x="24" y="135" width="162" height="12" rx="6" fill="#263E33"/><rect x="24" y="135" width="92" height="12" rx="6" fill="#48B99A"><animate attributeName="width" values="78;132;78" dur="8s" repeatCount="indefinite"/></rect>
+ <circle cx="174" cy="169" r="18" fill="#D6B779"><animate attributeName="r" values="16;19;16" dur="3.5s" repeatCount="indefinite"/></circle><path d="M166 169L172 175L183 161" fill="none" stroke="#17251D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M220 72L276 38M220 154L282 187" stroke="#D6B779" stroke-dasharray="4 7" opacity=".65"/>
- <circle cx="284" cy="33" r="5" fill="#78CDB0"/><circle cx="290" cy="192" r="4" fill="#D6B779"/>
+ <circle cx="284" cy="33" r="5" fill="#78CDB0"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle><circle cx="290" cy="192" r="4" fill="#D6B779"/>
 </g>
 <g font-family="Arial,Helvetica,sans-serif"><text x="72" y="76" fill="#D6B779" font-size="13" font-weight="700" letter-spacing="4">EDUCATION · PRODUCTIVITY · CAREER</text><text x="68" y="148" fill="#F2F4EF" font-size="54" font-weight="700" letter-spacing="-1">STUDENT SUCCESS</text><text x="72" y="184" fill="#B7C9BE" font-size="19">A modular companion for the student journey.</text><path d="M72 211H390" stroke="url(#gold)" stroke-width="2"/></g>
 <rect x="1" y="1" width="1198" height="248" rx="21" fill="none" stroke="#627C80" opacity=".65"/>
