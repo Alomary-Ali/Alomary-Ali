@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<img src="assets/hero-cinematic.gif" width="100%" alt="Ali Al-Omary, Full-Stack Developer"/>
+<img src="assets/hero.svg" width="100%" alt="Ali Al-Omary, Full-Stack Developer"/>
 
 <br/><br/>
 
