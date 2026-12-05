@@ -69,29 +69,12 @@ Experience across mobile and backend engineering, emphasizing reliable workflows
 
 <sub>THE TOOLS I USE TO TURN PRODUCT IDEAS INTO WORKING SYSTEMS</sub>
 
-**01 / MOBILE ENGINEERING**
+<img src="assets/toolkit-orbit.svg" width="100%" alt="Engineering toolkit constellation: Flutter, Dart, Laravel, PHP, Vue, TypeScript, MySQL and PHPUnit"/>
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-
-<sub>State management · API integration · Network workflows</sub>
-
-**02 / BACKEND ENGINEERING**
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-
-<sub>REST APIs · Authentication · Authorization · Validation</sub>
-
-**03 / FRONTEND ENGINEERING**
-
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript"/>
-
-<sub>Component-driven interfaces · Responsive UI</sub>
-
-**04 / DATA & QUALITY**
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit"/>
-
-<sub>Relational modeling · Migrations · Testing · Static analysis</sub>
+**MOBILE** · State management · API integration · Network workflows  
+**BACKEND** · REST APIs · Authentication · Authorization · Validation  
+**FRONTEND** · Component-driven interfaces · Responsive UI  
+**DATA & QUALITY** · Relational modeling · Migrations · Testing · Static analysis
 
 <img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
@@ -99,17 +82,11 @@ Experience across mobile and backend engineering, emphasizing reliable workflows
 
 <sub>SMALL, FOCUSED IMPROVEMENTS TO THE TOOLS I BUILD WITH</sub>
 
-**LARAVEL FRAMEWORK**  
-<a href="https://github.com/laravel/framework/pull/62756"><img src="https://img.shields.io/badge/PULL_REQUEST-62756-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Laravel pull request 62756"/></a>
+<img src="assets/opensource-ledger.svg" width="100%" alt="Open source contributions to Laravel Framework and eslint-plugin-vue"/>
 
-Improves translation choice resolution across custom locale chains, including fallback and pluralization behavior.
+Focused upstream work on locale-chain translation resolution and duplicate-key detection across Vue conditional branches.
 
-<br/>
-
-**ESLINT-PLUGIN-VUE**  
-<a href="https://github.com/vuejs/eslint-plugin-vue/pull/3294"><img src="https://img.shields.io/badge/PULL_REQUEST-3294-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="eslint-plugin-vue pull request 3294"/></a>
-
-Detects duplicate explicit keys across Vue 3 conditional branches, with rule documentation and regression coverage.
+[Laravel PR #62756](https://github.com/laravel/framework/pull/62756) · [eslint-plugin-vue PR #3294](https://github.com/vuejs/eslint-plugin-vue/pull/3294)
 
 <sub>Pull requests are linked directly to their upstream discussions. Their current review status is shown on GitHub.</sub>
 
@@ -137,8 +114,7 @@ Detects duplicate explicit keys across Vue 3 conditional branches, with rule doc
 
 ## Beyond the Code
 
-**BACHELOR OF INFORMATION TECHNOLOGY**  
-Al-Rasheed Smart University · 2022–2026
+<img src="assets/education-seal.svg" width="100%" alt="Bachelor of Information Technology, Al-Rasheed Smart University, 2022 to 2026"/>
 
 <img src="assets/ornament-divider.svg" width="100%" alt=""/>
 
