@@ -58,7 +58,7 @@
   <img src="https://raw.githubusercontent.com/Alomary-Ali/Alomary-Ali/output/github-contribution-grid-snake.svg" alt="رسم متحرك لشبكة مساهمات GitHub" width="100%" />
 </div>
 
-<sub>تُولّد الإحصائيات من بيانات GitHub العامة. تُحسب نسب اللغات وفق حجم الشيفرة في المستودعات العامة النشطة غير المتفرعة، مع استبعاد المستودعات الخاصة والمؤرشفة.</sub>
+<sub>تُولّد إحصائيات النشاط من بيانات GitHub المتاحة للعامة.</sub>
 
 ## التعليم
 
