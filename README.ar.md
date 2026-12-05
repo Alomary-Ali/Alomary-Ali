@@ -2,7 +2,7 @@
 <div align="center" dir="rtl">
 
 <a href="README.md"><img src="https://img.shields.io/badge/EN-ENGLISH-0F766E?style=for-the-badge&labelColor=10251D" alt="English version"/></a>
-<a href="README.ar.md"><img src="https://img.shields.io/badge/AR-العربية-D6B779?style=for-the-badge&labelColor=211C13" alt="النسخة العربية"/></a>
+<a href="README.ar.md"><img src="https://img.shields.io/badge/AR-ARABIC-D6B779?style=for-the-badge&labelColor=211C13" alt="النسخة العربية"/></a>
 
 <br/><br/>
 
