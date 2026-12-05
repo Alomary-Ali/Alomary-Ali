@@ -27,7 +27,7 @@
  @media(prefers-reduced-motion:reduce){.orbit,.orbit-reverse,.float,.pulse,.enter,.cursor,.packet{animation:none!important}.enter{opacity:1;transform:none}}
 </style>
 <g clip-path="url(#frame)">
- <rect width="1280" height="390" rx="26" fill="url(#bg)"/><rect width="1280" height="430" fill="url(#grid)"/>
+ <rect width="1280" height="430" rx="26" fill="url(#bg)"/><rect width="1280" height="430" fill="url(#grid)"/>
  <ellipse cx="1000" cy="190" rx="370" ry="270" fill="url(#aura)"/>
  <rect x="1" y="1" width="1278" height="428" rx="25" fill="none" stroke="#456B58" stroke-opacity=".8"/>
  <path d="M48 72H1232" stroke="#D6B779" stroke-opacity=".18"/>
