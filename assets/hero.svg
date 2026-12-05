@@ -30,7 +30,7 @@
  <rect width="1280" height="390" rx="26" fill="url(#bg)"/><rect width="1280" height="390" fill="url(#grid)"/>
  <ellipse cx="1000" cy="190" rx="370" ry="270" fill="url(#aura)"/>
  <rect x="1" y="1" width="1278" height="388" rx="25" fill="none" stroke="#456B58" stroke-opacity=".8"/>
- <path d="M48 72H1232M48 338H1232" stroke="#D6B779" stroke-opacity=".18"/>
+ <path d="M48 72H1232" stroke="#D6B779" stroke-opacity=".18"/>
  <g font-family="monospace" font-size="10" letter-spacing="2.2"><circle cx="57" cy="42" r="4" fill="#8BE3C1" class="pulse"/><text x="73" y="46" fill="#B8C9BE">ENGINEERING PROFILE</text><text x="1222" y="46" text-anchor="end" fill="#91A99B">MOBILE / WEB / BACKEND</text></g>
  <g transform="translate(74 124)">
   <text class="enter" x="0" y="0" fill="#D6B779" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">FULL-STACK DEVELOPER</text>
@@ -56,6 +56,6 @@
   <path d="M-100 -70L-160 -108H-205M100 -70L160 -108H205M-100 70L-160 108H-205M100 70L160 108H205" fill="none" stroke="#78CDB0" stroke-opacity=".55" stroke-dasharray="5 9"/>
   <circle class="packet" cx="-155" cy="-105" r="3" fill="#F0DDAF"/><circle class="packet" cx="155" cy="105" r="3" fill="#8BE3C1" style="animation-delay:2.5s"/>
  </g>
- <g font-family="monospace" font-size="9" letter-spacing="1.6" fill="#91A99B"><text x="50" y="365">PRODUCT THINKING · SYSTEM DESIGN · CLEAN DELIVERY</text><text x="1230" y="365" text-anchor="end">DESIGNED TO BUILD · BUILT TO LAST</text></g>
+ <g font-family="monospace" font-size="9" letter-spacing="1.6" fill="#91A99B"><text x="50" y="380">PRODUCT THINKING · SYSTEM DESIGN · CLEAN DELIVERY</text><text x="1230" y="380" text-anchor="end">DESIGNED TO BUILD · BUILT TO LAST</text></g>
 </g>
 </svg>
