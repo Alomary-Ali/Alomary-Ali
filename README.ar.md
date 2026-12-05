@@ -68,7 +68,7 @@
 
 <div align="center">
   <img src="profile/stats.svg" alt="ملخص GitHub: المستودعات العامة النشطة والنجوم والمتابعون والحسابات التي أتابعها" width="495" />
-  &nbsp;&nbsp;
+  <br/><br/>
   <img src="profile/top-langs.svg" alt="توزيع لغات البرمجة في المستودعات العامة النشطة غير المتفرعة" width="495" />
 </div>
 
